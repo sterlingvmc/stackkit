@@ -36,7 +36,8 @@ V31 = "2026-11-24"  # entries added or re-checked in the 2026-11-24 daily ops pa
 V32 = "2026-11-25"  # entries added or re-checked in the 2026-11-25 daily ops pass
 V33 = "2026-11-26"  # entries re-checked in the 2026-11-26 daily ops pass
 V34 = "2026-11-27"  # entries added or re-checked in the 2026-11-27 daily ops pass
-UPDATED = V34
+V35 = "2026-11-28"  # entries added or re-checked in the 2026-11-28 daily ops pass
+UPDATED = V35
 def slug(n): return re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-')
 T = []
 def add(name,url,cat,pricing,best_for,verdict,aff=None,aff_url=None,substack_specific=False,pricing_source="official site",notes=None,free_plan=None,verified=None):
@@ -180,9 +181,9 @@ add("Substack Control Center","https://finntropy.gumroad.com/l/substack_control_
 add("Substack Insights","https://chromewebstore.google.com/detail/substack-insights-unoffic/bmeapnigmgnaccpcfgpmifahhddhhihc","analytics",
  "Free for publications under 1,000 subscribers. Above that, the price is unclear: its Chrome Web Store listing says Pro $19.99/month, while its website said $9.99 one-time when we last loaded it (2026-10-31). Confirm in the extension before paying.",
  "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
- "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026 (still down Nov 27) and its two price listings disagree, and it is small and new (v1.0.0, 2 ratings on the Chrome Web Store).",
- substack_specific=True, free_plan=True, verified=V34, pricing_source="Chrome Web Store listing (checked 2026-11-25, 2026-11-26 and 2026-11-27, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
- notes="Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding), so this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live.")
+ "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and on Nov 28 its www address showed a domain registrar page saying the registration has expired; its two price listings disagree, and it is small and new (v1.0.0, 2 ratings on the Chrome Web Store).",
+ substack_specific=True, free_plan=True, verified=V35, pricing_source="Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27 and 2026-11-28, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
+ notes="Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (unchanged 2026-11-28).")
 add("PlotStack","https://chromewebstore.google.com/detail/plotstack-%E2%80%94-newsletter-an/odcgiilenioilmnaimbcaamocnmhhaib","analytics",
  "Free. No paid tier or in-app purchases listed; its maker says his newsletter tools are free and will stay free.",
  "Writers who want Substack's stats, growth, posts and Notes numbers in one local dashboard, with CSV and PNG exports",
@@ -236,8 +237,8 @@ add("Repurpose.io","https://repurpose.io/","social",
  "Automatically distributing video and podcast clips across platforms",
  "Saves real time if you make video or audio and post clips to several networks. Pure text writers don't need it, and it doesn't post to Substack itself. The new free plan is enough to test whether automatic cross-posting fits your routine before paying.",
  aff=True, aff_url="https://repurpose.io/become-an-affiliate/", free_plan=True, verified=V34,
- pricing_source="official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged)",
- notes="Changed 2026-11-27: the pricing page now shows a Free plan. Its plan card says 20 posts repurposed free while the FAQ on the same page says 10 pieces of content, so expect a small allowance. The page's FAQ text still describes a 14-day free trial. Time-limited: a Black Friday banner offered the first month for $7, ending Monday night (Nov 30, 2026).")
+ pricing_source="official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28, unchanged)",
+ notes="Changed 2026-11-27: the pricing page now shows a Free plan. Its plan card says 20 posts repurposed free while the FAQ on the same page says 10 pieces of content, so expect a small allowance. The page's FAQ text still describes a 14-day free trial. Time-limited: a Black Friday banner offered the first month for $7, ending Monday night (Nov 30, 2026); still shown on 2026-11-28.")
 
 # ---------- Design ----------
 add("Canva","https://www.canva.com/","design",
@@ -315,8 +316,8 @@ add("ProWritingAid","https://prowritingaid.com/","editing",
  "Free (500 words at a time, 2 runs per report a day, 10 Rephrases a day); Premium $10/mo billed yearly ($120) or $30/mo monthly; Premium Pro $12/mo billed yearly ($144) or $36/mo monthly. Lifetime options and a 3-day money-back guarantee on yearly and lifetime plans.",
  "Deep style reports for long-form and fiction writers",
  "More thorough reports than Grammarly. Worth trying if you write long essays or serialized fiction.",
- aff=True, aff_url="https://prowritingaid.com/affiliates", free_plan=True, verified=V34, pricing_source="official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25 and 2026-11-27: regular prices unchanged; Black Friday sale shown) + prowritingaid.com/integrations",
- notes="Time-limited: ProWritingAid's pricing page showed a Black Friday sale on 2026-11-21 (yearly Premium $60, yearly Premium Pro $72, lifetime $199.50 / $349.50), ending Sun Nov 29, 2026 at 23:59 PT (still shown on 2026-11-27). Regular prices above apply after that.")
+ aff=True, aff_url="https://prowritingaid.com/affiliates", free_plan=True, verified=V34, pricing_source="official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27 and 2026-11-28: regular prices unchanged; Black Friday sale shown) + prowritingaid.com/integrations",
+ notes="Time-limited: ProWritingAid's pricing page showed a Black Friday sale on 2026-11-21 (yearly Premium $60, yearly Premium Pro $72, lifetime $199.50 / $349.50), ending Sun Nov 29, 2026 at 23:59 PT (still shown on 2026-11-28 with the same prices). Regular prices above apply after that.")
 add("Headline Studio","https://coschedule.com/headline-studio","editing",
  "Free Basic plan with 10 credits a month (headline scoring and idea generation). Premium from $4/mo or $29/yr for 25 credits, up to $34/mo or $299/yr for unlimited; unused credits don't carry over.",
  "Scoring and brainstorming post titles, which on Substack double as your email subject line",
@@ -353,15 +354,17 @@ add("Ulysses","https://ulysses.app/","editing",
 
 # ---------- Planning, research & automation ----------
 add("Notion","https://www.notion.com/","planning",
- "Free; Plus $10/seat/mo.",
+ "Free; Plus $10/seat/mo billed yearly ($120/yr) or $12 month to month; Business $20/seat/mo billed yearly or $24 month to month (USD).",
  "Editorial calendars, idea banks and sponsor CRMs",
  "The most flexible planning hub for newsletter writers. The free plan covers solo use.",
- aff=True, aff_url="https://www.notion.com/affiliates", free_plan=True, verified=V15)
+ aff=True, aff_url="https://www.notion.com/affiliates", free_plan=True, verified=V35,
+ pricing_source="official site (notion.com/pricing, re-checked 2026-11-28: yearly view shows Plus $10 and Business $20 per seat/mo; the page's plan data lists Plus $12 and Business $24 per seat billed monthly)",
+ notes="Changed 2026-11-28: the listing used to show only Plus at $10/seat/mo; that is the yearly-billing price, so the month-to-month price ($12) is now listed too.")
 add("Trello","https://trello.com/","planning",
  "Free (up to 10 collaborators and 10 boards per Workspace); Standard $5/user/mo billed annually ($6 monthly); Premium $10/user/mo billed annually ($12.50 monthly).",
  "A simple kanban for drafts moving from idea to published",
  "Simpler than Notion if you only need a board. Free is plenty for one writer.",
- free_plan=True, verified=V15, pricing_source="official site (trello.com/pricing)")
+ free_plan=True, verified=V35, pricing_source="official site (trello.com/pricing, re-checked 2026-11-28, unchanged)")
 add("Obsidian","https://obsidian.md/","planning",
  "Free, no sign-up required; optional Sync $4/user/mo and Publish $8/site/mo (billed annually).",
  "Building a personal knowledge base of notes, quotes and ideas",
@@ -397,6 +400,12 @@ add("Raindrop.io","https://raindrop.io/","planning",
  "A bookmark manager with a free plan that most writers will never outgrow: make one collection per purpose (headlines, structures, sources for the next issue) and save from the browser extension or phone. The catch: searching the full text of saved pages is a Pro feature, so add a quick note to each bookmark about why you saved it.",
  free_plan=True, verified=V30, pricing_source="official site (raindrop.io/pro/buy pricing in USD, raindrop.io/pro FAQ, help.raindrop.io/limitations Free vs Pro table)",
  notes="Apps for Mac, iOS, Android, Chrome, Safari, Firefox and Edge. Pro adds an MCP connector so Claude, ChatGPT and other AI apps can search and save bookmarks.")
+add("Inoreader","https://www.inoreader.com/","planning",
+ "Free forever (no card): follow up to 150 RSS feeds, search your feeds, Google News alerts, read-later list, ad-free. Pro $7.50/mo billed annually or $9.99 billed monthly: 2,500 feeds plus newsletter feeds, rules, filters, AI article summaries and more. 15-day trial. Prices in USD.",
+ "Following the blogs, newsletters and news sources you research and curate from, in one reader",
+ "A solid feed reader if your posts start from what you read: roundups, link posts, curated news. Every Substack publication has an RSS feed at its address plus /feed, so the free plan's 150 feeds cover a lot of Substacks and blogs without touching your inbox. Getting email newsletters as feeds, rules and filters, and AI summaries are Pro features. If you only read Substacks, the Substack app already does this for free, and if you want highlights resurfaced while you write, Readwise is the better fit.",
+ free_plan=True, verified=V35, pricing_source="official site (inoreader.com/pricing plan cards and Free vs Pro feature table, checked 2026-11-28) + Substack Help: Is there an RSS feed for my publication?",
+ notes="Feature table (2026-11-28): Free includes saved web pages, read later, Google News alerts, search in feeds, load full content, send to email, PDF export, saving to other platforms (Evernote, OneNote, Raindrop.io, Instapaper, Google Drive, Dropbox, Readwise), and an ad-free view; translations 10 and text-to-speech 5 articles a day. Newsletter feeds (20), web feeds for sites without RSS (20), rules (30), filters (50), article summaries, Zapier/IFTTT/n8n and offline reading are Pro only.")
 add("Google Trends","https://trends.google.com/","planning",
  "Free.",
  "Checking whether a topic is rising before you write about it",
