@@ -37,7 +37,8 @@ V32 = "2026-11-25"  # entries added or re-checked in the 2026-11-25 daily ops pa
 V33 = "2026-11-26"  # entries re-checked in the 2026-11-26 daily ops pass
 V34 = "2026-11-27"  # entries added or re-checked in the 2026-11-27 daily ops pass
 V35 = "2026-11-28"  # entries added or re-checked in the 2026-11-28 daily ops pass
-UPDATED = V35
+V36 = "2026-11-29"  # entries added or re-checked in the 2026-11-29 daily ops pass
+UPDATED = V36
 def slug(n): return re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-')
 T = []
 def add(name,url,cat,pricing,best_for,verdict,aff=None,aff_url=None,substack_specific=False,pricing_source="official site",notes=None,free_plan=None,verified=None):
@@ -181,9 +182,9 @@ add("Substack Control Center","https://finntropy.gumroad.com/l/substack_control_
 add("Substack Insights","https://chromewebstore.google.com/detail/substack-insights-unoffic/bmeapnigmgnaccpcfgpmifahhddhhihc","analytics",
  "Free for publications under 1,000 subscribers. Above that, the price is unclear: its Chrome Web Store listing says Pro $19.99/month, while its website said $9.99 one-time when we last loaded it (2026-10-31). Confirm in the extension before paying.",
  "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
- "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and on Nov 28 its www address showed a domain registrar page saying the registration has expired; its two price listings disagree, and it is small and new (v1.0.0, 2 ratings on the Chrome Web Store).",
- substack_specific=True, free_plan=True, verified=V35, pricing_source="Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27 and 2026-11-28, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
- notes="Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (unchanged 2026-11-28).")
+ "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Nov 29); its two price listings disagree, and it is small and new (v1.0.0, 2 ratings on the Chrome Web Store).",
+ substack_specific=True, free_plan=True, verified=V36, pricing_source="Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28 and 2026-11-29, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
+ notes="Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker.")
 add("PlotStack","https://chromewebstore.google.com/detail/plotstack-%E2%80%94-newsletter-an/odcgiilenioilmnaimbcaamocnmhhaib","analytics",
  "Free. No paid tier or in-app purchases listed; its maker says his newsletter tools are free and will stay free.",
  "Writers who want Substack's stats, growth, posts and Notes numbers in one local dashboard, with CSV and PNG exports",
@@ -236,9 +237,9 @@ add("Repurpose.io","https://repurpose.io/","social",
  "Free plan ($0, no card: 1 connected account per platform, a small number of posts repurposed free, 30 days of analytics, a link-in-bio page); Starter $35/mo or $350/yr; Pro $79/mo or $790/yr; Agency from $179/mo or $1,790/yr (25 clients, custom pricing above that). Prices in USD.",
  "Automatically distributing video and podcast clips across platforms",
  "Saves real time if you make video or audio and post clips to several networks. Pure text writers don't need it, and it doesn't post to Substack itself. The new free plan is enough to test whether automatic cross-posting fits your routine before paying.",
- aff=True, aff_url="https://repurpose.io/become-an-affiliate/", free_plan=True, verified=V34,
- pricing_source="official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28, unchanged)",
- notes="Changed 2026-11-27: the pricing page now shows a Free plan. Its plan card says 20 posts repurposed free while the FAQ on the same page says 10 pieces of content, so expect a small allowance. The page's FAQ text still describes a 14-day free trial. Time-limited: a Black Friday banner offered the first month for $7, ending Monday night (Nov 30, 2026); still shown on 2026-11-28.")
+ aff=True, aff_url="https://repurpose.io/become-an-affiliate/", free_plan=True, verified=V36,
+ pricing_source="official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28 and 2026-11-29, unchanged)",
+ notes="Changed 2026-11-27: the pricing page now shows a Free plan. Its plan card says 20 posts repurposed free while the FAQ on the same page says 10 pieces of content, so expect a small allowance. The page's FAQ text still describes a 14-day free trial. Time-limited: a Black Friday banner offered the first month for $7, ending Monday night (Nov 30, 2026); still shown on 2026-11-28 and 2026-11-29.")
 
 # ---------- Design ----------
 add("Canva","https://www.canva.com/","design",
@@ -316,8 +317,8 @@ add("ProWritingAid","https://prowritingaid.com/","editing",
  "Free (500 words at a time, 2 runs per report a day, 10 Rephrases a day); Premium $10/mo billed yearly ($120) or $30/mo monthly; Premium Pro $12/mo billed yearly ($144) or $36/mo monthly. Lifetime options and a 3-day money-back guarantee on yearly and lifetime plans.",
  "Deep style reports for long-form and fiction writers",
  "More thorough reports than Grammarly. Worth trying if you write long essays or serialized fiction.",
- aff=True, aff_url="https://prowritingaid.com/affiliates", free_plan=True, verified=V34, pricing_source="official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27 and 2026-11-28: regular prices unchanged; Black Friday sale shown) + prowritingaid.com/integrations",
- notes="Time-limited: ProWritingAid's pricing page showed a Black Friday sale on 2026-11-21 (yearly Premium $60, yearly Premium Pro $72, lifetime $199.50 / $349.50), ending Sun Nov 29, 2026 at 23:59 PT (still shown on 2026-11-28 with the same prices). Regular prices above apply after that.")
+ aff=True, aff_url="https://prowritingaid.com/affiliates", free_plan=True, verified=V36, pricing_source="official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27, 2026-11-28 and 2026-11-29: regular prices unchanged; Black Friday sale shown) + prowritingaid.com/integrations",
+ notes="Time-limited: ProWritingAid's pricing page showed a Black Friday sale on 2026-11-21 (yearly Premium $60, yearly Premium Pro $72, lifetime $199.50 / $349.50), ending Sun Nov 29, 2026 at 23:59 PT (still shown on 2026-11-28 and the morning of 2026-11-29 with the same prices). Regular prices above apply after that.")
 add("Headline Studio","https://coschedule.com/headline-studio","editing",
  "Free Basic plan with 10 credits a month (headline scoring and idea generation). Premium from $4/mo or $29/yr for 25 credits, up to $34/mo or $299/yr for unlimited; unused credits don't carry over.",
  "Scoring and brainstorming post titles, which on Substack double as your email subject line",
@@ -544,7 +545,13 @@ add("Ko-fi","https://ko-fi.com/","monetization",
  "Free to join, no monthly cost. Ko-fi Free: 0% on one-off tips and Goals, 5% on monthly tips, memberships, shop and commissions. Standard: 5% on everything, plus extras like supporter-only content and scheduled posts. PayPal/Stripe fees (usually around 3% + $0.30) apply on top. Ko-fi Gold (0% on everything for a fixed monthly fee) is still offered; price not listed on its page.",
  "One-off tips from readers who won't commit to a paid subscription",
  "A low-friction tip jar that complements paid subscriptions. One-off tips are fee-free on Ko-fi Free, but new accounts start in Standard mode (5% on tips), so switch it off in Settings > Payment if tips are all you need.",
- free_plan=True, verified=V30, pricing_source="official site (help.ko-fi.com: Does Ko-fi take a fee?, re-checked 2026-11-23 + ko-fi.com/gold)")
+ free_plan=True, verified=V36, pricing_source="official site (help.ko-fi.com: Does Ko-fi take a fee?, re-checked 2026-11-23 and 2026-11-29, unchanged + ko-fi.com/gold)")
+add("Buy Me a Coffee","https://buymeacoffee.com/","monetization",
+ "Free to join, no monthly fee. 5% platform fee on every payment (tips, memberships and shop sales). Stripe processing on top: 2.9% + $0.30 per payment plus 0.5% for payouts, +1% for payments from outside the US and +0.5% on subscription payments. You can pass the card fee to supporters instead.",
+ "A tip jar, small membership or digital product shop with one simple 5% fee",
+ "A polished tip page that also does memberships and a shop for downloads. It charges 5% on everything, including one-off tips, so Ko-fi Free (0% on one-off tips) keeps more if tips are all you want. On Substack, don't use its memberships to compete with your own paid tier; use it as the thank-you option for readers who won't subscribe. Taxes are yours to handle.",
+ free_plan=True, verified=V36, pricing_source="official site (buymeacoffee.com/faq, help.buymeacoffee.com 'How to calculate charges on your payment?' and 'What is Buy Me a Coffee and how does it work?' (both updated Mar 18, 2026), buymeacoffee.com/terms (updated Nov 3, 2026); checked 2026-11-29)",
+ notes="Payouts: once your account reaches $10 it is reviewed, then payouts go to your Stripe account every Wednesday (help center, checked 2026-11-29). Its terms say you are responsible for your own taxes. Its FAQ says creators in 44 countries can be paid while a help article says 110+ countries, so check its Supported Countries for Payouts article for yours.")
 
 CATS = [
  dict(slug="growth",name="Growth & Notes",desc="Referral networks, recommendation swaps, signup embeds and Substack Notes tools that bring in new subscribers."),
