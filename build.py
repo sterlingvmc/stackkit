@@ -458,7 +458,7 @@ COMPARISONS = [
       ("Ulysses Help: Publishing", "https://help.ulysses.app/publishing"),
       ("Ulysses on the Mac App Store", "https://apps.apple.com/us/app/ulysses/id1225570693"),
     ]),
-  dict(slug="gumroad-vs-ko-fi-substack", a="gumroad", b="ko-fi", checked="2026-11-08",
+  dict(slug="gumroad-vs-ko-fi-substack", a="gumroad", b="ko-fi", checked="2026-11-30",
     title="Gumroad vs Ko-fi for Substack writers: fees for tips, ebooks and memberships",
     h1="Gumroad vs Ko-fi for Substack writers",
     desc="Gumroad vs Ko-fi for Substack writers: what each charges on tips, digital products and memberships, who handles sales tax, and which to pair with your newsletter.",
@@ -468,20 +468,48 @@ COMPARISONS = [
       ("One-off tips", "Not what it's built for.", "0% service fee on Ko-fi Free; 5% in Standard mode, which new accounts start in. Switch it in Settings > Payment."),
       ("Digital product sales", "10% + $0.50 per sale through your profile or direct links; 30% when a buyer finds you through Gumroad Discover.", "5% on Ko-fi Shop sales."),
       ("Memberships", "Supported, at the same per-transaction fees.", "5% on membership tiers and monthly tips."),
-      ("Payment processing", "Included in Gumroad's fee.", "PayPal or Stripe fees on top, usually around 3% + $0.30. Money goes straight to your own account."),
+      ("Payment processing", "On top of the 10% + $0.50 on direct sales: card processing 2.9% + $0.30, or PayPal fees (Gumroad Help Center; corrected 2026-11-30, this row used to say processing was included). Discover sales at 30% include processing.", "PayPal or Stripe fees on top, usually around 3% + $0.30. Money goes straight to your own account."),
       ("Sales tax", "Gumroad is merchant of record and collects and remits sales tax for you (since Jan 1, 2025).", "Payments go to your own PayPal or Stripe account; check what tax obligations that leaves you with."),
     ],
     body=[
       ("How each fits next to a Substack", "Substack already handles paid subscriptions, so neither tool should replace that. Ko-fi works as the low-commitment option for readers who want to say thanks without subscribing. Gumroad works for a one-time product, like a guide built from your best posts, that you link at the bottom of a newsletter."),
-      ("Do the fee math on a real price", "On a $10 ebook sold through a direct link, Gumroad's fee is $1.50 (10% + $0.50) and covers payment processing. On Ko-fi Shop the service fee is $0.50 (5%), plus your PayPal or Stripe fee, often around $0.60 on $10. Ko-fi usually keeps more of each sale; Gumroad's extra cost buys sales tax handling and a buyer checkout many readers already know."),
+      ("Do the fee math on a real price", "On a $10 ebook sold through a direct link, Gumroad's fee is $1.50 (10% + $0.50), and card processing adds about $0.59 (2.9% + $0.30), so you keep about $7.91. On Ko-fi Shop the service fee is $0.50 (5%), plus your PayPal or Stripe fee, often around $0.60 on $10, so you keep about $8.90. Ko-fi keeps more of each sale; Gumroad's extra cost buys sales tax handling and a buyer checkout many readers already know."),
       ("Watch Ko-fi's default mode", "Ko-fi says new creators now start with everything unlocked, which means a 5% fee on one-time tips too. If tips are all you need, turn Standard mode off in Settings > Payment and tips go back to 0% service fees."),
       ("Our pick", "Tip jar only: Ko-fi Free. Selling one or two digital products and you don't want to think about tax: Gumroad. Plenty of writers use both, Ko-fi for thanks and Gumroad for the product."),
     ],
     sources=[
       ("Gumroad pricing", "https://gumroad.com/pricing"),
+      ("Gumroad Help Center: Gumroad's fees", "https://gumroad.com/help/article/66-gumroads-fees"),
       ("Ko-fi Help: Does Ko-fi take a fee?", "https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee"),
       ("Ko-fi Gold", "https://ko-fi.com/gold"),
       ("Ko-fi Shop", "https://ko-fi.com/shop/"),
+    ]),
+  dict(slug="gumroad-vs-payhip-substack", a="gumroad", b="payhip", checked="2026-11-30",
+    title="Gumroad vs Payhip for Substack writers: fees on ebooks, templates and courses",
+    h1="Gumroad vs Payhip for Substack writers",
+    desc="Gumroad vs Payhip for selling an ebook or template to your Substack readers: 10% + $0.50 vs 5% per sale, card fees, sales tax, payouts, and a worked $10 ebook example.",
+    short="Pick Payhip if you want to keep more of each sale: its free plan takes 5% plus PayPal or Stripe fees, so a $10 ebook leaves you about $8.91, against about $7.91 on Gumroad. Pick Gumroad if you want it to act as merchant of record for sales tax worldwide, or if you already have buyers there.",
+    rows=[
+      ("Monthly cost", "None.", "None on Free Forever. Plus $29/mo, Pro $99/mo."),
+      ("Fee per sale", "10% + $0.50 on direct sales (your profile or links); 30% through Gumroad Discover. Drops to 5% + $0.50 for the rest of a month once your paid sales pass $20,000.", "5% on Free Forever, 2% on Plus, 0% on Pro."),
+      ("Card and PayPal fees", "On top for direct sales: card processing 2.9% + $0.30, or PayPal fees. Discover's 30% includes processing.", "On top on every plan, at PayPal's or Stripe's standard rates (Stripe's US card rate is 2.9% + $0.30)."),
+      ("Kept on a $10 ebook (US card)", "About $7.91 ($1.50 fee + about $0.59 processing).", "About $8.91 on Free ($0.50 fee + about $0.59 processing); about $9.21 on Plus before the $29 monthly fee."),
+      ("Sales tax and VAT", "Merchant of record since Jan 1, 2025: collects and remits sales tax where it has obligations, worldwide.", "Says it calculates, collects and remits US and Canadian sales tax and EU/UK VAT for you."),
+      ("What you can sell", "Digital products, ebooks, courses, tutorials and memberships.", "Digital downloads, courses, coaching, memberships and subscriptions, software and physical products; same features on every plan."),
+      ("Getting paid", "Direct deposit or PayPal, depending on your country.", "Deposited to your PayPal or Stripe account right after each sale."),
+    ],
+    body=[
+      ("Where a shop fits next to Substack", "Substack already runs your paid subscriptions, so the job here is a one-time product: a guide built from your best posts, a template you use yourself, a short course. Link it at the bottom of related posts and on your About page. Avoid selling a second monthly membership on either platform; it splits the readers who would otherwise upgrade to your paid tier."),
+      ("The fee math", "On a $10 ebook bought with a US card, Gumroad takes $1.50 (10% + $0.50) and card processing takes about $0.59, so you keep about $7.91. Payhip's free plan takes $0.50 (5%) plus the same processing, so you keep about $8.91. Ten sales a month is a $10 difference; a hundred is $100. Payhip Plus ($29/mo, 2%) only beats its free plan once you sell more than about $967 a month, and Pro ($99/mo, 0%) beats Free above about $1,980 a month."),
+      ("Taxes", "Both take sales tax off your plate in the places most Substack readers live. Gumroad goes further as merchant of record worldwide. Payhip names the US, Canada, the UK and the EU. Neither handles your income tax."),
+      ("Our pick", "Starting out, or selling one product a few times a month: Payhip Free keeps more per sale and costs nothing to set up. Already on Gumroad with buyers and reviews there, or selling a lot internationally: staying on Gumroad is reasonable, just price with its real fee in mind. Tips instead of products: see Ko-fi vs Buy Me a Coffee."),
+    ],
+    sources=[
+      ("Gumroad pricing", "https://gumroad.com/pricing"),
+      ("Gumroad Help Center: Gumroad's fees", "https://gumroad.com/help/article/66-gumroads-fees"),
+      ("Payhip pricing (plans and FAQ)", "https://payhip.com/pricing"),
+      ("Payhip features (tax compliance, what you can sell)", "https://payhip.com/features"),
+      ("Stripe pricing (US card rate)", "https://stripe.com/pricing"),
     ]),
   dict(slug="ko-fi-vs-buy-me-a-coffee-substack", a="ko-fi", b="buy-me-a-coffee", checked="2026-11-29",
     title="Ko-fi vs Buy Me a Coffee for Substack writers: tip jar fees compared",
@@ -1396,7 +1424,7 @@ def spon_guide():
 </ul>
 
 <h2>7. Other ways to earn beyond paid subscriptions</h2>
-<p>If sponsors aren't a fit yet, sell something of your own with {L('gumroad')} (no monthly fee; it collects sales tax for you as merchant of record) or add a tip jar with {L('ko-fi')} (one-off tips are fee-free on Ko-fi Free). Fees compared on the <a href="/compare/gumroad-vs-ko-fi-substack/">Gumroad vs Ko-fi page</a>.</p>
+<p>If sponsors aren't a fit yet, sell something of your own with {L('gumroad')} (no monthly fee; it collects sales tax for you as merchant of record) or add a tip jar with {L('ko-fi')} (one-off tips are fee-free on Ko-fi Free). Fees compared on the <a href="/compare/gumroad-vs-ko-fi-substack/">Gumroad vs Ko-fi page</a> and, for a cheaper per-sale shop, the <a href="/compare/gumroad-vs-payhip-substack/">Gumroad vs Payhip page</a>.</p>
 
 <h2>Tools mentioned in this guide</h2><ul>{tl}</ul>
 <h2>Sources</h2><ul>

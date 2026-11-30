@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "categories": [
     {
       "slug": "growth",
@@ -396,14 +396,14 @@
       "category": "analytics",
       "pricing": "Free for publications under 1,000 subscribers. Above that, the price is unclear: its Chrome Web Store listing says Pro $19.99/month, while its website said $9.99 one-time when we last loaded it (2026-10-31). Confirm in the extension before paying.",
       "free_plan": true,
-      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28 and 2026-11-29, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
+      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29 and 2026-11-30, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
       "best_for": "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
-      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Nov 29); its two price listings disagree, and it is small and new (v1.0.0, 2 ratings on the Chrome Web Store).",
+      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Nov 30); its two price listings disagree, and it is small and new (v1.0.0, 2 ratings on the Chrome Web Store).",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
-      "verified_on": "2026-11-29",
-      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
+      "verified_on": "2026-11-30",
+      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
     },
     {
       "slug": "plotstack",
@@ -540,14 +540,14 @@
       "category": "social",
       "pricing": "Free plan ($0, no card: 1 connected account per platform, a small number of posts repurposed free, 30 days of analytics, a link-in-bio page); Starter $35/mo or $350/yr; Pro $79/mo or $790/yr; Agency from $179/mo or $1,790/yr (25 clients, custom pricing above that). Prices in USD.",
       "free_plan": true,
-      "pricing_source": "official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28 and 2026-11-29, unchanged)",
+      "pricing_source": "official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28, 2026-11-29 and 2026-11-30, unchanged)",
       "best_for": "Automatically distributing video and podcast clips across platforms",
       "verdict": "Saves real time if you make video or audio and post clips to several networks. Pure text writers don't need it, and it doesn't post to Substack itself. The new free plan is enough to test whether automatic cross-posting fits your routine before paying.",
       "affiliate_program": "yes",
       "affiliate_url": "https://repurpose.io/become-an-affiliate/",
       "substack_specific": false,
-      "verified_on": "2026-11-29",
-      "notes": "Changed 2026-11-27: the pricing page now shows a Free plan. Its plan card says 20 posts repurposed free while the FAQ on the same page says 10 pieces of content, so expect a small allowance. The page's FAQ text still describes a 14-day free trial. Time-limited: a Black Friday banner offered the first month for $7, ending Monday night (Nov 30, 2026); still shown on 2026-11-28 and 2026-11-29."
+      "verified_on": "2026-11-30",
+      "notes": "Changed 2026-11-27: the pricing page now shows a Free plan. Its plan card says 20 posts repurposed free while the FAQ on the same page says 10 pieces of content, so expect a small allowance. The page's FAQ text still describes a 14-day free trial. Time-limited: a Black Friday banner offered the first month for $7, ending Monday night (Nov 30, 2026); still shown on 2026-11-28, 2026-11-29 and the morning of 2026-11-30."
     },
     {
       "slug": "canva",
@@ -748,14 +748,14 @@
       "category": "editing",
       "pricing": "Free (500 words at a time, 2 runs per report a day, 10 Rephrases a day); Premium $10/mo billed yearly ($120) or $30/mo monthly; Premium Pro $12/mo billed yearly ($144) or $36/mo monthly. Lifetime options and a 3-day money-back guarantee on yearly and lifetime plans.",
       "free_plan": true,
-      "pricing_source": "official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27, 2026-11-28 and 2026-11-29: regular prices unchanged; Black Friday sale shown) + prowritingaid.com/integrations",
+      "pricing_source": "official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-29 and 2026-11-30: regular prices unchanged; Black Friday sale shown, renamed Cyber Monday sale on 2026-11-30) + prowritingaid.com/integrations",
       "best_for": "Deep style reports for long-form and fiction writers",
       "verdict": "More thorough reports than Grammarly. Worth trying if you write long essays or serialized fiction.",
       "affiliate_program": "yes",
       "affiliate_url": "https://prowritingaid.com/affiliates",
       "substack_specific": false,
-      "verified_on": "2026-11-29",
-      "notes": "Time-limited: ProWritingAid's pricing page showed a Black Friday sale on 2026-11-21 (yearly Premium $60, yearly Premium Pro $72, lifetime $199.50 / $349.50), ending Sun Nov 29, 2026 at 23:59 PT (still shown on 2026-11-28 and the morning of 2026-11-29 with the same prices). Regular prices above apply after that."
+      "verified_on": "2026-11-30",
+      "notes": "Time-limited: ProWritingAid's pricing page showed a Black Friday sale on 2026-11-21 (yearly Premium $60, yearly Premium Pro $72, lifetime $199.50 / $349.50), first advertised as ending Sun Nov 29, 2026 at 23:59 PT. On the morning of 2026-11-30 the page showed the same prices as a Cyber Monday sale (50% off yearly and lifetime plans, plus 14 workbooks), ending Mon Nov 30, 2026 at 23:59 PT. Regular prices above apply after that."
     },
     {
       "slug": "headline-studio",
@@ -982,6 +982,22 @@
       "notes": "Feature table (2026-11-28): Free includes saved web pages, read later, Google News alerts, search in feeds, load full content, send to email, PDF export, saving to other platforms (Evernote, OneNote, Raindrop.io, Instapaper, Google Drive, Dropbox, Readwise), and an ad-free view; translations 10 and text-to-speech 5 articles a day. Newsletter feeds (20), web feeds for sites without RSS (20), rules (30), filters (50), article summaries, Zapier/IFTTT/n8n and offline reading are Pro only."
     },
     {
+      "slug": "calendly",
+      "name": "Calendly",
+      "url": "https://calendly.com/",
+      "category": "planning",
+      "pricing": "Free forever (one event type, one calendar connection, unlimited one-on-one meetings, customizable booking page); Standard $10/seat/mo billed yearly or $12 monthly (unlimited event types, up to 6 calendars, automated reminders, Stripe/PayPal payments); Teams $16/seat/mo yearly or $20 monthly. Only the host needs a seat.",
+      "free_plan": true,
+      "pricing_source": "official site (calendly.com/pricing plan cards, USD price data and feature comparison table; checked 2026-11-30)",
+      "best_for": "Booking interview calls, guest chats and paid consults without email back-and-forth",
+      "verdict": "If you interview other writers or experts for your posts, a free Calendly link with one \"20-minute interview\" event type saves the scheduling emails, and guests don't need an account. The free plan is enough for that. Pay for Standard only if you want automatic reminders, more than one type of call, or to take payment for consults. Substack has no booking feature of its own.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": false,
+      "verified_on": "2026-11-30",
+      "notes": null
+    },
+    {
       "slug": "google-trends",
       "name": "Google Trends",
       "url": "https://trends.google.com/",
@@ -1050,15 +1066,15 @@
       "name": "Claude",
       "url": "https://claude.ai/",
       "category": "ai",
-      "pricing": "Free; Pro $20/mo or $17/mo billed annually.",
+      "pricing": "Free; Pro $20/mo or $17/mo billed annually ($200 up front); Max $100/mo; Ultra $200/mo.",
       "free_plan": true,
-      "pricing_source": "claude.com/pricing (Pro: $17/mo with annual billing, $200 billed up front; $20 billed monthly; Max from $100/mo)",
+      "pricing_source": "claude.com/pricing (Pro: $17/mo with annual billing, $200 billed up front; $20 billed monthly; Max $100/mo; new Ultra plan $200/mo; re-checked 2026-11-30)",
       "best_for": "Long-document feedback, structural edits and drafting help",
       "verdict": "Particularly good at critiquing long drafts. The same caution about voice applies.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-10-27",
+      "verified_on": "2026-11-30",
       "notes": null
     },
     {
@@ -1354,16 +1370,32 @@
       "name": "Gumroad",
       "url": "https://gumroad.com/",
       "category": "monetization",
-      "pricing": "No monthly fee; 10% + $0.50 per transaction on direct sales (profile or direct links); 30% on sales through Gumroad Discover.",
+      "pricing": "No monthly fee; 10% + $0.50 per transaction on direct sales (profile or direct links), plus card processing (2.9% + $0.30) or PayPal fees on top; 30% on sales through Gumroad Discover (processing included). Direct sales drop to 5% + $0.50 for the rest of any month in which your paid sales pass $20,000.",
       "free_plan": true,
-      "pricing_source": "official site (gumroad.com/pricing, re-checked 2026-11-24: unchanged)",
+      "pricing_source": "official site (gumroad.com/pricing, re-checked 2026-11-30: unchanged) + Gumroad Help Center 'Gumroad's fees' (checked 2026-11-30)",
       "best_for": "Selling ebooks, templates and guides alongside your newsletter",
-      "verdict": "The simplest way to sell a digital product to your readers. Fees are high per sale but there's no fixed cost, and Gumroad acts as merchant of record, collecting and remitting sales tax for you.",
+      "verdict": "The simplest way to sell a digital product to your readers. Fees are high per sale (on a $10 ebook you keep about $7.91 after the 10% + $0.50 fee and card processing) but there's no fixed cost, and Gumroad acts as merchant of record, collecting and remitting sales tax for you. If you expect steady sales, Payhip's free plan (5% plus processing) keeps more per sale.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-11-24",
-      "notes": null
+      "verified_on": "2026-11-30",
+      "notes": "Corrected 2026-11-30: Gumroad's help center says the 10% + $0.50 direct-sale fee does not include credit card processing (2.9% + $0.30) or PayPal fees; earlier versions of this listing and our Gumroad vs Ko-fi page implied processing was included. Discover marketplace sales (30%) do include processing."
+    },
+    {
+      "slug": "payhip",
+      "name": "Payhip",
+      "url": "https://payhip.com/",
+      "category": "monetization",
+      "pricing": "Free Forever: $0/mo + 5% transaction fee; Plus $29/mo + 2%; Pro $99/mo, no transaction fee. Every plan has the same features, unlimited products and revenue. PayPal/Stripe processing fees apply on top on all plans.",
+      "free_plan": true,
+      "pricing_source": "official site (payhip.com/pricing plans and FAQ + payhip.com/features; checked 2026-11-30)",
+      "best_for": "Selling ebooks, templates, courses or a small membership with a lower per-sale fee than Gumroad",
+      "verdict": "A cheaper way to sell a digital product to your readers: the free plan takes 5% per sale (plus PayPal or Stripe fees) against Gumroad's 10% + $0.50, so on a $10 ebook you keep about $8.91 instead of $7.91. Payhip says it calculates, collects and remits US, Canadian, UK and EU sales tax/VAT for you, and money lands in your PayPal or Stripe account right after each sale. The paid plans only pay off at volume: Plus beats Free above about $967 a month in sales. Don't use its memberships to compete with your own Substack paid tier.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": false,
+      "verified_on": "2026-11-30",
+      "notes": "Payhip's pricing FAQ says sales are deposited to you immediately after each transaction and that PayPal and Stripe charge their standard rates on every plan. Fee example assumes Stripe's standard US card rate (2.9% + $0.30, stripe.com/pricing)."
     },
     {
       "slug": "ko-fi",
