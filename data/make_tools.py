@@ -39,7 +39,8 @@ V34 = "2026-11-27"  # entries added or re-checked in the 2026-11-27 daily ops pa
 V35 = "2026-11-28"  # entries added or re-checked in the 2026-11-28 daily ops pass
 V36 = "2026-11-29"  # entries added or re-checked in the 2026-11-29 daily ops pass
 V37 = "2026-11-30"  # entries added or re-checked in the 2026-11-30 daily ops pass
-UPDATED = V37
+V38 = "2026-12-01"  # entries added or re-checked in the 2026-12-01 daily ops pass
+UPDATED = V38
 def slug(n): return re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-')
 T = []
 def add(name,url,cat,pricing,best_for,verdict,aff=None,aff_url=None,substack_specific=False,pricing_source="official site",notes=None,free_plan=None,verified=None):
@@ -235,12 +236,12 @@ add("Taplio","https://taplio.com/","social",
  "Effective for LinkedIn but expensive. Only worth it if LinkedIn is a primary acquisition channel. Its automation features (auto-DMs, bulk connection requests) are best left off if you want your LinkedIn presence to sound like you.",
  aff=True, aff_url="https://taplio.com/affiliates", free_plan=False, verified=V19, pricing_source="official site (taplio.com/pricing, monthly prices re-checked 2026-11-11; yearly toggle shows -25%)")
 add("Repurpose.io","https://repurpose.io/","social",
- "Free plan ($0, no card: 1 connected account per platform, a small number of posts repurposed free, 30 days of analytics, a link-in-bio page); Starter $35/mo or $350/yr; Pro $79/mo or $790/yr; Agency from $179/mo or $1,790/yr (25 clients, custom pricing above that). Prices in USD.",
+ "Free plan ($0, no card: 1 connected account per platform, 10 posts repurposed free, 30 days of analytics, a link-in-bio page); Starter $35/mo or $350/yr; Pro $79/mo or $790/yr; Agency from $179/mo or $1,790/yr (25 clients, custom pricing above that). Prices in USD.",
  "Automatically distributing video and podcast clips across platforms",
  "Saves real time if you make video or audio and post clips to several networks. Pure text writers don't need it, and it doesn't post to Substack itself. The new free plan is enough to test whether automatic cross-posting fits your routine before paying.",
- aff=True, aff_url="https://repurpose.io/become-an-affiliate/", free_plan=True, verified=V37,
- pricing_source="official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28, 2026-11-29 and 2026-11-30, unchanged)",
- notes="Changed 2026-11-27: the pricing page now shows a Free plan. Its plan card says 20 posts repurposed free while the FAQ on the same page says 10 pieces of content, so expect a small allowance. The page's FAQ text still describes a 14-day free trial. Time-limited: a Black Friday banner offered the first month for $7, ending Monday night (Nov 30, 2026); still shown on 2026-11-28, 2026-11-29 and the morning of 2026-11-30.")
+ aff=True, aff_url="https://repurpose.io/become-an-affiliate/", free_plan=True, verified=V38,
+ pricing_source="official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28, 2026-11-29 and 2026-11-30, unchanged; re-checked 2026-12-01: Free plan card now says 10 posts, paid prices unchanged)",
+ notes="Changed 2026-11-27: the pricing page now shows a Free plan; on 2026-12-01 its card says 10 posts repurposed free (it said 20 earlier). The page's FAQ text still describes a 14-day free trial. Its Black Friday $7 first-month offer was advertised to end Monday night (Nov 30, 2026); on 2026-12-01 the banner showed a Cyber Monday deal of $3 for the first month, still saying it ends Monday night, so don't count on it.")
 
 # ---------- Design ----------
 add("Canva","https://www.canva.com/","design",
@@ -318,8 +319,8 @@ add("ProWritingAid","https://prowritingaid.com/","editing",
  "Free (500 words at a time, 2 runs per report a day, 10 Rephrases a day); Premium $10/mo billed yearly ($120) or $30/mo monthly; Premium Pro $12/mo billed yearly ($144) or $36/mo monthly. Lifetime options and a 3-day money-back guarantee on yearly and lifetime plans.",
  "Deep style reports for long-form and fiction writers",
  "More thorough reports than Grammarly. Worth trying if you write long essays or serialized fiction.",
- aff=True, aff_url="https://prowritingaid.com/affiliates", free_plan=True, verified=V37, pricing_source="official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-29 and 2026-11-30: regular prices unchanged; Black Friday sale shown, renamed Cyber Monday sale on 2026-11-30) + prowritingaid.com/integrations",
- notes="Time-limited: ProWritingAid's pricing page showed a Black Friday sale on 2026-11-21 (yearly Premium $60, yearly Premium Pro $72, lifetime $199.50 / $349.50), first advertised as ending Sun Nov 29, 2026 at 23:59 PT. On the morning of 2026-11-30 the page showed the same prices as a Cyber Monday sale (50% off yearly and lifetime plans, plus 14 workbooks), ending Mon Nov 30, 2026 at 23:59 PT. Regular prices above apply after that.")
+ aff=True, aff_url="https://prowritingaid.com/affiliates", free_plan=True, verified=V38, pricing_source="official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30 and 2026-12-01: regular prices unchanged; Black Friday sale shown, renamed Cyber Monday sale on 2026-11-30 and Cyber Week sale on 2026-12-01) + prowritingaid.com/integrations",
+ notes="Time-limited: on 2026-12-01 ProWritingAid's pricing page still showed its sale, now called a Cyber Week sale (yearly Premium $60, yearly Premium Pro $72, lifetime $199.50 / $349.50, plus 14 workbooks). The sale was first advertised to end Nov 29, then Nov 30; the page's promotion settings now run to Thu Dec 3, 2026 at 23:59 PT, but no end date is printed on the page, so treat it as ending any day. Regular prices above apply after that.")
 add("Headline Studio","https://coschedule.com/headline-studio","editing",
  "Free Basic plan with 10 credits a month (headline scoring and idea generation). Premium from $4/mo or $29/yr for 25 credits, up to $34/mo or $299/yr for unlimited; unused credits don't carry over.",
  "Scoring and brainstorming post titles, which on Substack double as your email subject line",
@@ -413,6 +414,11 @@ add("Calendly","https://calendly.com/","planning",
  "Booking interview calls, guest chats and paid consults without email back-and-forth",
  "If you interview other writers or experts for your posts, a free Calendly link with one \"20-minute interview\" event type saves the scheduling emails, and guests don't need an account. The free plan is enough for that. Pay for Standard only if you want automatic reminders, more than one type of call, or to take payment for consults. Substack has no booking feature of its own.",
  free_plan=True, verified=V37, pricing_source="official site (calendly.com/pricing plan cards, USD price data and feature comparison table; checked 2026-11-30)")
+add("Cal.com","https://cal.com/","planning",
+ "Free forever for one user (unlimited booking links and calendar connections, unlimited meetings, email and SMS notifications, Stripe and PayPal payments, no credit card). Teams $12 per user/mo billed yearly (Cal.com says yearly saves 25%), adds round-robin, recurring events and removes Cal.com branding; Organizations $28 per user/mo yearly; Enterprise custom.",
+ "A free booking link with several call types (interviews, collab chats, paid consults) for a solo writer",
+ "The free alternative to Calendly when you need more than one kind of call: Calendly's free plan allows one event type, while Cal.com's free plan has unlimited links and can take Stripe or PayPal payment for a consult. Its booking page shows Cal.com branding unless you pay for Teams. If one \"20-minute interview\" link is all you need, either free plan works.",
+ free_plan=True, verified=V38, pricing_source="official site (cal.com/pricing plan cards and feature breakdown; checked 2026-12-01; only yearly per-user prices are shown)")
 add("Google Trends","https://trends.google.com/","planning",
  "Free.",
  "Checking whether a topic is rising before you write about it",
@@ -524,6 +530,11 @@ add("Linktree","https://linktr.ee/","embeds",
  "A link-in-bio page that points social followers to your Substack",
  "Fine for bios, but your Substack's /subscribe link can often serve as the link on its own. Only pay if you need the analytics.",
  free_plan=True, verified=V32, pricing_source="official site (linktr.ee/s/pricing, US prices, re-checked 2026-11-25: unchanged)")
+add("Carrd","https://carrd.co/","embeds",
+ "Free: up to 3 one-page sites with Carrd's core features and \"Made with Carrd\" branding. Pro is billed yearly: Pro Lite from $9/yr (no branding, no custom domain), Pro Standard from $19/yr (custom domain, forms, embeds, analytics; 10 sites), Pro Plus $49/yr. Pay with card or PayPal; 7-day Pro trial.",
+ "A cheap one-page home for your writing on your own domain, with a link or signup form pointing to your Substack",
+ "The cheapest way to put your newsletter on a domain you own: Pro Standard is $19 a year. To show Substack's signup embed (or a Supascribe form) you need Pro Standard, because Carrd's Embed element requires it. The free plan works if a big Subscribe button linking to your Substack is enough. Skip it if your Substack page already does the job; most writers don't need a second site.",
+ free_plan=True, verified=V38, pricing_source="official site (carrd.co home page + carrd.co/pro plan comparison + Carrd docs 'Embedding Custom Code': Embed element requires Pro Standard or higher; checked 2026-12-01)")
 
 # ---------- Sponsorships & monetization ----------
 add("Paved","https://www.paved.com/","monetization",
