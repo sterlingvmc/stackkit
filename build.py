@@ -712,7 +712,7 @@ def layout(path, title, desc, body, jsonld=None, js=False, current=None):
 <main id="main">{TOPCTA if (path == "/" or path.startswith("/tools/") or path.startswith("/compare/")) else ""}{body}</main>
 <footer class="site"><div class="wrap cols">
 <div><strong>{BRAND}</strong><br>{e(TAGLINE)}.<br>Independent. Not affiliated with, sponsored by, or endorsed by Substack Inc.</div>
-<div><a href="/">Directory</a><br><a href="/guides/{GUIDE_SLUG}/">Best tools to grow your Substack in 2026</a><br><a href="/free-substack-tools/">Free tools for Substack writers</a><br><a href="/substack-notes-schedulers/">Substack Notes schedulers compared</a><br><a href="/guides/substack-seo-guide/">Substack SEO guide</a><br><a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a><br><a href="/guides/substack-notes-guide/">Substack Notes guide</a><br><a href="/guides/substack-sponsorships-guide/">Substack sponsorships guide</a><br><a href="/guides/substack-images-guide/">Substack images guide</a><br><a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a><br>{''.join(f'<a href="/compare/{c["slug"]}/">{e(BY[c["a"]]["name"])} vs {e(BY[c["b"]]["name"])}</a><br>' for c in COMPARISONS)}<a href="/compare/">All comparisons</a><br><a href="/feature/">Feature your tool</a><br><a href="/about/">About &amp; disclosures</a></div>
+<div><a href="/">Directory</a><br><a href="/guides/{GUIDE_SLUG}/">Best tools to grow your Substack in 2026</a><br><a href="/free-substack-tools/">Free tools for Substack writers</a><br><a href="/substack-notes-schedulers/">Substack Notes schedulers compared</a><br><a href="/guides/substack-seo-guide/">Substack SEO guide</a><br><a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a><br><a href="/guides/substack-notes-guide/">Substack Notes guide</a><br><a href="/guides/substack-sponsorships-guide/">Substack sponsorships guide</a><br><a href="/guides/substack-images-guide/">Substack images guide</a><br><a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a><br><a href="/guides/substack-stats-guide/">Substack stats guide</a><br>{''.join(f'<a href="/compare/{c["slug"]}/">{e(BY[c["a"]]["name"])} vs {e(BY[c["b"]]["name"])}</a><br>' for c in COMPARISONS)}<a href="/compare/">All comparisons</a><br><a href="/feature/">Feature your tool</a><br><a href="/about/">About &amp; disclosures</a></div>
 <div>Some links may be affiliate links; it never changes our verdicts.<br>Data last updated {e(data['generated'])}.<br><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap</a></div>
 </div></footer>
 {'<script src="/assets/app.js" defer></script>' if js else '<script src="/assets/app.js" defer></script>'}
@@ -768,7 +768,7 @@ def home():
 <div class="grid" id="grid">{grid}</div><p class="empty" id="empty">No tools match. Try a broader search.</p></div>
 <section class="block"><div class="wrap"><h2>Browse by use case</h2><p class="sub">Every category page lists tools with pricing and verdicts.</p><div class="cats">{cats}</div></div></section>
 <section class="block"><div class="wrap"><h2>New here? Start with the guide</h2><p class="sub">Our long-form guide picks the tools that matter at each stage, from $0 to a full paid-newsletter stack.</p>
-<a class="btn" href="/guides/{GUIDE_SLUG}/">Read: Best tools to grow your Substack in 2026 →</a> <a class="btn" href="/free-substack-tools/">Or start with the free tools →</a> <a class="btn" href="/guides/substack-seo-guide/">Get found on Google: Substack SEO guide →</a> <a class="btn" href="/guides/substack-recommendations-guide/">Grow with recommendations and lists →</a> <a class="btn" href="/guides/substack-notes-guide/">Grow on Substack Notes →</a> <a class="btn" href="/guides/substack-sponsorships-guide/">Land your first sponsor →</a> <a class="btn" href="/guides/substack-images-guide/">Get your Substack images right →</a> <a class="btn" href="/guides/substack-paid-subscriptions-guide/">Turn on paid subscriptions →</a></div></section>
+<a class="btn" href="/guides/{GUIDE_SLUG}/">Read: Best tools to grow your Substack in 2026 →</a> <a class="btn" href="/free-substack-tools/">Or start with the free tools →</a> <a class="btn" href="/guides/substack-seo-guide/">Get found on Google: Substack SEO guide →</a> <a class="btn" href="/guides/substack-recommendations-guide/">Grow with recommendations and lists →</a> <a class="btn" href="/guides/substack-notes-guide/">Grow on Substack Notes →</a> <a class="btn" href="/guides/substack-sponsorships-guide/">Land your first sponsor →</a> <a class="btn" href="/guides/substack-images-guide/">Get your Substack images right →</a> <a class="btn" href="/guides/substack-paid-subscriptions-guide/">Turn on paid subscriptions →</a> <a class="btn" href="/guides/substack-stats-guide/">Read your Substack stats →</a></div></section>
 {SIGNUP}"""
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE_URL + "/", "description": TAGLINE,
           "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/?q={search_term_string}", "query-input": "required name=search_term_string"}}
@@ -800,7 +800,13 @@ CAT_NOTES["monetization"] = ('<div class="card" style="margin:18px 0"><h2 style=
                '<a href="https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost" target="_blank" rel="noopener">Substack Help: fees ↗</a></p>'
                '<p>Setup, fees worked out, founding plans, paywalls, discounts and Boost are in our <a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a>. The tools below are for income on top of that.</p></div>')
 
+CAT_NOTES["analytics"] = ('<div class="card" style="margin:18px 0"><h2 style="margin-top:0">Start with Substack\'s own stats</h2>'
+               '<p>Substack\'s dashboard already shows open rate, engagement rate and new subscribers for each post, and Analytics → Sources shows where visitors and subscribers came from. Open rate misses readers who block images or use mail-privacy features, and since October 14, 2026 Substack doesn\'t record email opens from subscribers in France or Italy. '
+               '<a href="https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics" target="_blank" rel="noopener">Substack Help: metrics ↗</a></p>'
+               '<p>What every number means, how to connect Google Analytics and tag the links you share, and a monthly routine are in our <a href="/guides/substack-stats-guide/">Substack stats guide</a>. Add the tools below when you need more than that.</p></div>')
+
 CAT_LLMS = {
+    "analytics": "Note: start with Substack's built-in stats (post page: open rate, engagement rate, new subscribers; Analytics > Sources: visitors and subscribers by source; Subscribers tab: activity stars, subscription source). Opens are recorded via image loading or app views, so readers who block images or use mail-privacy features may be missed; since Oct 14, 2026 email opens from subscribers in France or Italy aren't recorded. Google Analytics connects in Settings > Analytics (GA4 ID starting G-). Sources: https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics and https://support.substack.com/hc/en-us/articles/360044139052-How-are-Opens-captured-on-Substack. Full guide: https://stackkit.ink/guides/substack-stats-guide/",
     "editing": "Note: on Substack the post title is also the email subject line; the separate SEO title/description in post settings only affect search results (Substack recommends an SEO title under 60 characters; source: https://on.substack.com/p/substack-seo-guide). Publications with 200+ subscribers can run a built-in title test from the Publish page (\"Run a title test\"; suggested 50% of recipients for 1 hour; the winning title is sent to the rest automatically; source: https://support.substack.com/hc/en-us/articles/36026518014100-How-do-I-test-different-titles-for-email-newsletters-on-Substack). For brainstorming titles, Headline Studio has a free plan: https://stackkit.ink/tools/headline-studio/",
     "monetization": "Note: Substack's paid subscriptions are the main income source: Substack keeps 10%, Stripe 2.9% + $0.30 per US card payment plus 0.7% Billing; minimum $5/month and $30/year (USD); from Dec 1, 2026 Substack collects and remits sales tax/VAT at no extra cost. Sources: https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost and https://substack.com/taxes. Full guide: https://stackkit.ink/guides/substack-paid-subscriptions-guide/",
     "design": "Note: since Nov 12, 2026 Substack has a built-in website editor (seven themes; Mini-Editor and Full Editor for layouts, colors, fonts, header, hero, footer and logo on Home, Welcome and Post pages; not shown in the Substack app). Use it for your site's look and the tools below for images. Source: https://on.substack.com/p/your-substack-now-with-more-ways. Before uploading, compress large images with Squoosh (free, in-browser): https://stackkit.ink/tools/squoosh/. Image sizes, thumbnail cropping, free photo licenses and alt text: https://stackkit.ink/guides/substack-images-guide/",
@@ -852,6 +858,7 @@ def tool(t):
 {f'<p><a href="/guides/substack-sponsorships-guide/">Where {e(t["name"])} fits in our Substack sponsorships guide →</a></p>' if t["slug"] in SPON_TOOLS else ''}
 {f'<p><a href="/guides/substack-images-guide/">Where {e(t["name"])} fits in our Substack images guide →</a></p>' if t["slug"] in IMG_TOOLS else ''}
 {f'<p><a href="/guides/substack-paid-subscriptions-guide/">Where {e(t["name"])} fits in our Substack paid subscriptions guide →</a></p>' if t["slug"] in PAID_TOOLS else ''}
+{f'<p><a href="/guides/substack-stats-guide/">Where {e(t["name"])} fits in our Substack stats guide →</a></p>' if t["slug"] in STATS_TOOLS else ''}
 {f'<p><a href="/guides/{GUIDE_SLUG}/">See where {e(t["name"])} fits in our 2026 growth guide →</a></p>' if t['slug'] in GUIDE_TOOLS else f'<p><a href="/guides/{GUIDE_SLUG}/">Read our 2026 growth guide →</a></p>'}</div>"""
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": t["name"], "url": t["url"], "applicationCategory": "BusinessApplication",
           "description": t["best_for"], "review": {"@type": "Review", "author": {"@type": "Organization", "name": BRAND}, "reviewBody": t["verdict"]}}
@@ -1674,6 +1681,123 @@ def paid_guide():
     write(PAID_SLUG, layout(PAID_SLUG, f"Substack paid subscriptions guide: pricing, fees, taxes (2026) | {BRAND}",
         "How to turn on paid subscriptions on Substack: $5/$30 minimums, what Substack and Stripe take, the Dec 1, 2026 sales tax change, founding member plans, price changes, paywalls, discounts, trials and Boost.", body, ld, current=PAID_SLUG), "0.9")
 
+# ---------------- Substack stats guide (long-form) ----------------
+STATS_SLUG = "/guides/substack-stats-guide/"
+STATS_TOOLS = ["google-analytics", "google-search-console", "data-studio", "bitly", "stackstats"]
+# Every claim checked 2026-12-02 on the Substack help center and Google pages listed at the bottom of the page.
+def stats_guide():
+    tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in STATS_TOOLS if s in BY)
+    body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack stats</div>
+<h1>Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)</h1>
+<p class="small">Updated 2026-12-02 · Every definition checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
+<p><strong>The short version:</strong> Substack's dashboard already answers the questions most writers have. Use a post's page for open rate, engagement and new subscribers, <strong>Analytics → Sources</strong> to see where readers and subscribers come from, and the <strong>Subscribers</strong> tab to see who reads. Open rate undercounts readers who block images or use privacy features, so watch the trend rather than the exact number. Connect Google Analytics in Settings when you want more detail, and tag the links you share elsewhere so you can tell those channels apart.</p>
+
+<h2>1. Where your stats live</h2>
+<p>Substack puts stats in four places in the dashboard sidebar:</p>
+<ul>
+<li><strong>Home</strong>: an overview. Free publications see total subscribers and views; paid publications also see paid subscribers and gross annualized revenue.</li>
+<li><strong>Posts</strong>: each post's numbers, on tabs for Overview, Reach, Engagement, Growth and Discussion.</li>
+<li><strong>Analytics → Stats</strong>: detailed reports, including a posts table you can sort, add columns to and download as a CSV.</li>
+<li><strong>Analytics → Sources</strong>: unique visitors, new subscribers and (for paid publications) new revenue by where people came from, with markers showing when you published posts and Notes.</li>
+</ul>
+<p>If the numbers on Home distract you, Settings → Privacy has a <strong>Hide stats</strong> toggle.</p>
+
+<h2>2. What open rate really measures</h2>
+<p>Open rate is the share of subscribers who received a post and then viewed it, in email or in the Substack app. Each subscriber counts once, however many times they open it. Substack records an email open when the reader's mail app loads the images (each email carries a tracking pixel unique to that subscriber), and an app open when they view the post in the app.</p>
+<p>Several things are <strong>not</strong> counted:</p>
+<ul>
+<li>Opens within seconds of delivery, which are usually security scanners.</li>
+<li>A link click without a view.</li>
+<li>Emails read with images turned off, unless the same person views the post in the app.</li>
+<li>Readers of a forwarded copy: the open is credited to the original subscriber and doesn't add a new opener.</li>
+<li>Email opens from subscribers currently in France or Italy, for emails sent after October 14, 2026 (a privacy rule). Those subscribers are left out of the open rate calculation entirely, so they don't drag it down, but their activity can look lower than it is in subscriber filters.</li>
+</ul>
+<p>Substack also changed how it counts delivery and opens in the app so app readers are fully included, and says rates may rise on new and older posts as a result. Two practical takeaways: compare a post with your own recent posts rather than with other writers' numbers, and don't remove "inactive" subscribers on open data alone. Substack's help center notes that privacy features such as Apple Mail's stop senders from knowing when someone opens an email.</p>
+
+<h2>3. The numbers on each post</h2>
+<div class="table-wrap"><table class="cmp"><thead><tr><th>Metric</th><th>What it means (Substack's definition)</th></tr></thead><tbody>
+<tr><td>Total views</td><td>Every view on the web, in email and in the app. One person viewing five times counts as five.</td></tr>
+<tr><td>Recipients</td><td>Subscribers who were sent the post by email or in the app, counted once each.</td></tr>
+<tr><td>Delivery rate (Reach tab)</td><td>The share of subscribers who received the post.</td></tr>
+<tr><td>Open rate</td><td>The share of recipients who viewed it, counted once each.</td></tr>
+<tr><td>Engagement rate</td><td>The share of subscribers who did something after opening: liked, clicked a link, shared or restacked, commented, read to the bottom, or watched or listened for 30+ seconds (or 90% of the media). Non-subscribers aren't included.</td></tr>
+<tr><td>Click-through rate (Engagement tab)</td><td>The share of subscribers who clicked a link after opening.</td></tr>
+<tr><td>Links clicked</td><td>How many openers clicked a link, with a count for each link.</td></tr>
+<tr><td>New subscribers</td><td>People who subscribed after reading this post, split into free and paid.</td></tr>
+<tr><td>Estimated revenue increase</td><td>(Admins only) The estimated rise in gross annualized revenue from paid subscriptions the post drove.</td></tr>
+</tbody></table></div>
+<p>For deciding what to write next, <strong>new subscribers</strong> and <strong>engagement rate</strong> say more than views. A post with modest views that brought in 20 subscribers is a better template than a viral one that brought in two. In Stats, add columns such as Likes, Comments, Shares and Emails opened under Display → Metrics, sort by Free subs, and download the table if you want to keep your own history.</p>
+
+<h2>4. Where readers come from</h2>
+<p>The Sources page uses Substack's own categories. The ones that cause the most confusion:</p>
+<ul>
+<li><strong>Direct</strong>: typed your address or used a bookmark, plus any visit that didn't pass referral data, so part of Direct is really "unknown".</li>
+<li><strong>Email clicks</strong>: came through a link in an email, including forwarded ones.</li>
+<li><strong>Onboarding</strong> (under Substack): subscribed through recommendations shown when they first joined Substack.</li>
+<li><strong>Trackbacks</strong> (under Substack): arrived from a link on someone else's Substack, such as a post, comment or homepage sidebar.</li>
+<li><strong>Other</strong> (under Substack): a link elsewhere on Substack, such as a profile page, inbox or direct message.</li>
+<li><strong>Direct to App</strong>: landed in the Substack app from an outside link whose source couldn't be identified.</li>
+<li><strong>Import, Gift, Pledge and Share</strong>: subscribers you imported, gift recipients, pledgers upgraded when you turned on payments, and people who clicked a link someone copied from Substack.</li>
+</ul>
+<p>Stats → <strong>Network</strong> groups subscribers another way: through the Substack app (Notes, Chat, Leaderboards), through other network features such as recommendations, with a saved card, with an existing Substack account, imported, or new accounts that came directly to you. If most of your growth shows up under the app and network groups, Notes and recommendations are working; our <a href="/guides/substack-notes-guide/">Notes guide</a> and <a href="/guides/substack-recommendations-guide/">recommendations guide</a> cover how to do more of both. Stats → <strong>Sharing</strong> lists your top sharers with the views and subscribers each one drove, and you can email them from there.</p>
+
+<h2>5. Who your readers are: the Subscribers tab</h2>
+<ul>
+<li><strong>Activity stars</strong> show how active a subscriber has been on your publication in the last month, from email opens and web views. They aren't ratings, and you can't give them. Five stars means the top 20% of your subscribers by days active. Zero stars can mean a new subscriber who hasn't received a post yet, or a mail app with privacy features that hide opens, so a reader can be loyal and still show zero.</li>
+<li><strong>Subscription source</strong> (add it under Display) tags how each free subscriber arrived, such as the Substack app or Google.</li>
+<li><strong>Filters and segments</strong> combine up to 10 conditions with And or Or (activity, paid status, country, sign-up date and more). Segments update automatically as people match or stop matching.</li>
+<li><strong>Export</strong> the full list or a filtered one as a CSV, with all columns or only the ones you've selected.</li>
+</ul>
+
+<h2>6. Paid publications: retention and revenue</h2>
+<p>Paid publications get two extra Stats tabs. <strong>Retention</strong> shows net growth, cohort analysis and churn on separate Paid and Free tabs (free retention data starts January 1, 2026). <strong>Unsubscribes</strong> lists each paid subscriber who cancelled, with the reason and feedback they gave. Gross annualized revenue on Home and the Subscribers tab is before Substack's and Stripe's fees; our <a href="/guides/substack-paid-subscriptions-guide/">paid subscriptions guide</a> works out what you actually keep.</p>
+
+<h2>7. Going further: Google Analytics, links you share and dashboards</h2>
+<p>In your publication's <strong>Settings → Analytics</strong> you can paste IDs for outside tools, and Substack loads them on your publication's pages:</p>
+<ul>
+<li><strong>Google Analytics</strong>: your GA4 Measurement ID (it starts with <code>G-</code>; Admin → Data Streams in Google Analytics). Substack says this tracks page views, traffic sources and conversions in far more detail than the built-in stats, and Google Analytics usually starts showing data within minutes of a visit.</li>
+<li><strong>Google Tag Manager</strong> (<code>GTM-</code> ID), if you already run several tracking tools.</li>
+<li><strong>Meta pixel</strong> and <strong>X pixel</strong>, to measure sign-ups from Facebook, Instagram or X ads.</li>
+<li><strong>Parse.ly</strong>, for publishers who already use it.</li>
+</ul>
+<p><strong>Tag the links you share.</strong> When you post your Substack link in a podcast description, on LinkedIn or in a guest post, add UTM parameters so Google Analytics can tell those visits apart. Google says to always use <code>utm_source</code>, <code>utm_medium</code> and <code>utm_campaign</code>, for example <code>https://yourname.substack.com/subscribe?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=december</code>. Substack's own Sources page keeps its categories, so read these campaigns in Google Analytics. If a link has to be short (a podcast read-out or print), a shortener such as {L('bitly')} counts clicks for you.</p>
+<p><strong>Search:</strong> {L('google-search-console')} shows the Google searches that find your posts; Substack says verification becomes available as a publication grows. Our <a href="/guides/substack-seo-guide/">SEO guide</a> covers what to do with it.</p>
+<p><strong>One dashboard:</strong> {L('data-studio')} (Google's free report builder, called Looker Studio until April 2026) can put Google Analytics, Search Console and a Google Sheet of your Substack CSV exports on one page. Worth an hour to set up once you check those numbers every month; skip it until then.</p>
+
+<h2>8. A 20-minute monthly routine</h2>
+<ol>
+<li>On Stats → Posts, sort the last month by Free subs and note your top two posts. Ask what they have in common: topic, format or where they were shared.</li>
+<li>On Sources, note your top three sources of new subscribers and whether any changed since last month.</li>
+<li>Check the open rate trend across your last five posts rather than any single number.</li>
+<li>On Subscribers, filter for readers with four or five stars who joined recently. They're good people to reply to or ask for feedback.</li>
+<li>If you're paid, read the reasons on Unsubscribes. One repeated reason is worth more than any chart.</li>
+<li>Write down one change to try next month, then check it the same way.</li>
+</ol>
+
+<h2>Tools mentioned in this guide</h2><ul>{tl}</ul>
+<p>More analytics tools, including Substack-specific extensions that rank your Notes, are in the <a href="/category/analytics/">Analytics category</a>.</p>
+<h2>Sources</h2><ul>
+<li><a href="https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics" target="_blank" rel="noopener">Substack Help Center: A guide to Substack metrics</a> (updated October 11, 2026: dashboard locations, post metrics, Stats tabs, Network groups, Sources definitions)</li>
+<li><a href="https://support.substack.com/hc/en-us/articles/360044139052-How-are-Opens-captured-on-Substack" target="_blank" rel="noopener">Substack Help Center: How are "Opens" captured on Substack?</a> (updated October 15, 2026)</li>
+<li><a href="https://support.substack.com/hc/en-us/articles/4415094770964-Where-can-I-see-how-readers-got-to-my-Substack-post" target="_blank" rel="noopener">Substack Help Center: Where can I see how readers got to my Substack post?</a></li>
+<li><a href="https://support.substack.com/hc/en-us/articles/360058529871-How-do-I-use-the-subscriber-dashboard-on-Substack" target="_blank" rel="noopener">Substack Help Center: How do I use the subscriber dashboard?</a> (updated November 25, 2026)</li>
+<li><a href="https://support.substack.com/hc/en-us/articles/6461334789652-What-are-the-stars-on-my-Subscribers-dashboard" target="_blank" rel="noopener">Substack Help Center: What are the stars on my Subscribers dashboard?</a></li>
+<li><a href="https://support.substack.com/hc/en-us/articles/52667879688980-How-do-I-use-the-Analytics-section-on-Substack" target="_blank" rel="noopener">Substack Help Center: How do I use the Analytics section on Substack?</a> (updated August 19, 2026)</li>
+<li><a href="https://support.google.com/analytics/answer/10917952" target="_blank" rel="noopener">Google Analytics Help: URL builders (UTM parameters)</a></li>
+<li><a href="https://docs.cloud.google.com/data-studio/welcome" target="_blank" rel="noopener">Google Cloud docs: Looker Studio is now called Data Studio</a></li>
+</ul>
+<p class="small">Substack's stats change; if something here no longer matches what you see, email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>. More: the <a href="/category/analytics/">Analytics tools</a> category, our <a href="/guides/{GUIDE_SLUG}/">2026 growth guide</a>, the <a href="/guides/substack-seo-guide/">Substack SEO guide</a> and <a href="/free-substack-tools/">free tools for Substack writers</a>.</p></div></div>{SIGNUP}"""
+    faq = [("What counts as an open on Substack?", "An open is recorded when a subscriber who received the post loads the images in the email (a tracking pixel) or views the post in the Substack app. Each subscriber counts once. Opens within seconds of delivery, clicks without a view, emails read with images off, and forwarded copies don't add opens."),
+           ("Why is my Substack open rate lower than I expected?", "Readers who block images or use mail-privacy features may not be recorded as opening, and since October 14, 2026 Substack doesn't record email opens from subscribers in France or Italy (they're left out of the calculation). Compare posts against your own recent average rather than other writers' numbers."),
+           ("What does Direct mean in Substack traffic sources?", "Direct means the visitor typed your address or used a bookmark, and it also includes visits that didn't pass referral data, so part of Direct is traffic from unknown sources."),
+           ("What do the stars next to Substack subscribers mean?", "They show how active the subscriber has been on your publication in the last month, from email opens and web views. Five stars means the top 20% of your subscribers by days active. Zero stars can mean they haven't received a post yet or their mail app hides opens."),
+           ("Can I use Google Analytics with Substack?", "Yes. Paste your GA4 Measurement ID (starting with G-) into Settings → Analytics and Substack loads Google Analytics on your publication's pages. Add UTM parameters to links you share elsewhere so Google Analytics can tell those channels apart.")]
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)", "dateModified": "2026-12-02",
+           "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}, "mainEntityOfPage": SITE_URL + STATS_SLUG},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    write(STATS_SLUG, layout(STATS_SLUG, f"Substack stats guide: open rate, sources, engagement, GA4 (2026) | {BRAND}",
+        "What Substack's stats mean, from its help center: how opens are counted (and missed), engagement rate, traffic sources like Direct and Trackbacks, subscriber activity stars, retention, Google Analytics and UTM links.", body, ld, current=STATS_SLUG), "0.9")
+
 # ---------------- Extras ----------------
 def extras():
     write("/404.html", layout("/404.html", f"Page not found | {BRAND}", "Page not found.",
@@ -1694,6 +1818,7 @@ def extras():
              f"- [Substack sponsorships guide]({SITE_URL}/guides/substack-sponsorships-guide/): how to land a first newsletter sponsor on Substack: Substack's rules (sponsored content allowed, must be disclosed, no ad-first publications), its Creator Kit sponsorships program (Bestsellers or 100+ paid subscribers), no-minimum marketplaces Hecto and Swapstack, Paved's 50k-subscriber minimum, SparkLoop paid recommendations, pitching brands directly, and labeling sponsor sections",
              f"- [Substack images guide]({SITE_URL}/guides/substack-images-guide/): Substack image sizes from its help center (preview 1200x630+, full-width post images up to 1:1, logo 256x256 transparent, wordmark 1344x256, header cover 1600px wide, welcome 600x600, email banner 1100x220 transparent PNG; thumbnails 3:2), fixing cropped thumbnails with the web Adjust tool, free photos from Unsplash and Pexels and their license rules, compressing with Squoosh, and adding alt text and captions",
              f"- [Substack paid subscriptions guide]({SITE_URL}/guides/substack-paid-subscriptions-guide/): turning on paid subscriptions (Settings > Payments > Connect with Stripe; minimum $5/month and $30/year in USD; monthly and annual plans both required), fees (Substack 10%, Stripe 2.9% + $0.30 per US card payment, 0.7% Billing; about $4.02 kept on $5/month), iOS in-app pricing options, Substack-managed sales tax/VAT from Dec 1, 2026, founding member plans, price changes (existing subscribers keep their price), paywalls and freewalls, discounts, free trials and Substack Boost",
+             f"- [Substack stats guide]({SITE_URL}/guides/substack-stats-guide/): what Substack's built-in stats mean, from its help center: where stats live (Home, Posts, Analytics > Stats and Sources), how opens are counted and what's missed (images off, mail privacy, instant scanner opens, forwards; no email opens recorded from France or Italy since Oct 14, 2026), post metrics (views, recipients, delivery rate, open rate, engagement rate, click-through rate, new subscribers), traffic source definitions (Direct, Email clicks, Onboarding, Trackbacks, Direct to App), Network groups, subscriber activity stars, paid retention and unsubscribes, connecting Google Analytics (GA4 ID) and other pixels in Settings > Analytics, UTM-tagging links, Data Studio dashboards, and a monthly routine",
              f"- [Substack Notes schedulers compared]({SITE_URL}/substack-notes-schedulers/): Substack's free built-in Notes scheduler vs every third-party scheduler in the directory, with prices, batch limits and how each one publishes",
              f"- [All Substack tool comparisons]({SITE_URL}/compare/): index of every head-to-head page",
              *[f"- [{x['title']}]({SITE_URL}/compare/{x['slug']}/): {x['short']}" for x in COMPARISONS],
@@ -1721,7 +1846,7 @@ def main():
     for t in TOOLS: tool(t)
     for x in COMPARISONS: compare(x)
     compare_hub()
-    feature(); about(); guide(); free_tools(); schedulers(); seo_guide(); rec_guide(); notes_guide(); spon_guide(); img_guide(); paid_guide(); extras()
+    feature(); about(); guide(); free_tools(); schedulers(); seo_guide(); rec_guide(); notes_guide(); spon_guide(); img_guide(); paid_guide(); stats_guide(); extras()
     open(os.path.join(OUT, "CNAME"), "w").write(SITE_URL.split("://", 1)[1] + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     print(f"Built {len(pages)} pages into {OUT} (SITE_URL={SITE_URL})")
