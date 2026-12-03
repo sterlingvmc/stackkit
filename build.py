@@ -535,6 +535,30 @@ COMPARISONS = [
       ("Calendly pricing (USD)", "https://calendly.com/pricing"),
       ("Cal.com pricing and feature breakdown", "https://cal.com/pricing"),
     ]),
+  dict(slug="linktree-vs-carrd-substack", a="linktree", b="carrd", checked="2026-12-03",
+    title="Linktree vs Carrd for Substack writers: link-in-bio page or a one-page site?",
+    h1="Linktree vs Carrd for Substack writers",
+    desc="Linktree vs Carrd for pointing readers to your Substack: free plans, removing branding ($14/mo vs $9/yr), custom domains, embedding Substack's signup form, and whether you need either.",
+    short="Pick Linktree if you only need a list of links in a social bio and are happy with the free plan. Pick Carrd if you want a page on your own domain or Substack's signup form embedded: Pro Standard is $19 a year, against Linktree's $14 a month just to remove its branding. Many writers need neither, because their Substack address already works as the bio link.",
+    rows=[
+      ("Free plan", "Unlimited basic links plus email and phone sign-ups; Linktree branding stays on.", "Up to 3 one-page sites with \"Made with Carrd\" branding."),
+      ("Billing", "Monthly or annual: Starter $7/mo billed annually ($9 monthly), Pro $14 ($17), Premium $30 ($35).", "Yearly only: Pro Lite from $9/yr, Pro Standard from $19/yr (10 sites), Pro Plus $49/yr."),
+      ("Remove branding", "Pro, $14/mo billed annually ($168 a year).", "Pro Lite, $9 a year."),
+      ("Your own domain", "Not listed on its plan cards; your page lives on linktr.ee.", "Pro Standard ($19/yr) and up, with free SSL."),
+      ("Embedding Substack's signup form", "Not listed on its plan cards, so plan on a link to your Substack. Pro adds mailing list integrations for its own sign-up block.", "Pro Standard: Carrd's Embed element (custom code and widgets) requires it. Its own signup forms connect to Kit, Mailchimp, beehiiv, Ghost and others, but Substack isn't on the list, so use the embed or a link."),
+      ("Click analytics", "Basic analytics from Starter; all-time analytics and data export on Premium.", "Optional analytics (Carrd's own cookie-free counter, or Google Analytics or Plausible) on Pro Standard."),
+    ],
+    body=[
+      ("Do you need either?", "Probably not at first. Your Substack homepage or yourname.substack.com/subscribe is already a good bio link: it has your posts, an about page and a subscribe button. A link page only earns its place when you have several destinations that matter, such as a podcast, a book or a paid consult, alongside the newsletter."),
+      ("If you just want a list of links", "Linktree's free plan is enough and takes five minutes. Put your Substack subscribe link first. Paying mostly buys analytics (Starter) or removing the Linktree logo (Pro), and $14 a month is a lot for a logo."),
+      ("If you want a home on your own domain", "Carrd is the cheaper and more flexible option. For $19 a year, Pro Standard puts a one-page site on a domain you own, and you can embed Substack's signup form so visitors subscribe without leaving the page. If you ever move platforms, the domain and the page stay yours."),
+      ("Our pick", "Start with your Substack link alone. If you need a list of links in a social bio, use Linktree Free. If you want your own domain or an embedded signup form, pay for Carrd Pro Standard once a year instead of Linktree Pro every month."),
+    ],
+    sources=[
+      ("Linktree pricing (US prices)", "https://linktr.ee/s/pricing"),
+      ("Carrd Pro plans and feature comparison", "https://carrd.com/pro"),
+      ("Carrd docs: Embedding custom code", "https://carrd.com/docs/building/embedding-custom-code"),
+    ]),
   dict(slug="ko-fi-vs-buy-me-a-coffee-substack", a="ko-fi", b="buy-me-a-coffee", checked="2026-11-29",
     title="Ko-fi vs Buy Me a Coffee for Substack writers: tip jar fees compared",
     h1="Ko-fi vs Buy Me a Coffee for Substack writers",
@@ -1689,7 +1713,7 @@ def stats_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in STATS_TOOLS if s in BY)
     body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack stats</div>
 <h1>Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)</h1>
-<p class="small">Updated 2026-12-02 · Every definition checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
+<p class="small">Updated 2026-12-03 · Every definition checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
 <p><strong>The short version:</strong> Substack's dashboard already answers the questions most writers have. Use a post's page for open rate, engagement and new subscribers, <strong>Analytics → Sources</strong> to see where readers and subscribers come from, and the <strong>Subscribers</strong> tab to see who reads. Open rate undercounts readers who block images or use privacy features, so watch the trend rather than the exact number. Connect Google Analytics in Settings when you want more detail, and tag the links you share elsewhere so you can tell those channels apart.</p>
 
 <h2>1. Where your stats live</h2>
@@ -1701,6 +1725,7 @@ def stats_guide():
 <li><strong>Analytics → Sources</strong>: unique visitors, new subscribers and (for paid publications) new revenue by where people came from, with markers showing when you published posts and Notes.</li>
 </ul>
 <p>If the numbers on Home distract you, Settings → Privacy has a <strong>Hide stats</strong> toggle.</p>
+<p><strong>New on November 30, 2026:</strong> the Audience tab on the Stats page has a <strong>When your readers read</strong> section showing engagement by day of the week and hour of the day, and a post's stats page has an <strong>Include notes</strong> option that shows which Notes by your publication's authors contributed to its growth. Before paying for a Notes analytics extension, check whether these two answer your question.</p>
 
 <h2>2. What open rate really measures</h2>
 <p>Open rate is the share of subscribers who received a post and then viewed it, in email or in the Substack app. Each subscriber counts once, however many times they open it. Substack records an email open when the reader's mail app loads the images (each email carries a tracking pixel unique to that subscriber), and an app open when they view the post in the app.</p>
@@ -1777,6 +1802,7 @@ def stats_guide():
 <h2>Tools mentioned in this guide</h2><ul>{tl}</ul>
 <p>More analytics tools, including Substack-specific extensions that rank your Notes, are in the <a href="/category/analytics/">Analytics category</a>.</p>
 <h2>Sources</h2><ul>
+<li><a href="https://on.substack.com/p/new-on-substack-notes-stats-the-podcast" target="_blank" rel="noopener">Substack: New on Substack: Notes stats, the Podcast Tab on web ...</a> (November 30, 2026 product update: "When your readers read" and "Include notes")</li>
 <li><a href="https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics" target="_blank" rel="noopener">Substack Help Center: A guide to Substack metrics</a> (updated October 11, 2026: dashboard locations, post metrics, Stats tabs, Network groups, Sources definitions)</li>
 <li><a href="https://support.substack.com/hc/en-us/articles/360044139052-How-are-Opens-captured-on-Substack" target="_blank" rel="noopener">Substack Help Center: How are "Opens" captured on Substack?</a> (updated October 15, 2026)</li>
 <li><a href="https://support.substack.com/hc/en-us/articles/4415094770964-Where-can-I-see-how-readers-got-to-my-Substack-post" target="_blank" rel="noopener">Substack Help Center: Where can I see how readers got to my Substack post?</a></li>
@@ -1792,7 +1818,7 @@ def stats_guide():
            ("What does Direct mean in Substack traffic sources?", "Direct means the visitor typed your address or used a bookmark, and it also includes visits that didn't pass referral data, so part of Direct is traffic from unknown sources."),
            ("What do the stars next to Substack subscribers mean?", "They show how active the subscriber has been on your publication in the last month, from email opens and web views. Five stars means the top 20% of your subscribers by days active. Zero stars can mean they haven't received a post yet or their mail app hides opens."),
            ("Can I use Google Analytics with Substack?", "Yes. Paste your GA4 Measurement ID (starting with G-) into Settings → Analytics and Substack loads Google Analytics on your publication's pages. Add UTM parameters to links you share elsewhere so Google Analytics can tell those channels apart.")]
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)", "dateModified": "2026-12-02",
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)", "dateModified": "2026-12-03",
            "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}, "mainEntityOfPage": SITE_URL + STATS_SLUG},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
     write(STATS_SLUG, layout(STATS_SLUG, f"Substack stats guide: open rate, sources, engagement, GA4 (2026) | {BRAND}",
