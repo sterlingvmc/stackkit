@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "categories": [
     {
       "slug": "growth",
@@ -668,7 +668,7 @@
       "category": "design",
       "pricing": "Free to use under the Unsplash License (commercial use allowed, no attribution required). Optional paid Unsplash+ subscription for exclusive images under a separate license.",
       "free_plan": true,
-      "pricing_source": "official site (unsplash.com/license re-checked 2026-11-20: free, commercial use allowed, attribution appreciated but not required; unsplash.com/plus/license)",
+      "pricing_source": "official site (unsplash.com/license re-checked 2026-11-20: free, commercial use allowed, attribution appreciated but not required; unsplash.com/plus/license; Unsplash Help Center license articles re-checked 2026-12-05, unchanged)",
       "best_for": "Free, high-quality photos for post headers",
       "verdict": "The go-to free photo library. Popular images show up everywhere, so crop or edit them to stand out. Credit the photographer anyway: it's appreciated, though not required.",
       "affiliate_program": "not verified",
@@ -724,22 +724,6 @@
       "substack_specific": false,
       "verified_on": "2026-11-22",
       "notes": "Exports PNG, SVG and an open .excalidraw file. For Substack, add the exported PNG to your post as an image."
-    },
-    {
-      "slug": "remove-bg",
-      "name": "remove.bg",
-      "url": "https://www.remove.bg/",
-      "category": "design",
-      "pricing": "Free preview-size downloads (up to 0.25 megapixels) on remove.bg; full-resolution cutouts cost 1 credit each. Subscriptions from $9/mo for 40 credits ($8.10/mo billed yearly), or pay-as-you-go credits.",
-      "free_plan": true,
-      "pricing_source": "official site (remove.bg/pricing plan data and FAQ; re-checked 2026-11-20: Personal $9/mo or $8.10/mo yearly for 40 credits, preview images free up to 0.25 megapixels)",
-      "best_for": "One-click background removal for headshots and product images",
-      "verdict": "Fast and accurate, and the free preview size is often enough for a small inline image. Now a Canva brand, and Canva Pro includes a background remover, so you may not need both.",
-      "affiliate_program": "not verified",
-      "affiliate_url": null,
-      "substack_specific": false,
-      "verified_on": "2026-11-20",
-      "notes": null
     },
     {
       "slug": "grammarly",

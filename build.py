@@ -381,6 +381,30 @@ COMPARISONS = [
       ("Readwise pricing", "https://readwise.io/pricing"),
       ("Substack Help: Is there an RSS feed for my publication?", "https://support.substack.com/hc/en-us/articles/360038239391-Is-there-an-RSS-feed-for-my-publication"),
     ]),
+  dict(slug="unsplash-vs-pexels-substack-images", a="unsplash", b="pexels", checked="2026-12-05",
+    title="Unsplash vs Pexels for Substack writers: free header photos, licenses and credit",
+    h1="Unsplash vs Pexels for Substack header images",
+    desc="Unsplash vs Pexels for Substack writers: both free for newsletters with no credit required. What each license allows, what it rules out, video, and which to search first for post headers.",
+    short="Both are free for Substack posts, including paid newsletters, and neither requires a credit line. Search Unsplash first for polished, editorial-style photos, and Pexels when Unsplash's popular shots feel overused or you want a short free video clip. Whichever you use, crop or edit the photo so it doesn't look like every other post using it.",
+    rows=[
+      ("What's in it", "Free photo library, plus Unsplash+, a separate paid library of exclusive images with its own license.", "Free photos and videos; we found no paid plan."),
+      ("Use in a newsletter", "Free for most commercial, personal and editorial projects, with no permission needed (Unsplash Help Center).", "Free to use; its license lists newsletters, blogs and e-books among allowed online uses."),
+      ("Credit", "Not required; Unsplash encourages crediting the contributor when you can.", "Not required; credit to the photographer or Pexels is appreciated."),
+      ("Editing", "Allowed.", "Allowed: \"Be creative and edit them as you like.\""),
+      ("Main restrictions", "No license to sell prints or products with an image printed on them; see Unsplash's Terms for other prohibited uses.", "Don't show identifiable people in a bad or offensive light, imply endorsement by people or brands in the image, sell unaltered copies, redistribute on other stock sites, or use an image in a trademark or business name."),
+    ],
+    body=[
+      ("For a post header", "Either library works. Substack crops preview images differently in different places, so pick a photo with the subject near the center, size it to at least 1200 x 630 px, and run it through Squoosh before uploading. Our Substack images guide covers the details."),
+      ("Selling something with the photo", "This is where both licenses get strict. Using a photo in a post that promotes your paid tier or a product is fine; putting it on a print, mug or other product you sell is not covered without permission from the photographer (Unsplash) or without modifying it first (Pexels). If a photo shows a recognizable person or a brand, don't use it in a way that suggests they back you."),
+      ("Credit anyway", "Neither site requires it, but a short caption like \"Photo by [name] on Unsplash\" costs nothing and is good manners toward photographers who gave their work away."),
+      ("Our pick", "Keep both open in tabs and search the same keyword in each. Unsplash tends to have the stronger hero shots; Pexels is the better source for free video and often has less-used images. For making your own header instead, see Canva vs Kittl."),
+    ],
+    sources=[
+      ("Unsplash Help: Can I use Unsplash images for personal or commercial projects?", "https://help.unsplash.com/en/articles/2612315-can-i-use-unsplash-images-for-personal-or-commercial-projects"),
+      ("Unsplash Help: Do I have to give credit to a contributor?", "https://help.unsplash.com/en/articles/2612337-do-i-have-to-give-credit-to-a-contributor-when-i-use-their-image"),
+      ("Unsplash Help: Can I use Unsplash images as part of a product to sell?", "https://help.unsplash.com/en/articles/2612317-can-i-use-unsplash-images-as-part-of-a-product-to-sell"),
+      ("Pexels License", "https://www.pexels.com/license/"),
+    ]),
   dict(slug="zotero-vs-raindrop-substack-research", a="zotero", b="raindrop-io", checked="2026-12-04",
     title="Zotero vs Raindrop.io for Substack writers: citing sources or saving links?",
     h1="Zotero vs Raindrop.io for Substack research",
@@ -1530,7 +1554,7 @@ def spon_guide():
 
 # ---------------- Substack images guide (long-form) ----------------
 IMG_SLUG = "/guides/substack-images-guide/"
-IMG_TOOLS = ["canva", "kittl", "figma", "coolors", "unsplash", "pexels", "squoosh", "remove-bg", "excalidraw", "datawrapper"]
+IMG_TOOLS = ["canva", "kittl", "figma", "coolors", "unsplash", "pexels", "squoosh", "excalidraw", "datawrapper"]
 # Every claim checked 2026-11-20 on the sources listed at the bottom of the page (Substack help center; vendor license/pricing pages).
 def img_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in IMG_TOOLS if s in BY)
@@ -1566,6 +1590,7 @@ def img_guide():
 <ul>
 <li><strong>{L('unsplash')}:</strong> all images can be downloaded and used for free, including commercially, with no permission needed. Attribution is appreciated but not required. You can't sell images without significant modification. Unsplash+ images are a separate paid library with their own license.</li>
 <li><strong>{L('pexels')}:</strong> all photos and videos are free to use, credit is appreciated but not required, and its license names newsletters as an allowed use. Don't show identifiable people in a bad or offensive light, don't imply that people or brands in a photo endorse you, and don't use a photo in your logo or business name.</li>
+<li>Side by side: <a href="/compare/unsplash-vs-pexels-substack-images/">Unsplash vs Pexels for Substack images</a>.</li>
 </ul>
 <p>Popular free photos appear on thousands of sites. Cropping tightly, adding your title, or using a consistent color treatment makes them look like yours. A short credit line in the caption ("Photo by … on Unsplash") is a nice habit even though neither site requires it.</p>
 
@@ -1575,7 +1600,7 @@ def img_guide():
 <li><strong>{L('kittl')}</strong> is stronger on typography-heavy, stylized graphics; its site is currently inconsistent about commercial use on the free plan, so read its license before using it for a paid or business newsletter. Side by side: <a href="/compare/canva-vs-kittl-substack-images/">Canva vs Kittl for Substack images</a>.</li>
 <li><strong>{L('figma')}</strong> if you want a precise, reusable visual system and don't mind a steeper learning curve.</li>
 <li><strong>{L('coolors')}</strong> to pick a palette once and reuse the same hex codes in your images and in Substack's website editor.</li>
-<li><strong>{L('remove-bg')}</strong> for cutting out a headshot or product photo; its free preview-size download is often enough for a small inline image.</li>
+<li><strong>Cutting out a headshot or product photo:</strong> remove.bg closed on December 1, 2026, and its address now redirects to Canva's Background Remover, which is included with Canva's paid plans (Pro is US$144/yr for one person), not the free plan. If you already pay for {L('canva')}, use it there.</li>
 <li><strong>{L('excalidraw')}</strong> for quick hand-drawn diagrams, and {L('datawrapper')} for charts (Substack has a help article on embedding Datawrapper charts).</li>
 </ul>
 <p>Since November 12, 2026, Substack's own website editor handles your site's themes, colors, fonts, header and logo, so you only need outside tools for the images themselves. See the note on the <a href="/category/design/">Design tools</a> page.</p>

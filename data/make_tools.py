@@ -43,7 +43,8 @@ V38 = "2026-12-01"  # entries added or re-checked in the 2026-12-01 daily ops pa
 V39 = "2026-12-02"  # entries added or re-checked in the 2026-12-02 daily ops pass
 V40 = "2026-12-03"  # entries added or re-checked in the 2026-12-03 daily ops pass
 V41 = "2026-12-04"  # entries added or re-checked in the 2026-12-04 daily ops pass
-UPDATED = V41
+V42 = "2026-12-05"  # entries added or re-checked in the 2026-12-05 daily ops pass (remove.bg removed: closed Dec 1, 2026)
+UPDATED = V42
 def slug(n): return re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-')
 T = []
 def add(name,url,cat,pricing,best_for,verdict,aff=None,aff_url=None,substack_specific=False,pricing_source="official site",notes=None,free_plan=None,verified=None):
@@ -293,7 +294,7 @@ add("Unsplash","https://unsplash.com/","design",
  "Free to use under the Unsplash License (commercial use allowed, no attribution required). Optional paid Unsplash+ subscription for exclusive images under a separate license.",
  "Free, high-quality photos for post headers",
  "The go-to free photo library. Popular images show up everywhere, so crop or edit them to stand out. Credit the photographer anyway: it's appreciated, though not required.",
- free_plan=True, verified=V27, pricing_source="official site (unsplash.com/license re-checked 2026-11-20: free, commercial use allowed, attribution appreciated but not required; unsplash.com/plus/license)",
+ free_plan=True, verified=V27, pricing_source="official site (unsplash.com/license re-checked 2026-11-20: free, commercial use allowed, attribution appreciated but not required; unsplash.com/plus/license; Unsplash Help Center license articles re-checked 2026-12-05, unchanged)",
  notes="The license doesn't allow selling images without significant modification. Unsplash+ images have their own license (for example, no use in AI or machine-learning training).")
 add("Pexels","https://www.pexels.com/","design",
  "Free. Every photo and video on Pexels can be downloaded and used for free under the Pexels License; no paid plan.",
@@ -315,13 +316,7 @@ add("Excalidraw","https://excalidraw.com/","design",
  "The fastest way to turn a paragraph of explanation into a simple diagram: draw boxes and arrows, export a PNG, and add it to your post like any image. The free web app saves drawings in your browser's storage, which can be cleared, so save a file of anything you'll want to edit later.",
  free_plan=True, verified=V29, pricing_source="official site (plus.excalidraw.com/pricing) + github.com/excalidraw/excalidraw README",
  notes="Exports PNG, SVG and an open .excalidraw file. For Substack, add the exported PNG to your post as an image.")
-add("remove.bg","https://www.remove.bg/","design",
- "Free preview-size downloads (up to 0.25 megapixels) on remove.bg; full-resolution cutouts cost 1 credit each. Subscriptions from $9/mo for 40 credits ($8.10/mo billed yearly), or pay-as-you-go credits.",
- "One-click background removal for headshots and product images",
- "Fast and accurate, and the free preview size is often enough for a small inline image. Now a Canva brand, and Canva Pro includes a background remover, so you may not need both.",
- free_plan=True, verified=V27, pricing_source="official site (remove.bg/pricing plan data and FAQ; re-checked 2026-11-20: Personal $9/mo or $8.10/mo yearly for 40 credits, preview images free up to 0.25 megapixels)")
-
-# ---------- Editing ----------
+# remove.bg removed 2026-12-05: closed Dec 1, 2026; www.remove.bg now 301-redirects to Canva's Background Remover (utm_campaign=remove_bg_sunsetting), /api to Leonardo.ai docs.
 add("Grammarly","https://www.grammarly.com/","editing",
  "Free (includes 100 AI prompts/mo); Pro from $12/mo with a free trial (2,000 AI prompts/mo, full-sentence rewrites, tone adjustments, plagiarism and AI-text detection).",
  "Catching typos and clarity issues everywhere you write, including the Substack editor",
