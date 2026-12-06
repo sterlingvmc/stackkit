@@ -381,6 +381,30 @@ COMPARISONS = [
       ("Readwise pricing", "https://readwise.io/pricing"),
       ("Substack Help: Is there an RSS feed for my publication?", "https://support.substack.com/hc/en-us/articles/360038239391-Is-there-an-RSS-feed-for-my-publication"),
     ]),
+  dict(slug="excalidraw-vs-napkin-ai-substack-diagrams", a="excalidraw", b="napkin-ai", checked="2026-12-06",
+    title="Excalidraw vs Napkin AI for Substack writers: diagrams for your posts, free or AI",
+    h1="Excalidraw vs Napkin AI for Substack diagrams",
+    desc="Excalidraw vs Napkin AI for Substack writers: free plans, AI limits, branding, export formats and prices compared, plus which to use for a quick diagram in a Substack post.",
+    short="Use Excalidraw when you want to sketch a diagram yourself, free, with no branding. Use Napkin AI when you'd rather paste a paragraph and pick from generated diagrams; its free plan works, but visuals carry Napkin branding until you pay for Plus ($9/mo billed yearly). Either way, export a PNG and add it to your Substack post as an image.",
+    rows=[
+      ("How you make a diagram", "Draw it: hand-drawn-style boxes, arrows and text on an infinite canvas, plus AI text-to-diagram.", "Generate it: select text you've written and pick from suggested visuals, then edit."),
+      ("Free plan", "Free and open source; full editor, unlimited collaborators, 10 AI requests a day.", "Free forever: 500 AI credits a week (about 1 credit per word selected), unlimited editing."),
+      ("Branding on free exports", "None.", "Napkin branding on visuals."),
+      ("Export", "PNG, SVG or an .excalidraw file, free.", "PNG and PDF free; SVG and PPT on paid plans."),
+      ("Paid plan", "Excalidraw+ $6/user/mo (14% off billed annually), 14-day free trial, 100 AI requests a day.", "Plus $9/person/mo billed yearly or $12 monthly (10,000 credits a month); Pro $22 or $30."),
+      ("Your data", "The free app keeps drawings in your browser's storage; Excalidraw+ saves to the cloud.", "Self-serve accounts may have anonymized interaction data used to improve its AI; you can opt out in Account Settings."),
+    ],
+    body=[
+      ("For a Substack post", "Both tools work the same way here: export a PNG and upload it to your post as an image. Make the text in the diagram large enough to read on a phone, and add a caption or alt text that says what the diagram shows."),
+      ("When Excalidraw is the better fit", "Process sketches, before-and-after comparisons and anything with a hand-made feel. It's free with no branding, and the free web app is enough for most writers. Save a file of anything you'll want to edit later, because browser storage can be cleared."),
+      ("When Napkin AI is the better fit", "When the idea is already written and you want a clean, consistent visual of it fast, such as a list turned into a flowchart or a framework into a diagram. Check every generated visual against your text before publishing; a diagram can look right while dropping a step."),
+      ("Our pick", "Start with Excalidraw for free, unbranded diagrams. Try Napkin's free plan if drawing feels slow, and pay for Plus only if you're making visuals every week and need the branding gone. For charts from data, Datawrapper is the better tool."),
+    ],
+    sources=[
+      ("Excalidraw+ pricing", "https://plus.excalidraw.com/pricing"),
+      ("Napkin AI pricing and FAQ", "https://www.napkin.ai/pricing/"),
+      ("Excalidraw on GitHub (MIT license)", "https://github.com/excalidraw/excalidraw"),
+    ]),
   dict(slug="unsplash-vs-pexels-substack-images", a="unsplash", b="pexels", checked="2026-12-05",
     title="Unsplash vs Pexels for Substack writers: free header photos, licenses and credit",
     h1="Unsplash vs Pexels for Substack header images",
@@ -1554,7 +1578,7 @@ def spon_guide():
 
 # ---------------- Substack images guide (long-form) ----------------
 IMG_SLUG = "/guides/substack-images-guide/"
-IMG_TOOLS = ["canva", "kittl", "figma", "coolors", "unsplash", "pexels", "squoosh", "excalidraw", "datawrapper"]
+IMG_TOOLS = ["canva", "kittl", "figma", "coolors", "unsplash", "pexels", "squoosh", "excalidraw", "napkin-ai", "datawrapper"]
 # Every claim checked 2026-11-20 on the sources listed at the bottom of the page (Substack help center; vendor license/pricing pages).
 def img_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in IMG_TOOLS if s in BY)
@@ -1601,7 +1625,7 @@ def img_guide():
 <li><strong>{L('figma')}</strong> if you want a precise, reusable visual system and don't mind a steeper learning curve.</li>
 <li><strong>{L('coolors')}</strong> to pick a palette once and reuse the same hex codes in your images and in Substack's website editor.</li>
 <li><strong>Cutting out a headshot or product photo:</strong> remove.bg closed on December 1, 2026, and its address now redirects to Canva's Background Remover, which is included with Canva's paid plans (Pro is US$144/yr for one person), not the free plan. If you already pay for {L('canva')}, use it there.</li>
-<li><strong>{L('excalidraw')}</strong> for quick hand-drawn diagrams, and {L('datawrapper')} for charts (Substack has a help article on embedding Datawrapper charts).</li>
+<li><strong>{L('excalidraw')}</strong> for quick hand-drawn diagrams, {L('napkin-ai')} if you'd rather generate a diagram from text you've already written (free visuals carry Napkin branding), and {L('datawrapper')} for charts (Substack has a help article on embedding Datawrapper charts). Side by side: <a href="/compare/excalidraw-vs-napkin-ai-substack-diagrams/">Excalidraw vs Napkin AI</a>.</li>
 </ul>
 <p>Since November 12, 2026, Substack's own website editor handles your site's themes, colors, fonts, header and logo, so you only need outside tools for the images themselves. See the note on the <a href="/category/design/">Design tools</a> page.</p>
 
@@ -1765,7 +1789,7 @@ def stats_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in STATS_TOOLS if s in BY)
     body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack stats</div>
 <h1>Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)</h1>
-<p class="small">Updated 2026-12-03 · Every definition checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
+<p class="small">Updated 2026-12-06 · Every definition checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
 <p><strong>The short version:</strong> Substack's dashboard already answers the questions most writers have. Use a post's page for open rate, engagement and new subscribers, <strong>Analytics → Sources</strong> to see where readers and subscribers come from, and the <strong>Subscribers</strong> tab to see who reads. Open rate undercounts readers who block images or use privacy features, so watch the trend rather than the exact number. Connect Google Analytics in Settings when you want more detail, and tag the links you share elsewhere so you can tell those channels apart.</p>
 
 <h2>1. Where your stats live</h2>
@@ -1778,6 +1802,7 @@ def stats_guide():
 </ul>
 <p>If the numbers on Home distract you, Settings → Privacy has a <strong>Hide stats</strong> toggle.</p>
 <p><strong>New on November 30, 2026:</strong> the Audience tab on the Stats page has a <strong>When your readers read</strong> section showing engagement by day of the week and hour of the day, and a post's stats page has an <strong>Include notes</strong> option that shows which Notes by your publication's authors contributed to its growth. Before paying for a Notes analytics extension, check whether these two answer your question.</p>
+<p><strong>New on December 4, 2026:</strong> if you run a Substack Chat, it now has its own analytics section in Stats, covering the past 30 days: chat visitors, active participants, participation rate, messages, reactions, and the free and paid subscriptions that came from people joining the chat (including sign-ups within 24 hours of visiting it).</p>
 
 <h2>2. What open rate really measures</h2>
 <p>Open rate is the share of subscribers who received a post and then viewed it, in email or in the Substack app. Each subscriber counts once, however many times they open it. Substack records an email open when the reader's mail app loads the images (each email carries a tracking pixel unique to that subscriber), and an app open when they view the post in the app.</p>
@@ -1854,6 +1879,7 @@ def stats_guide():
 <h2>Tools mentioned in this guide</h2><ul>{tl}</ul>
 <p>More analytics tools, including Substack-specific extensions that rank your Notes, are in the <a href="/category/analytics/">Analytics category</a>.</p>
 <h2>Sources</h2><ul>
+<li><a href="https://on.substack.com/p/how-writers-and-podcasters-use-substack" target="_blank" rel="noopener">Substack: How writers and podcasters use Substack Chat to build their communities</a> (December 4, 2026: Chat analytics, channels and Reply Rules)</li>
 <li><a href="https://on.substack.com/p/new-on-substack-notes-stats-the-podcast" target="_blank" rel="noopener">Substack: New on Substack: Notes stats, the Podcast Tab on web ...</a> (November 30, 2026 product update: "When your readers read" and "Include notes")</li>
 <li><a href="https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics" target="_blank" rel="noopener">Substack Help Center: A guide to Substack metrics</a> (updated October 11, 2026: dashboard locations, post metrics, Stats tabs, Network groups, Sources definitions)</li>
 <li><a href="https://support.substack.com/hc/en-us/articles/360044139052-How-are-Opens-captured-on-Substack" target="_blank" rel="noopener">Substack Help Center: How are "Opens" captured on Substack?</a> (updated October 15, 2026)</li>
@@ -1870,7 +1896,7 @@ def stats_guide():
            ("What does Direct mean in Substack traffic sources?", "Direct means the visitor typed your address or used a bookmark, and it also includes visits that didn't pass referral data, so part of Direct is traffic from unknown sources."),
            ("What do the stars next to Substack subscribers mean?", "They show how active the subscriber has been on your publication in the last month, from email opens and web views. Five stars means the top 20% of your subscribers by days active. Zero stars can mean they haven't received a post yet or their mail app hides opens."),
            ("Can I use Google Analytics with Substack?", "Yes. Paste your GA4 Measurement ID (starting with G-) into Settings → Analytics and Substack loads Google Analytics on your publication's pages. Add UTM parameters to links you share elsewhere so Google Analytics can tell those channels apart.")]
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)", "dateModified": "2026-12-03",
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)", "dateModified": "2026-12-06",
            "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}, "mainEntityOfPage": SITE_URL + STATS_SLUG},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
     write(STATS_SLUG, layout(STATS_SLUG, f"Substack stats guide: open rate, sources, engagement, GA4 (2026) | {BRAND}",

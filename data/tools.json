@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "categories": [
     {
       "slug": "growth",
@@ -186,15 +186,15 @@
       "name": "SubflowAI",
       "url": "https://www.genaiunplugged.com/subflowai/",
       "category": "growth",
-      "pricing": "Pro Monthly $9.97/mo; Pro 5-Year $69.97 one-time; Premium $99.97 (5 years, includes Connect to Claude/ChatGPT). Connect is a $30 one-time add-on on Pro plans. 5-day free trial, no card; 14-day money-back guarantee.",
+      "pricing": "Pro Monthly $9.97/mo; Pro 5-Year $69.97 one-time; Premium $99.97 (5 years, includes Agent Mode for Claude/ChatGPT). Agent Mode is a $30 one-time add-on on the Monthly and 5-Year plans. 5-day free trial, no card; 14-day money-back guarantee on the 5-Year plans and the add-on.",
       "free_plan": false,
-      "pricing_source": "official site (genaiunplugged.com/subflowai pricing section and FAQ); Chrome Web Store listing v3.11.0, updated Oct 2, 2026, 5.0 from 10 ratings",
+      "pricing_source": "official site (genaiunplugged.com/subflowai pricing section and FAQ, re-checked 2026-12-06: prices unchanged, Connect renamed Agent Mode, welcome DMs added); Chrome Web Store listing v3.14.0, updated Dec 5, 2026, 5.0 from 10 ratings",
       "best_for": "Batch-scheduling a week or month of Notes cheaply, with a visual calendar and AI Note drafts from your articles",
-      "verdict": "The cheapest serious batch Notes scheduler we've found (the 5-year plan works out to about $1.17/mo), and Notes are queued on Substack's own scheduler so they publish with your laptop closed. It's a one-person product that works through your logged-in Substack session (the Claude/ChatGPT Connect feature uses Substack's unofficial API), and the AI-in-your-voice features are optional: edit anything it drafts before it goes out.",
+      "verdict": "The cheapest serious batch Notes scheduler we've found (the 5-year plan works out to about $1.17/mo), and Notes are queued on Substack's own scheduler so they publish with your laptop closed. It's a one-person product that works through your logged-in Substack session (its Claude/ChatGPT Agent Mode, formerly called Connect, runs through the maker's unofficial Substack connector), and the AI-in-your-voice features are optional: edit anything it drafts before it goes out. Its site now also advertises automatic welcome DMs to every new subscriber and follower; if you turn that on, keep the message short and personal, because a canned DM can read as spam.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
-      "verified_on": "2026-11-14",
+      "verified_on": "2026-12-06",
       "notes": "Made by Dheeraj Sharma (GenAI Unplugged); independent, not affiliated with Substack."
     },
     {
@@ -412,14 +412,14 @@
       "category": "analytics",
       "pricing": "Free for publications under 1,000 subscribers. Above that, the price is unclear: its Chrome Web Store listing says Pro $19.99/month, while its website said $9.99 one-time when we last loaded it (2026-10-31). Confirm in the extension before paying.",
       "free_plan": true,
-      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03 and 2026-12-04, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
+      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04 and 2026-12-06, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
       "best_for": "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
-      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Dec 4, its 11th day down; the bare domain shows the same expired page); its two price listings disagree, and it is small and new (v1.0.0, 2 ratings on the Chrome Web Store).",
+      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Dec 6, its 13th day down; the bare domain shows the same expired page); its two price listings disagree, and it is small and new (v1.0.0, 2 ratings on the Chrome Web Store).",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
-      "verified_on": "2026-12-04",
-      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
+      "verified_on": "2026-12-06",
+      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
     },
     {
       "slug": "plotstack",
@@ -556,14 +556,14 @@
       "category": "social",
       "pricing": "Free plan ($0, no card: 1 connected account per platform, 10 posts repurposed free, 30 days of analytics, a link-in-bio page); Starter $35/mo or $350/yr; Pro $79/mo or $790/yr; Agency from $179/mo or $1,790/yr (25 clients, custom pricing above that). Prices in USD.",
       "free_plan": true,
-      "pricing_source": "official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28, 2026-11-29 and 2026-11-30, unchanged; re-checked 2026-12-01: Free plan card now says 10 posts, paid prices unchanged; re-checked 2026-12-02, 2026-12-03 and 2026-12-04, unchanged)",
+      "pricing_source": "official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28, 2026-11-29 and 2026-11-30, unchanged; re-checked 2026-12-01: Free plan card now says 10 posts, paid prices unchanged; re-checked 2026-12-02, 2026-12-03, 2026-12-04 and 2026-12-06, unchanged)",
       "best_for": "Automatically distributing video and podcast clips across platforms",
       "verdict": "Saves real time if you make video or audio and post clips to several networks. Pure text writers don't need it, and it doesn't post to Substack itself. The new free plan is enough to test whether automatic cross-posting fits your routine before paying.",
       "affiliate_program": "yes",
       "affiliate_url": "https://repurpose.io/become-an-affiliate/",
       "substack_specific": false,
-      "verified_on": "2026-12-04",
-      "notes": "Changed 2026-11-27: the pricing page now shows a Free plan; on 2026-12-01 its card says 10 posts repurposed free (it said 20 earlier). Its Black Friday $7 first-month offer was advertised to end Monday night (Nov 30, 2026); on 2026-12-01 the banner showed a Cyber Monday deal of $3 for the first month, still saying it ends Monday night (unchanged on 2026-12-02). On 2026-12-03 the banner was gone and no first-month discount was shown; still none on 2026-12-04, so assume the prices above. The page's FAQ text still mentions a 14-day free trial and a $349 Starter yearly price, while the plan card says $350."
+      "verified_on": "2026-12-06",
+      "notes": "Changed 2026-11-27: the pricing page now shows a Free plan; on 2026-12-01 its card says 10 posts repurposed free (it said 20 earlier). Its Black Friday $7 first-month offer was advertised to end Monday night (Nov 30, 2026); on 2026-12-01 the banner showed a Cyber Monday deal of $3 for the first month, still saying it ends Monday night (unchanged on 2026-12-02). On 2026-12-03 the banner was gone and no first-month discount was shown; still none on 2026-12-04 or 2026-12-06, so assume the prices above. The page's FAQ text still mentions a 14-day free trial and a $349 Starter yearly price, while the plan card says $350."
     },
     {
       "slug": "metricool",
@@ -714,16 +714,32 @@
       "name": "Excalidraw",
       "url": "https://excalidraw.com/",
       "category": "design",
-      "pricing": "Free and open source (MIT license); optional Excalidraw+ at $6/user/mo with a 14-day free trial.",
+      "pricing": "Free and open source (MIT license), including 10 AI text-to-diagram requests a day; optional Excalidraw+ at $6/user/mo (14% off billed annually) with a 14-day free trial and 100 AI requests a day.",
       "free_plan": true,
-      "pricing_source": "official site (plus.excalidraw.com/pricing) + github.com/excalidraw/excalidraw README",
+      "pricing_source": "official site (plus.excalidraw.com/pricing, re-checked 2026-12-06: Plus $6/user/mo, annual saves 14%, AI requests 10 a day free / 100 a day Plus) + github.com/excalidraw/excalidraw README",
       "best_for": "Quick hand-drawn-style diagrams and process sketches to drop into posts",
       "verdict": "The fastest way to turn a paragraph of explanation into a simple diagram: draw boxes and arrows, export a PNG, and add it to your post like any image. The free web app saves drawings in your browser's storage, which can be cleared, so save a file of anything you'll want to edit later.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-11-22",
+      "verified_on": "2026-12-06",
       "notes": "Exports PNG, SVG and an open .excalidraw file. For Substack, add the exported PNG to your post as an image."
+    },
+    {
+      "slug": "napkin-ai",
+      "name": "Napkin AI",
+      "url": "https://www.napkin.ai/",
+      "category": "design",
+      "pricing": "Free forever (500 AI credits a week, about 1 credit per word you turn into a visual; PNG and PDF export; Napkin branding on visuals). Plus $9/person/mo billed yearly or $12 monthly (10,000 credits a month, SVG and PPT export, removes branding); Pro $22 yearly or $30 monthly (30,000 credits). Prices in USD.",
+      "free_plan": true,
+      "pricing_source": "official site (napkin.ai/pricing plan cards, yearly and monthly prices, and FAQ, checked 2026-12-06)",
+      "best_for": "Turning a paragraph or list into a clean diagram, flowchart or chart for a post without drawing it yourself",
+      "verdict": "Paste a passage, select it, and Napkin suggests diagrams you can edit and export as a PNG to add to your post like any image. Faster than drawing boxes by hand when you mostly need a tidy visual of an idea you've already written. The free plan's weekly credits cover a few visuals per post, but its images carry Napkin branding; Plus removes it. Self-serve accounts may have anonymized interaction data used to improve its AI unless you opt out in Account Settings. For hand-drawn sketches you control fully, Excalidraw is free.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": false,
+      "verified_on": "2026-12-06",
+      "notes": "No Substack integration; export a PNG and upload it to your post. Napkin's pricing FAQ says annual billing saves 25% and that you can opt out of AI training in Account Settings."
     },
     {
       "slug": "grammarly",
@@ -764,13 +780,13 @@
       "category": "editing",
       "pricing": "Free (500 words at a time, 2 runs per report a day, 10 Rephrases a day); Premium $10/mo billed yearly ($120) or $30/mo monthly; Premium Pro $12/mo billed yearly ($144) or $36/mo monthly. Lifetime Premium $399 or Premium Pro $699 (one-time). 3-day money-back guarantee on yearly and lifetime plans.",
       "free_plan": true,
-      "pricing_source": "official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30 and 2026-12-01: regular prices unchanged; Black Friday sale shown, renamed Cyber Monday sale on 2026-11-30 and Cyber Week sale on 2026-12-01; re-checked 2026-12-02: same, now with a countdown to Thu Dec 3 23:59 PT; re-checked 2026-12-03 morning: sale prices still shown, same end time; re-checked 2026-12-04: sale gone, regular prices shown: yearly $120/$144, monthly $30/$36, lifetime $399/$699) + prowritingaid.com/integrations",
+      "pricing_source": "official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30 and 2026-12-01: regular prices unchanged; Black Friday sale shown, renamed Cyber Monday sale on 2026-11-30 and Cyber Week sale on 2026-12-01; re-checked 2026-12-02: same, now with a countdown to Thu Dec 3 23:59 PT; re-checked 2026-12-03 morning: sale prices still shown, same end time; re-checked 2026-12-04: sale gone, regular prices shown: yearly $120/$144, monthly $30/$36, lifetime $399/$699; re-checked 2026-12-06: unchanged, no sale banner) + prowritingaid.com/integrations",
       "best_for": "Deep style reports for long-form and fiction writers",
       "verdict": "More thorough reports than Grammarly. Worth trying if you write long essays or serialized fiction.",
       "affiliate_program": "yes",
       "affiliate_url": "https://prowritingaid.com/affiliates",
       "substack_specific": false,
-      "verified_on": "2026-12-04",
+      "verified_on": "2026-12-06",
       "notes": "Its Black Friday / Cyber Week sale (yearly Premium $60, Premium Pro $72, lifetime $199.50 / $349.50) ended Thu Dec 3, 2026 at 23:59 PT; on 2026-12-04 the pricing page showed regular prices only, with no sale banner or countdown."
     },
     {
