@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "categories": [
     {
       "slug": "growth",
@@ -164,6 +164,22 @@
       "substack_specific": true,
       "verified_on": "2026-11-26",
       "notes": null
+    },
+    {
+      "slug": "dispatchrly",
+      "name": "Dispatchrly",
+      "url": "https://dispatchrly.com/",
+      "category": "growth",
+      "pricing": "7-day free trial with full features, then $39 one-time for lifetime access (no subscription). 30-day refund on request.",
+      "free_plan": false,
+      "pricing_source": "official site (dispatchrly.com FAQ: 7-day trial, then $39 one-time; 30-day refund) + dispatchrly.com/dispatchrly-user-guide (Keep Google Chrome open; keep a Substack tab open) + Chrome Web Store listing (v4.3, updated Dec 22, 2025, 18 users, no ratings, data stored locally); checked 2026-12-07",
+      "best_for": "Writers who want a one-time-price Notes calendar and queue and don't mind leaving Chrome open",
+      "verdict": "Cheap and simple: a calendar, a posting-time queue, templates and a vault for saving other writers' Notes, all for $39 once. The catch is how it publishes: its own user guide says Chrome and a Substack tab must stay open for scheduled Notes to post, while several tools here (and Substack's free built-in scheduler) hand Notes to Substack's servers instead. It is also quiet: its Chrome Web Store listing was last updated December 22, 2025, with 18 users and no ratings when we checked. Try the free trial before paying, and prefer a tool that uses Substack's own scheduler if you want Notes to go out with your laptop closed.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": true,
+      "verified_on": "2026-12-07",
+      "notes": "Made by Frank Elda (Dispatchrly, Edinburgh, UK); independent, not affiliated with Substack. Chrome only."
     },
     {
       "slug": "substack-pro-studio",

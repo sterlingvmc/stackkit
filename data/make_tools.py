@@ -45,7 +45,8 @@ V40 = "2026-12-03"  # entries added or re-checked in the 2026-12-03 daily ops pa
 V41 = "2026-12-04"  # entries added or re-checked in the 2026-12-04 daily ops pass
 V42 = "2026-12-05"  # entries added or re-checked in the 2026-12-05 daily ops pass (remove.bg removed: closed Dec 1, 2026)
 V43 = "2026-12-06"  # entries added or re-checked in the 2026-12-06 daily ops pass
-UPDATED = V43
+V44 = "2026-12-07"  # entries added or re-checked in the 2026-12-07 daily ops pass
+UPDATED = V44
 def slug(n): return re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-')
 T = []
 def add(name,url,cat,pricing,best_for,verdict,aff=None,aff_url=None,substack_specific=False,pricing_source="official site",notes=None,free_plan=None,verified=None):
@@ -96,6 +97,13 @@ add("StackSweller","https://stacksweller.com/","growth",
  "A simple cloud queue for batch-scheduling Substack Notes",
  "Does one job (a Notes queue that runs with your laptop closed). Be aware it works by holding your Substack session, and Substack now schedules single Notes natively.",
  substack_specific=True, free_plan=False, verified=V33, pricing_source="official site (stacksweller.com pricing section, re-checked 2026-11-26: Pro $39/mo or $250/yr, unchanged)")
+add("Dispatchrly","https://dispatchrly.com/","growth",
+ "7-day free trial with full features, then $39 one-time for lifetime access (no subscription). 30-day refund on request.",
+ "Writers who want a one-time-price Notes calendar and queue and don't mind leaving Chrome open",
+ "Cheap and simple: a calendar, a posting-time queue, templates and a vault for saving other writers' Notes, all for $39 once. The catch is how it publishes: its own user guide says Chrome and a Substack tab must stay open for scheduled Notes to post, while several tools here (and Substack's free built-in scheduler) hand Notes to Substack's servers instead. It is also quiet: its Chrome Web Store listing was last updated December 22, 2025, with 18 users and no ratings when we checked. Try the free trial before paying, and prefer a tool that uses Substack's own scheduler if you want Notes to go out with your laptop closed.",
+ substack_specific=True, free_plan=False, verified=V44,
+ pricing_source="official site (dispatchrly.com FAQ: 7-day trial, then $39 one-time; 30-day refund) + dispatchrly.com/dispatchrly-user-guide (Keep Google Chrome open; keep a Substack tab open) + Chrome Web Store listing (v4.3, updated Dec 22, 2025, 18 users, no ratings, data stored locally); checked 2026-12-07",
+ notes="Made by Frank Elda (Dispatchrly, Edinburgh, UK); independent, not affiliated with Substack. Chrome only.")
 
 add("Substack Pro Studio","https://finntropy.gumroad.com/l/substack_pro_studio","growth",
  "$79 one-time (Chrome extension; lifetime updates; 30-day money-back). A Growth Bundle with Substack Control Center is $89 one-time on Gumroad (save $15 vs buying both).",
