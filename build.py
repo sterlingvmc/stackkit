@@ -811,7 +811,7 @@ def layout(path, title, desc, body, jsonld=None, js=False, current=None):
 <main id="main">{TOPCTA if (path == "/" or path.startswith("/tools/") or path.startswith("/compare/")) else ""}{body}</main>
 <footer class="site"><div class="wrap cols">
 <div><strong>{BRAND}</strong><br>{e(TAGLINE)}.<br>Independent. Not affiliated with, sponsored by, or endorsed by Substack Inc.</div>
-<div><a href="/">Directory</a><br><a href="/guides/{GUIDE_SLUG}/">Best tools to grow your Substack in 2026</a><br><a href="/free-substack-tools/">Free tools for Substack writers</a><br><a href="/substack-notes-schedulers/">Substack Notes schedulers compared</a><br><a href="/guides/substack-seo-guide/">Substack SEO guide</a><br><a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a><br><a href="/guides/substack-notes-guide/">Substack Notes guide</a><br><a href="/guides/substack-sponsorships-guide/">Substack sponsorships guide</a><br><a href="/guides/substack-images-guide/">Substack images guide</a><br><a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a><br><a href="/guides/substack-stats-guide/">Substack stats guide</a><br>{''.join(f'<a href="/compare/{c["slug"]}/">{e(BY[c["a"]]["name"])} vs {e(BY[c["b"]]["name"])}</a><br>' for c in COMPARISONS)}<a href="/compare/">All comparisons</a><br><a href="/feature/">Feature your tool</a><br><a href="/about/">About &amp; disclosures</a></div>
+<div><a href="/">Directory</a><br><a href="/guides/{GUIDE_SLUG}/">Best tools to grow your Substack in 2026</a><br><a href="/free-substack-tools/">Free tools for Substack writers</a><br><a href="/substack-notes-schedulers/">Substack Notes schedulers compared</a><br><a href="/guides/substack-seo-guide/">Substack SEO guide</a><br><a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a><br><a href="/guides/substack-notes-guide/">Substack Notes guide</a><br><a href="/guides/substack-sponsorships-guide/">Substack sponsorships guide</a><br><a href="/guides/substack-images-guide/">Substack images guide</a><br><a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a><br><a href="/guides/substack-stats-guide/">Substack stats guide</a><br><a href="/guides/substack-chat-guide/">Substack Chat guide</a><br>{''.join(f'<a href="/compare/{c["slug"]}/">{e(BY[c["a"]]["name"])} vs {e(BY[c["b"]]["name"])}</a><br>' for c in COMPARISONS)}<a href="/compare/">All comparisons</a><br><a href="/feature/">Feature your tool</a><br><a href="/about/">About &amp; disclosures</a></div>
 <div>Some links may be affiliate links; it never changes our verdicts.<br>Data last updated {e(data['generated'])}.<br><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap</a></div>
 </div></footer>
 {'<script src="/assets/app.js" defer></script>' if js else '<script src="/assets/app.js" defer></script>'}
@@ -867,7 +867,7 @@ def home():
 <div class="grid" id="grid">{grid}</div><p class="empty" id="empty">No tools match. Try a broader search.</p></div>
 <section class="block"><div class="wrap"><h2>Browse by use case</h2><p class="sub">Every category page lists tools with pricing and verdicts.</p><div class="cats">{cats}</div></div></section>
 <section class="block"><div class="wrap"><h2>New here? Start with the guide</h2><p class="sub">Our long-form guide picks the tools that matter at each stage, from $0 to a full paid-newsletter stack.</p>
-<a class="btn" href="/guides/{GUIDE_SLUG}/">Read: Best tools to grow your Substack in 2026 →</a> <a class="btn" href="/free-substack-tools/">Or start with the free tools →</a> <a class="btn" href="/guides/substack-seo-guide/">Get found on Google: Substack SEO guide →</a> <a class="btn" href="/guides/substack-recommendations-guide/">Grow with recommendations and lists →</a> <a class="btn" href="/guides/substack-notes-guide/">Grow on Substack Notes →</a> <a class="btn" href="/guides/substack-sponsorships-guide/">Land your first sponsor →</a> <a class="btn" href="/guides/substack-images-guide/">Get your Substack images right →</a> <a class="btn" href="/guides/substack-paid-subscriptions-guide/">Turn on paid subscriptions →</a> <a class="btn" href="/guides/substack-stats-guide/">Read your Substack stats →</a></div></section>
+<a class="btn" href="/guides/{GUIDE_SLUG}/">Read: Best tools to grow your Substack in 2026 →</a> <a class="btn" href="/free-substack-tools/">Or start with the free tools →</a> <a class="btn" href="/guides/substack-seo-guide/">Get found on Google: Substack SEO guide →</a> <a class="btn" href="/guides/substack-recommendations-guide/">Grow with recommendations and lists →</a> <a class="btn" href="/guides/substack-notes-guide/">Grow on Substack Notes →</a> <a class="btn" href="/guides/substack-sponsorships-guide/">Land your first sponsor →</a> <a class="btn" href="/guides/substack-images-guide/">Get your Substack images right →</a> <a class="btn" href="/guides/substack-paid-subscriptions-guide/">Turn on paid subscriptions →</a> <a class="btn" href="/guides/substack-stats-guide/">Read your Substack stats →</a> <a class="btn" href="/guides/substack-chat-guide/">Run a subscriber chat →</a></div></section>
 {SIGNUP}"""
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE_URL + "/", "description": TAGLINE,
           "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/?q={search_term_string}", "query-input": "required name=search_term_string"}}
@@ -958,6 +958,7 @@ def tool(t):
 {f'<p><a href="/guides/substack-images-guide/">Where {e(t["name"])} fits in our Substack images guide →</a></p>' if t["slug"] in IMG_TOOLS else ''}
 {f'<p><a href="/guides/substack-paid-subscriptions-guide/">Where {e(t["name"])} fits in our Substack paid subscriptions guide →</a></p>' if t["slug"] in PAID_TOOLS else ''}
 {f'<p><a href="/guides/substack-stats-guide/">Where {e(t["name"])} fits in our Substack stats guide →</a></p>' if t["slug"] in STATS_TOOLS else ''}
+{f'<p><a href="/guides/substack-chat-guide/">Where {e(t["name"])} fits in our Substack Chat guide →</a></p>' if t["slug"] in CHAT_TOOLS else ''}
 {f'<p><a href="/guides/{GUIDE_SLUG}/">See where {e(t["name"])} fits in our 2026 growth guide →</a></p>' if t['slug'] in GUIDE_TOOLS else f'<p><a href="/guides/{GUIDE_SLUG}/">Read our 2026 growth guide →</a></p>'}</div>"""
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": t["name"], "url": t["url"], "applicationCategory": "BusinessApplication",
           "description": t["best_for"], "review": {"@type": "Review", "author": {"@type": "Organization", "name": BRAND}, "reviewBody": t["verdict"]}}
@@ -1419,6 +1420,7 @@ def notes_guide():
 <li><strong>Notes are public.</strong> They can appear on the web, in the Substack app and on your profile. Anyone can read them, but only signed-in Substack users can post, like or reply. Your subscribers see your Notes, restacks and engagement in their Home feed.</li>
 </ul>
 <p>So treat a Note as a short public post that strangers might find, not as a message to your list. Your newsletter is still where you talk to subscribers directly.</p>
+<p><strong>Notes or Chat?</strong> Substack's help center draws the line this way: Notes are public and anyone on Substack can see them, while Chat is a private space where only members of a chat see the messages, and you can limit a chat to paid subscribers. Use Notes to be found and Chat to talk with people who already subscribe; our <a href="/guides/substack-chat-guide/">Substack Chat guide</a> covers channels, paywalls, Reply Rules and Chat stats.</p>
 
 <h2>1. Post a Note (web and app)</h2>
 <ul>
@@ -1790,7 +1792,7 @@ def stats_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in STATS_TOOLS if s in BY)
     body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack stats</div>
 <h1>Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)</h1>
-<p class="small">Updated 2026-12-07 · Every definition checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
+<p class="small">Updated 2026-12-08 · Every definition checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
 <p><strong>The short version:</strong> Substack's dashboard already answers the questions most writers have. Use a post's page for open rate, engagement and new subscribers, <strong>Analytics → Sources</strong> to see where readers and subscribers come from, and the <strong>Subscribers</strong> tab to see who reads. Open rate undercounts readers who block images or use privacy features, so watch the trend rather than the exact number. Connect Google Analytics in Settings when you want more detail, and tag the links you share elsewhere so you can tell those channels apart.</p>
 
 <h2>1. Where your stats live</h2>
@@ -1803,7 +1805,8 @@ def stats_guide():
 </ul>
 <p>If the numbers on Home distract you, Settings → Privacy has a <strong>Hide stats</strong> toggle.</p>
 <p><strong>New on November 30, 2026:</strong> the Audience tab on the Stats page has a <strong>When your readers read</strong> section showing engagement by day of the week and hour of the day, and a post's stats page has an <strong>Include notes</strong> option that shows which Notes by your publication's authors contributed to its growth. Before paying for a Notes analytics extension, check whether these two answer your question.</p>
-<p><strong>New on December 4, 2026:</strong> if you run a Substack Chat, it now has its own analytics section in Stats, covering the past 30 days: chat visitors, active participants, participation rate, messages, reactions, and the free and paid subscriptions that came from people joining the chat (including sign-ups within 24 hours of visiting it).</p>
+<p><strong>New on December 4, 2026:</strong> if you run a Substack Chat, it now has its own analytics section in Stats, covering the past 30 days: chat visitors, active participants, participation rate, messages, reactions, and the free and paid subscriptions that came from people joining the chat (including sign-ups within 24 hours of visiting it). How to set up channels, paywalls and Reply Rules is in our <a href="/guides/substack-chat-guide/">Substack Chat guide</a>.</p>
+<p><strong>Rates may rise on old posts:</strong> Substack's metrics guide (updated December 7, 2026) says it changed how Delivery rate and Open rate are calculated so that posts received and viewed in the Substack app's inbox are fully counted. You may see both rates go up on new <em>and</em> historical posts, so don't read a jump right after the change as a sudden improvement; compare posts sent after it with each other.</p>
 
 <h2>2. What open rate really measures</h2>
 <p>Open rate is the share of subscribers who received a post and then viewed it, in email or in the Substack app. Each subscriber counts once, however many times they open it. Substack records an email open when the reader's mail app loads the images (each email carries a tracking pixel unique to that subscriber), and an app open when they view the post in the app.</p>
@@ -1883,7 +1886,7 @@ def stats_guide():
 <h2>Sources</h2><ul>
 <li><a href="https://on.substack.com/p/how-writers-and-podcasters-use-substack" target="_blank" rel="noopener">Substack: How writers and podcasters use Substack Chat to build their communities</a> (December 4, 2026: Chat analytics, channels and Reply Rules)</li>
 <li><a href="https://on.substack.com/p/new-on-substack-notes-stats-the-podcast" target="_blank" rel="noopener">Substack: New on Substack: Notes stats, the Podcast Tab on web ...</a> (November 30, 2026 product update: "When your readers read" and "Include notes")</li>
-<li><a href="https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics" target="_blank" rel="noopener">Substack Help Center: A guide to Substack metrics</a> (updated October 11, 2026: dashboard locations, post metrics, Stats tabs, Network groups, Sources definitions)</li>
+<li><a href="https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics" target="_blank" rel="noopener">Substack Help Center: A guide to Substack metrics</a> (updated December 7, 2026: dashboard locations, post metrics, Delivery rate and Open rate now counting app inbox views, Stats tabs, Network groups, Sources definitions)</li>
 <li><a href="https://support.substack.com/hc/en-us/articles/360044139052-How-are-Opens-captured-on-Substack" target="_blank" rel="noopener">Substack Help Center: How are "Opens" captured on Substack?</a> (updated October 15, 2026)</li>
 <li><a href="https://support.substack.com/hc/en-us/articles/4415094770964-Where-can-I-see-how-readers-got-to-my-Substack-post" target="_blank" rel="noopener">Substack Help Center: Where can I see how readers got to my Substack post?</a></li>
 <li><a href="https://support.substack.com/hc/en-us/articles/360058529871-How-do-I-use-the-subscriber-dashboard-on-Substack" target="_blank" rel="noopener">Substack Help Center: How do I use the subscriber dashboard?</a> (updated November 25, 2026)</li>
@@ -1901,11 +1904,139 @@ def stats_guide():
            ("What do the stars next to Substack subscribers mean?", "They show how active the subscriber has been on your publication in the last month, from email opens and web views. Five stars means the top 20% of your subscribers by days active. Zero stars can mean they haven't received a post yet or their mail app hides opens."),
            ("Can I connect my Substack stats to Claude or ChatGPT?", "Yes, if your publication is a Bestseller publication and you are an Admin. Add Substack's official MCP server (https://mcp.substack.com/api/v1/mcp) as a custom connector in an MCP-compatible client such as Claude or ChatGPT, sign in and allow access. It is read-only: it can answer questions about subscribers, post performance, revenue, retention and traffic, but it cannot publish or send Notes, and it has no Notes activity data."),
            ("Can I use Google Analytics with Substack?", "Yes. Paste your GA4 Measurement ID (starting with G-) into Settings → Analytics and Substack loads Google Analytics on your publication's pages. Add UTM parameters to links you share elsewhere so Google Analytics can tell those channels apart.")]
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)", "dateModified": "2026-12-07",
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)", "dateModified": "2026-12-08",
            "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}, "mainEntityOfPage": SITE_URL + STATS_SLUG},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
     write(STATS_SLUG, layout(STATS_SLUG, f"Substack stats guide: open rate, sources, engagement, GA4 (2026) | {BRAND}",
         "What Substack's stats mean, from its help center: how opens are counted (and missed), engagement rate, traffic sources like Direct and Trackbacks, subscriber activity stars, retention, Google Analytics and UTM links.", body, ld, current=STATS_SLUG), "0.9")
+
+# ---------------- Substack Chat guide (long-form) ----------------
+CHAT_SLUG = "/guides/substack-chat-guide/"
+CHAT_TOOLS = ["loom", "descript", "canva"]
+# Every claim checked 2026-12-08 on the Substack help center articles and the Dec 4, 2026 announcement listed at the bottom of the page.
+def chat_guide():
+    tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in CHAT_TOOLS if s in BY)
+    HC = "https://support.substack.com/hc/en-us/articles/"
+    body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack Chat</div>
+<h1>Substack Chat guide: channels, paywalls, Reply Rules and Chat stats (2026)</h1>
+<p class="small">Updated 2026-12-08 · Every setting checked against Substack's help center and its December 4, 2026 Chat announcement · Independent, not affiliated with Substack Inc.</p>
+<p><strong>The short version:</strong> Substack Chat is a private group chat for your subscribers, on the web and in the Substack app. Only people who can join a chat see it, so it suits conversation with readers you already have, while Notes are for being found. Since December 4, 2026 you can run up to 16 chats (channels) per publication, each with its own audience and posting rules, set Reply Rules that Substack can use to hide off-topic or abusive replies, and see 30-day Chat stats, including how many free and paid subscriptions came from the chat. Your first thread is emailed to subscribers once; after that, threads only reach inboxes if you choose <strong>Send as email</strong>.</p>
+
+<h2>1. Chat vs Notes</h2>
+<div class="table-wrap"><table class="cmp"><thead><tr><th></th><th>Notes</th><th>Chat</th></tr></thead><tbody>
+<tr><td>Who sees it</td><td>Public. Anyone on Substack can see a Note; it appears on your profile and in feeds.</td><td>Private. Only subscribers who can join that chat see it: all subscribers, paid subscribers or founding members, depending on its settings.</td></tr>
+<tr><td>Who can start one</td><td>Any reader or creator, with or without a publication.</td><td>Set per chat. In your main chat only contributors start threads by default; in extra channels all subscribers can by default.</td></tr>
+<tr><td>Paywall</td><td>You can't paywall a Note, only limit replies (anyone, subscribers or paid subscribers).</td><td>You can limit a whole chat, or a single thread, to paid subscribers or founding members.</td></tr>
+<tr><td>Best for</td><td>Being discovered by new readers and joining conversations across Substack.</td><td>Talking with people who already subscribe; perks for paid subscribers.</td></tr>
+</tbody></table></div>
+<p>If your goal is new subscribers from outside your list, start with our <a href="/guides/substack-notes-guide/">Substack Notes guide</a>. Chat can still bring in subscribers (it has its own stats for that, below), but the people who see it have already found you.</p>
+
+<h2>2. Start a chat</h2>
+<ol>
+<li>On the web, sign in, click <strong>Chat</strong> in the left dashboard and select <strong>+ New</strong> for your publication's group chat.</li>
+<li>Give it a name and choose who can join, who can reply, and whether subscribers can reply with photos and videos.</li>
+<li>Click <strong>Invite subscribers</strong> to invite everyone who can join (they get an email or app notification and the chat appears in their Chat tab), or <strong>Invite later</strong> to start with only yourself. Eligible subscribers can still find the chat and click Join.</li>
+</ol>
+<p><strong>How subscribers hear about it:</strong> when you post your publication's very first chat thread, Substack emails your subscribers. That happens once per publication, not once per chat. After that, subscribers aren't emailed about threads unless you turn on <strong>Send as email</strong> for a thread; readers with Chat notifications on in the Substack app get a push notification for each new thread. So if most of your readers only read by email, plan to use Send as email for the threads that matter, or mention the chat in your posts.</p>
+
+<h2>3. Channels: more than one chat</h2>
+<p>A publication starts with one main subscriber chat and can have up to <strong>16 chats</strong> including the main one, for example a paid-only chat next to a free main chat, or one chat per topic. Each chat has its own name, photo, audience and permissions:</p>
+<div class="table-wrap"><table class="cmp"><thead><tr><th>Setting</th><th>Options</th></tr></thead><tbody>
+<tr><td>Who can join</td><td>All subscribers, Paid subscribers, Founding members</td></tr>
+<tr><td>Who can start threads</td><td>All subscribers, Paid subscribers, Founding members, All contributors (free publications: All contributors or All subscribers)</td></tr>
+<tr><td>Who can reply</td><td>All subscribers, Paid subscribers, Founding members, All contributors</td></tr>
+<tr><td>Photos and videos</td><td>On or Off</td></tr>
+</tbody></table></div>
+<p>Thread and reply options can't be wider than the audience that can join: in a paid-only chat you can't let free subscribers reply. Contributors can always reply with photos and videos. You can delete any channel you created (this deletes its whole history), but not your main subscriber chat. Readers have to join each channel separately.</p>
+<p>Substack's announcement gives two patterns worth copying: a writer who split her chat into channels by the topics her readers already talk about, and who uses scheduled chats every few months to gather everyone around one theme; and a writer whose main chat is open to all subscribers while only paid subscribers can start threads.</p>
+
+<h2>4. Post a thread</h2>
+<ul>
+<li><strong>Text, images and video:</strong> add photos from your device, or a video of up to <strong>five minutes</strong> (Substack recommends 1080p or lower). In the app you can record straight from your camera. A free {L('loom')} Starter recording is capped at five minutes too, which makes it a handy way to record a quick screen walkthrough for a thread.</li>
+<li><strong>Audience:</strong> with payments on, open Thread options and pick who can view the thread and who can view and send replies.</li>
+<li><strong>Send as email:</strong> also send the thread to subscribers' inboxes.</li>
+<li><strong>Schedule:</strong> pick a date and time for the thread to go live, so you can prepare a week of prompts in one sitting.</li>
+<li><strong>Lock a thread:</strong> turn off replies on one thread (in the app, long-press its first message and tap Turn off replies). Readers can still read it; your team can still reply. To control replies for every thread in a chat, use that chat's Who can reply setting instead.</li>
+</ul>
+
+<h2>5. Paywall a chat or a thread</h2>
+<p>Payments must be enabled. The <strong>Paid subscribers</strong> option appears only if you offer paid subscriptions, and <strong>Founding members</strong> only if you have a founding plan (setup is in our <a href="/guides/substack-paid-subscriptions-guide/">paid subscriptions guide</a>).</p>
+<ul>
+<li><strong>A whole chat:</strong> open the chat, click the three dots, choose Settings and set <strong>Who can join</strong> to Paid subscribers or Founding members. Free subscribers who open it are asked to upgrade. Set it back to All subscribers to remove the paywall.</li>
+<li><strong>One thread (app):</strong> in Thread options, choose who can view the thread, then <strong>Paywall everything</strong> (the first message and replies are locked) or <strong>Paywall replies</strong> (free subscribers can read your first message but are asked to upgrade to see or post replies).</li>
+<li><strong>One thread (web):</strong> in Thread options, choose who can view the thread, and set Who can view and send replies to Paid subscribers.</li>
+<li><strong>Only paid members start threads:</strong> set Who can start threads to Paid subscribers or Founding members; everyone else can still read and, if allowed, reply.</li>
+<li><strong>Already posted?</strong> On the web, click the three dots next to the thread, choose Edit and change who can view or reply. You can't change a posted thread's paywall in the app.</li>
+</ul>
+<p>Paywall replies is the gentler option for growth: free subscribers see what the conversation is about, which gives them a reason to upgrade.</p>
+
+<h2>6. Moderation and Reply Rules</h2>
+<p><strong>Basic tools:</strong> lock a thread, delete a reply, or ban a subscriber from the three-dot menu (long-press in the app). Turn off Photos and videos in a chat's settings if images get out of hand. Manage bans, and review chats that readers reported to you (Approve or Remove), in the <strong>Community</strong> section of your publication's Settings.</p>
+<p><strong>Reply Rules</strong> are community standards you write once. Readers can expand a "[your publication] reply rules" box above the text box before they comment on your posts, reply to your Notes, or post in your chat (chat on the web and the iOS app). They don't appear in direct messages. To set them up, go to Settings → Community, enter your standards in the Reply rules box, and click Save. One set of rules covers posts, Notes and chat.</p>
+<p><strong>Automatic moderation</strong> is a separate toggle in the same place. When it's on, Substack checks new replies against your rules and against replies you've deleted before, and hides the ones that break them, without notifying you or the writer. Hidden replies are never deleted unless you delete them; review them in your dashboard under Moderation → Hidden (<code>yourname.substack.com/publish/moderation</code>), where you can unhide, remove, or ban. It learns from what you hide, unhide and delete. Substack doesn't auto-hide replies from your contributors, paid subscribers, people you follow, writers whose publications you subscribe to, or Substack Bestsellers, unless you've deleted their replies before.</p>
+<p>Keep rules short and specific to your community. Substack's example is a walking club whose rules ask members to be friendly and helpful, stay on topic, and brag about their walks.</p>
+
+<h2>7. Chat stats</h2>
+<p>Since December 4, 2026, Chat has its own section in the Stats area of your dashboard, covering the past 30 days:</p>
+<div class="table-wrap"><table class="cmp"><thead><tr><th>Metric</th><th>What it counts</th></tr></thead><tbody>
+<tr><td>Chat visitors</td><td>People who opened chat at least once.</td></tr>
+<tr><td>Active participants</td><td>Free and paid subscribers who posted, replied or reacted.</td></tr>
+<tr><td>Participation rate</td><td>The percentage of active chat participants who sent a message or a reaction.</td></tr>
+<tr><td>Messages / Reactions</td><td>Replies and reactions sent in the chat.</td></tr>
+<tr><td>Paid subscriptions</td><td>New paid subscribers who upgraded to access chat, including people who upgraded within 24 hours of accessing it.</td></tr>
+<tr><td>Free subscriptions</td><td>New free subscribers who signed up to access chat, including people who signed up within 24 hours of visiting it.</td></tr>
+</tbody></table></div>
+<p>The subscription numbers only credit chat when someone joins within that 24-hour window, so a reader who lurks for a week and upgrades later won't show up there. Treat a low number in the first month as "not proven yet". Write down your starting numbers the day you change something (a new channel, a paywall, Reply Rules) and compare 30 days later. Chat also feeds the <strong>Substack App</strong> group on Stats → Network, alongside Notes and Leaderboards; our <a href="/guides/substack-stats-guide/">Substack stats guide</a> explains the rest of the dashboard.</p>
+
+<h2>8. What your readers see</h2>
+<p>Worth knowing so you can answer questions in the chat itself:</p>
+<ul>
+<li>Readers open chats from the Chat icon on the web or in the app. A locked chat shows a lock and an option to upgrade.</li>
+<li>They can reply with text, an image or a video, react to other readers, and @mention other subscribers (unless that person has mentions turned off).</li>
+<li>Search sits in the top-right of each chat; since December 4 it can search within a thread, sort by most recent, and filter by a publisher's name.</li>
+<li>In the app they choose push notifications for new threads, replies and reactions, can turn off notifications for one thread, mute a chat (1 hour, 8 hours, 24 hours on iOS, or until unmuted), or leave it by long-pressing the publication.</li>
+<li>They can report a thread to you (it lands in Settings → Community) or to Substack.</li>
+</ul>
+
+<h2>9. A simple weekly routine</h2>
+<p>Our suggestion, not Substack's:</p>
+<ol>
+<li>Schedule one thread a week tied to your latest post: a question it raised, or something you cut from it.</li>
+<li>Use Send as email only for threads you'd want every subscriber to see; leave the rest to app notifications so the chat doesn't feel like extra newsletters.</li>
+<li>Reply to the first few people who answer. A quiet chat usually needs the writer to go first; once regulars talk to each other, you can step back. One writer in Substack's announcement calls her role "a quiet gardener".</li>
+<li>Collect the questions people ask. They are ready-made topics for posts.</li>
+<li>Check the Chat stats once a month, next to your post stats, before deciding to add a channel or a paywall.</li>
+</ol>
+
+<h2>Tools mentioned in this guide</h2><ul>{tl}</ul>
+<p>Chat itself needs no extra tools. These help with the media you post in it: {L('loom')} for quick screen recordings, {L('descript')} to trim a video under five minutes, and {L('canva')} for images. More in the <a href="/category/audio/">Audio, Podcast &amp; Video</a> and <a href="/category/design/">Design</a> categories.</p>
+<h2>Sources</h2><ul>
+<li><a href="https://on.substack.com/p/how-writers-and-podcasters-use-substack" target="_blank" rel="noopener">Substack: How writers and podcasters use Substack Chat to build their communities</a> (December 4, 2026: Chat analytics, channels, Reply Rules, search, new layout)</li>
+<li><a href="{HC}18791701372180-What-is-the-difference-between-Notes-and-Chat" target="_blank" rel="noopener">Substack Help Center: What is the difference between Notes and Chat?</a> (updated December 5, 2026)</li>
+<li><a href="{HC}10410279875092-How-do-I-start-a-subscriber-chat-on-Substack" target="_blank" rel="noopener">Substack Help Center: How do I start a subscriber chat on Substack?</a> (updated December 5, 2026)</li>
+<li><a href="{HC}26161950679572-How-do-I-paywall-my-Chat-on-Substack" target="_blank" rel="noopener">Substack Help Center: How do I paywall my Chat on Substack?</a> (updated November 3, 2026)</li>
+<li><a href="{HC}10410519458964-How-can-I-moderate-my-Chat-on-Substack" target="_blank" rel="noopener">Substack Help Center: How can I moderate my Chat on Substack?</a> (updated November 19, 2026)</li>
+<li><a href="{HC}10410384996756-How-do-I-turn-off-reader-replies-on-a-chat-on-Substack" target="_blank" rel="noopener">Substack Help Center: How do I turn off reader replies on a chat?</a> (updated November 19, 2026)</li>
+<li><a href="{HC}49712271829012-What-are-Reply-Rules-on-Substack" target="_blank" rel="noopener">Substack Help Center: What are Reply Rules on Substack?</a> (updated December 8, 2026)</li>
+<li><a href="{HC}8479685616532-How-can-I-participate-in-a-Chat" target="_blank" rel="noopener">Substack Help Center: How can I participate in a Chat?</a> (updated November 3, 2026)</li>
+<li><a href="{HC}10566355427860-How-can-I-mute-or-leave-a-Chat-on-Substack" target="_blank" rel="noopener">Substack Help Center: How can I mute or leave a Chat?</a> (updated November 24, 2026)</li>
+<li><a href="{HC}26162294600212-Can-I-search-in-a-Chat-on-Substack" target="_blank" rel="noopener">Substack Help Center: Can I search in a Chat?</a></li>
+<li><a href="{HC}13901211332500-How-do-I-tag-other-subscribers-in-Chat" target="_blank" rel="noopener">Substack Help Center: How do I tag other subscribers in Chat?</a></li>
+<li><a href="{HC}23268709555988-How-do-I-report-a-chat-thread-to-publication-authors-and-admins-on-Substack" target="_blank" rel="noopener">Substack Help Center: How do I report a chat thread to publication authors and admins?</a></li>
+<li><a href="{HC}5320347155860-A-guide-to-Substack-metrics" target="_blank" rel="noopener">Substack Help Center: A guide to Substack metrics</a> (updated December 7, 2026: Network groups)</li>
+</ul>
+<p class="small">Substack's features change; if something here no longer matches what you see, email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>. More: the <a href="/guides/substack-notes-guide/">Substack Notes guide</a>, the <a href="/guides/substack-stats-guide/">Substack stats guide</a>, the <a href="/guides/substack-paid-subscriptions-guide/">paid subscriptions guide</a> and our <a href="/guides/{GUIDE_SLUG}/">2026 growth guide</a>.</p></div></div>{SIGNUP}"""
+    faq = [("What is the difference between Substack Notes and Chat?", "Notes are public short posts that anyone on Substack can see, on your profile and in feeds. Chat is a private space for your subscribers: only people who can join a chat see its messages, and you can limit a chat or a thread to paid subscribers or founding members."),
+           ("Does Substack email subscribers when I post in Chat?", "Only once: when you post your publication's first chat thread, Substack emails your subscribers. After that, threads are emailed only if you turn on Send as email for that thread. Readers with Chat notifications on in the Substack app get a push notification for each new thread."),
+           ("How many chats can a Substack publication have?", "Up to 16, including the main subscriber chat. Each chat (channel) has its own name, photo, audience and settings for who can join, start threads, reply, and post photos and videos."),
+           ("Can I make a Substack chat paid-only?", "Yes, if payments are enabled. Set the chat's Who can join setting to Paid subscribers or Founding members, or paywall a single thread from Thread options: Paywall everything locks the whole thread, Paywall replies lets free subscribers read your first message but not the replies."),
+           ("What are Reply Rules on Substack?", "Community standards you write in Settings → Community. Readers see them before commenting on posts, replying to Notes or posting in your chat. With automatic moderation on, Substack hides replies that break them; hidden replies aren't deleted and can be restored from Moderation → Hidden."),
+           ("What do Substack Chat stats show?", "For the past 30 days: chat visitors, active participants, participation rate, messages, reactions, and new free and paid subscriptions from people who joined or upgraded to access chat (including within 24 hours of visiting it). They are in the Stats section of your dashboard since December 4, 2026.")]
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack Chat guide: channels, paywalls, Reply Rules and Chat stats (2026)", "datePublished": "2026-12-08", "dateModified": "2026-12-08",
+           "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}, "mainEntityOfPage": SITE_URL + CHAT_SLUG},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    write(CHAT_SLUG, layout(CHAT_SLUG, f"Substack Chat guide: channels, paywalls, Reply Rules, stats (2026) | {BRAND}",
+        "How Substack Chat works in 2026, from its help center: Chat vs Notes, starting a chat, up to 16 channels, paywalling a chat or thread, Reply Rules and automatic moderation, and the new 30-day Chat stats.", body, ld, current=CHAT_SLUG), "0.9")
 
 # ---------------- Extras ----------------
 def extras():
@@ -1927,7 +2058,8 @@ def extras():
              f"- [Substack sponsorships guide]({SITE_URL}/guides/substack-sponsorships-guide/): how to land a first newsletter sponsor on Substack: Substack's rules (sponsored content allowed, must be disclosed, no ad-first publications), its Creator Kit sponsorships program (Bestsellers or 100+ paid subscribers), no-minimum marketplaces Hecto and Swapstack, Paved's 50k-subscriber minimum, SparkLoop paid recommendations, pitching brands directly, and labeling sponsor sections",
              f"- [Substack images guide]({SITE_URL}/guides/substack-images-guide/): Substack image sizes from its help center (preview 1200x630+, full-width post images up to 1:1, logo 256x256 transparent, wordmark 1344x256, header cover 1600px wide, welcome 600x600, email banner 1100x220 transparent PNG; thumbnails 3:2), fixing cropped thumbnails with the web Adjust tool, free photos from Unsplash and Pexels and their license rules, compressing with Squoosh, and adding alt text and captions",
              f"- [Substack paid subscriptions guide]({SITE_URL}/guides/substack-paid-subscriptions-guide/): turning on paid subscriptions (Settings > Payments > Connect with Stripe; minimum $5/month and $30/year in USD; monthly and annual plans both required), fees (Substack 10%, Stripe 2.9% + $0.30 per US card payment, 0.7% Billing; about $4.02 kept on $5/month), iOS in-app pricing options, Substack-managed sales tax/VAT from Dec 1, 2026, founding member plans, price changes (existing subscribers keep their price), paywalls and freewalls, discounts, free trials and Substack Boost",
-             f"- [Substack stats guide]({SITE_URL}/guides/substack-stats-guide/): what Substack's built-in stats mean, from its help center: where stats live (Home, Posts, Analytics > Stats and Sources), how opens are counted and what's missed (images off, mail privacy, instant scanner opens, forwards; no email opens recorded from France or Italy since Oct 14, 2026), post metrics (views, recipients, delivery rate, open rate, engagement rate, click-through rate, new subscribers), traffic source definitions (Direct, Email clicks, Onboarding, Trackbacks, Direct to App), Network groups, subscriber activity stars, paid retention and unsubscribes, connecting Google Analytics (GA4 ID) and other pixels in Settings > Analytics, UTM-tagging links, Data Studio dashboards, Substack's official read-only MCP server for asking Claude or ChatGPT about your stats (Bestseller publications only; no Notes data), and a monthly routine",
+             f"- [Substack stats guide]({SITE_URL}/guides/substack-stats-guide/): what Substack's built-in stats mean, from its help center: where stats live (Home, Posts, Analytics > Stats and Sources), how opens are counted and what's missed (images off, mail privacy, instant scanner opens, forwards; no email opens recorded from France or Italy since Oct 14, 2026), post metrics (views, recipients, delivery rate, open rate, engagement rate, click-through rate, new subscribers), traffic source definitions (Direct, Email clicks, Onboarding, Trackbacks, Direct to App), Network groups, subscriber activity stars, paid retention and unsubscribes, connecting Google Analytics (GA4 ID) and other pixels in Settings > Analytics, UTM-tagging links, Data Studio dashboards, Substack's official read-only MCP server for asking Claude or ChatGPT about your stats (Bestseller publications only; no Notes data), the Dec 2026 Delivery/Open rate recalculation that counts app inbox views (rates may rise on old posts), and a monthly routine",
+             f"- [Substack Chat guide]({SITE_URL}/guides/substack-chat-guide/): how Substack Chat works, from its help center and Dec 4, 2026 announcement: Chat vs Notes (private to members vs public), starting a chat (first thread emails subscribers once; after that only threads sent as email), up to 16 chat channels with Who can join / start threads / reply / photos and videos settings, threads with images, videos up to 5 minutes, scheduling and Send as email, paywalling a whole chat or one thread (Paywall everything vs Paywall replies), moderation and Reply Rules with automatic moderation (hidden replies aren't deleted; who is excluded), Chat analytics (visitors, active participants, participation rate, messages, reactions, free and paid subscriptions incl. 24-hour attribution), reader notifications, and a weekly routine",
              f"- [Substack Notes schedulers compared]({SITE_URL}/substack-notes-schedulers/): Substack's free built-in Notes scheduler vs every third-party scheduler in the directory, with prices, batch limits and how each one publishes",
              f"- [All Substack tool comparisons]({SITE_URL}/compare/): index of every head-to-head page",
              *[f"- [{x['title']}]({SITE_URL}/compare/{x['slug']}/): {x['short']}" for x in COMPARISONS],
@@ -1955,7 +2087,7 @@ def main():
     for t in TOOLS: tool(t)
     for x in COMPARISONS: compare(x)
     compare_hub()
-    feature(); about(); guide(); free_tools(); schedulers(); seo_guide(); rec_guide(); notes_guide(); spon_guide(); img_guide(); paid_guide(); stats_guide(); extras()
+    feature(); about(); guide(); free_tools(); schedulers(); seo_guide(); rec_guide(); notes_guide(); spon_guide(); img_guide(); paid_guide(); stats_guide(); chat_guide(); extras()
     open(os.path.join(OUT, "CNAME"), "w").write(SITE_URL.split("://", 1)[1] + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     print(f"Built {len(pages)} pages into {OUT} (SITE_URL={SITE_URL})")
