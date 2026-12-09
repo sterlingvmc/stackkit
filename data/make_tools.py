@@ -47,6 +47,7 @@ V42 = "2026-12-05"  # entries added or re-checked in the 2026-12-05 daily ops pa
 V43 = "2026-12-06"  # entries added or re-checked in the 2026-12-06 daily ops pass
 V44 = "2026-12-07"  # entries added or re-checked in the 2026-12-07 daily ops pass
 V45 = "2026-12-08"  # entries added or re-checked in the 2026-12-08 daily ops pass
+V46 = "2026-12-09"  # entries added or re-checked in the 2026-12-09 daily ops pass
 UPDATED = V45
 def slug(n): return re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-')
 T = []
@@ -68,11 +69,11 @@ add("Supascribe","https://supascribe.com/","growth",
  "Fills a real gap: Substack's native embed is fixed-width and unstyled. Independent (not affiliated with Substack), and only useful if you drive traffic from a site you control.",
  substack_specific=True, free_plan=True, verified=V34, pricing_source="official site (supascribe.com pricing section; yearly-billed prices shown, the page says yearly saves 20% vs monthly; re-checked 2026-11-27, unchanged)")
 add("WriteStack","https://www.writestack.io/","growth",
- "Hobbyist $23.99/mo or $19.99/mo billed yearly ($239.88/yr); Standard $32.99/mo or $24.99/mo billed yearly ($299.88/yr); Enterprise $99.99/mo or $79.99/mo billed yearly ($959.88/yr). Every plan has a 7-day free trial.",
+ "Standard $29/mo or $23/mo billed yearly ($276/yr); Pro $39/mo or $32/mo billed yearly ($384/yr); Enterprise $99/mo or $79/mo billed yearly ($948/yr). Every plan has a 7-day free trial; no free plan.",
  "Writers who live on Substack Notes and want batch scheduling, research and Notes-to-subscriber analytics",
- "The most complete Substack-only Notes suite: batch scheduling, voice-matched Note drafts, analytics on which Notes bring subscribers, a filtered notification inbox, and now an in-app writing coach (Quill) plus an MCP server so Claude or ChatGPT can draft and queue Notes. Pricey for a beginner, and publishing still runs through its browser extension acting in your logged-in session (you click Sync to send scheduled Notes to Substack's native scheduler).",
- aff=True, aff_url="https://www.writestack.io/affiliates", substack_specific=True, free_plan=False, verified=V16,
- pricing_source="official site (writestack.io homepage pricing section, checked 2026-11-06; schema offers still list the monthly prices)",
+ "The most complete Substack-only Notes suite: batch scheduling, voice-matched Note drafts, analytics on which Notes bring subscribers, a filtered notification inbox, an in-app writing coach (Quill) and a Claude MCP. The cheapest plan (Standard) queues 20 Notes at a time; advanced Notes statistics, the Activity Center, cross-posting and the MCP start on Pro. Every plan now includes auto-DMs to new subscribers (10 to 50 a day by plan); if you turn them on, write the message yourself and keep it short. Pricey for a beginner, and publishing still runs through its browser extension acting in your logged-in session (you click Sync to send scheduled Notes to Substack's native scheduler).",
+ aff=True, aff_url="https://www.writestack.io/affiliates", substack_specific=True, free_plan=False, verified=V46,
+ pricing_source="official site (writestack.io homepage pricing section, re-checked 2026-12-09: plans renamed Standard/Pro/Enterprise at $29/$39/$99 monthly or $23/$32/$79 a month billed yearly ($276/$384/$948); Standard 50 AI credits/mo and 20 Notes queued, Pro 150 credits and 100 queued, Enterprise unlimited; schema offers list the monthly prices; Chrome Web Store v1.5.44, updated Dec 7, 2026, 2K users)",
  notes="Independent; not affiliated with Substack. Also offers free standalone tools (posting-time heatmap, Notes roast, Note generator).")
 add("Narrareach","https://www.narrareach.com/","growth",
  "Audience Builder $19.99/mo ($199/yr); Revenue Writer $39/mo ($390/yr); Full Agentic Mode $89/mo ($890/yr). Every plan starts with a 7-day free trial, no card required.",
@@ -90,8 +91,8 @@ add("StackBuddy","https://stackbuddy.io/","growth",
  "Free plan (scheduling and creator network free forever; up to 30 scheduled Notes a month); Pro $12.50/mo billed yearly ($150) or $15/mo month-to-month. Every account starts with 14 days of Pro, no card.",
  "Batch-scheduling Notes into posting slots and finding other writers to cross-promote with",
  "A Notes scheduler with a free plan that keeps scheduling, and its Chrome extension hands each Note to Substack's own scheduler, so Notes publish from Substack's servers with your computer off. Pro adds voice-matching AI drafts, analytics and LinkedIn cross-posting. Small one-developer tool; the extension acts in your logged-in Substack session and syncs your existing Notes to StackBuddy's dashboard, so read its privacy page first.",
- substack_specific=True, free_plan=True, verified=V28,
- pricing_source="official site (stackbuddy.io FAQ and pricing section; re-checked 2026-11-21: Free $0 with 30 scheduled Notes/mo and 10 AI credits/mo after the 14-day Pro trial; Pro $12.50/mo billed yearly ($150) or $15 month-to-month) + stackbuddy.io/terms and /privacy; Chrome Web Store listing (offered by Patrick God)",
+ substack_specific=True, free_plan=True, verified=V46,
+ pricing_source="official site (stackbuddy.io FAQ and pricing section; re-checked 2026-12-09, unchanged since 2026-11-21: Free $0 with 30 scheduled Notes/mo and 10 AI credits/mo after the 14-day Pro trial; Pro $12.50/mo billed yearly ($150) or $15 month-to-month) + stackbuddy.io/terms and /privacy; Chrome Web Store listing (offered by Patrick God)",
  notes="Independent, not affiliated with Substack. Chrome needs to be open only while a Note syncs to Substack, not at publish time.")
 add("StackSweller","https://stacksweller.com/","growth",
  "Pro $39/mo, or $25/mo billed yearly ($250/yr). 7-day free trial.",

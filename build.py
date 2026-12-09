@@ -759,6 +759,34 @@ COMPARISONS = [
       ("Swapstack pricing", "https://www.swapstack.co/pricing"),
       ("Paved for publishers (minimums)", "https://www.paved.com/publishers"),
     ]),
+  dict(slug="writestack-vs-stackbuddy-substack-notes", a="writestack", b="stackbuddy", checked="2026-12-09",
+    title="WriteStack vs StackBuddy: which Substack Notes scheduler should you pay for (or not)?",
+    h1="WriteStack vs StackBuddy for scheduling Substack Notes",
+    desc="WriteStack vs StackBuddy compared for Substack writers: free plan vs 7-day trial, real prices ($29/mo vs free or $15/mo), queue limits, AI credits, analytics, cross-posting and how each gets Notes into Substack's own scheduler.",
+    short="Pick StackBuddy if you want to batch-schedule Notes without paying: after a 14-day Pro trial, its free plan keeps 30 scheduled Notes a month and its creator network, and Pro is $15/mo ($12.50/mo billed yearly). Pick WriteStack if Notes are your main growth channel and you want the deeper suite (Activity Center, advanced Notes stats, cross-posting through Buffer, Claude MCP), but those start on its $39/mo Pro plan ($32/mo billed yearly); there's no free plan, only a 7-day trial.",
+    rows=[
+      ("Free option", "No free plan. 7-day free trial on every plan.", "Free forever after a 14-day Pro trial (no card): 30 scheduled Notes a month, 10 AI credits a month, the full creator network."),
+      ("Paid price (USD)", "Standard $29/mo or $23/mo billed yearly ($276); Pro $39/mo or $32/mo yearly ($384); Enterprise $99/mo or $79/mo yearly ($948).", "Pro $15/mo month to month, or $12.50/mo billed yearly ($150)."),
+      ("Queue and scheduling", "Bulk scheduling, a reorderable queue, tags and evergreen queues. Notes queued at a time: 20 (Standard), 100 (Pro), unlimited (Enterprise).", "Set posting slots once and each Note drops into the next open slot. Free: 30 scheduled Notes a month; Pro: unlimited."),
+      ("How Notes reach Substack", "Through its Chromium browser extension, which hands queued Notes to Substack's native scheduler.", "Its free Chrome extension syncs scheduled Notes into Substack's own scheduler; Substack publishes them, so your computer doesn't need to be on."),
+      ("AI drafting", "The Coach (Quill) drafts Notes in your voice and turns posts into Notes: 50 AI credits a month on Standard, 150 on Pro, unlimited Note generation on Enterprise.", "Voice-matched drafts and article repurposing: 10 AI credits a month free, 300 on Pro."),
+      ("Analytics", "A dashboard of which Notes turned readers into free and paid subscribers, and when your readers are online. Its pricing lists \"Advanced Notes statistics\" from Pro.", "Shows what lands, who's subscribing and your best posting times; Pro adds full analytics. Also offers tracking links for clicks to your Substack."),
+      ("Engagement", "Activity Center (filtered notifications) from Pro; follow lists of 10, 20 or 80 creators; auto-DMs to new subscribers (10, 30 or 50 a day by plan).", "A creator network for finding writers in your niche and cross-promoting each other's Notes, free on every plan."),
+      ("Other platforms and AI assistants", "Cross-posting to X, LinkedIn, Bluesky and more through a connected Buffer account, and a Claude MCP, both from Pro.", "LinkedIn cross-posting and an MCP for Claude or ChatGPT on Pro."),
+    ],
+    body=[
+      ("Check whether you need either one", "Substack's own scheduler is free on the web, iOS and Android and posts from Substack's servers. It schedules one Note at a time, with no queue. If you write two or three Notes a week, that's enough. Both of these tools earn their place when you batch a week or more of Notes in one sitting."),
+      ("The real price difference", "StackBuddy's free plan covers a Note a day for a month, which is more than most writers post. WriteStack has no free plan, and the features it's best known for (advanced Notes stats, the Activity Center, cross-posting and the Claude MCP) start on Pro at $39 a month, or $384 a year. Over a year, StackBuddy Pro costs $150, WriteStack Standard $276 and WriteStack Pro $384."),
+      ("What WriteStack gives you for the money", "It's the deeper Notes suite: a bigger queue, stats that tie Notes to free and paid subscribers, a filtered notifications inbox, follow lists for the writers you want to engage with, and crossposting through Buffer. If Notes are your main source of new subscribers and you post daily, that depth can be worth it. Its auto-DM feature welcomes every new subscriber automatically; if you turn it on, write the message yourself and keep it short."),
+      ("What StackBuddy gives you for free", "Scheduling that keeps working after the trial, and a creator network that WriteStack doesn't have. It's a smaller tool from one developer, and its extension acts in your logged-in Substack session and syncs your existing Notes to its dashboard, so read its privacy page before installing."),
+      ("Our pick", "Start with Substack's built-in scheduler. When you want to batch, try StackBuddy first: the free plan is enough for a Note a day. Move to WriteStack Pro only if you'll use its Notes stats and Activity Center every week; run its 7-day trial during a week when you're posting daily so you can judge it properly."),
+    ],
+    sources=[
+      ("WriteStack pricing (homepage pricing section)", "https://www.writestack.io/"),
+      ("WriteStack on the Chrome Web Store (features, v1.5.44, updated Dec 7, 2026)", "https://chromewebstore.google.com/detail/writestack-substack-notes/emdlbnkhjpfcooclfbodmhkhkohcjaoa"),
+      ("StackBuddy pricing and FAQ", "https://stackbuddy.io/"),
+      ("Substack Team: Scheduling Notes is officially here", "https://substack.com/@substackteam/note/c-232140059"),
+    ]),
 ]
 
 data = json.load(open(os.path.join(ROOT, "data", "tools.json")))
@@ -1131,7 +1159,7 @@ def schedulers():
 <ul>
 <li><strong>You post to X, LinkedIn or Threads too:</strong> a multi-platform scheduler saves the most time. {L('buffer')}'s free plan covers up to 3 channels (and includes Notes), {L('typefully')} suits writers who start on X, and {L('eden')} is the cross-platform option that also hands Notes and articles to Substack's native scheduler (scheduling starts on its paid Creator Starter plan). See <a href="/compare/buffer-vs-typefully-substack-notes/">Buffer vs Typefully for Substack Notes</a>.</li>
 <li><strong>Substack is your whole world and you want to batch cheaply:</strong> {L('subflowai')} (about $1.17/mo on its 5-year plan), {L('substack-pro-studio')} ($79 one-time with server-side scheduling), or {L('notesiq')} ($4.99 one time, but very new). {L('dispatchrly')} is $39 one time, but it posts from your open browser rather than Substack's servers.</li>
-<li><strong>You want analytics and scheduling in one place:</strong> {L('notestack')} or {L('writestack')}. Both rank Notes by the subscribers they bring, not just likes.</li>
+<li><strong>You want analytics and scheduling in one place:</strong> {L('notestack')} or {L('writestack')}. Both rank Notes by the subscribers they bring, not just likes. On a budget, {L('stackbuddy')}'s free plan keeps 30 scheduled Notes a month; see <a href="/compare/writestack-vs-stackbuddy-substack-notes/">WriteStack vs StackBuddy</a>.</li>
 <li><strong>You start from long-form posts and publish beyond Substack:</strong> {L('narrareach')} turns articles into Notes and cross-posts to other platforms.</li>
 <li><strong>You only want draft Notes from each post, cheaply:</strong> {L('quick-viral-notes')} turns a post URL into formula-based Notes from $7/mo (<a href="/compare/quick-viral-notes-vs-narrareach/">Quick Viral Notes vs Narrareach</a>).</li>
 <li><strong>You only want to know which Notes work:</strong> skip scheduling and use a read-only tool such as {L('subshack')} (free) or {L('substack-insights')}. See our <a href="/compare/substack-insights-vs-notestack/">Substack Insights vs NoteStack comparison</a>.</li>
@@ -1386,9 +1414,11 @@ def compare(x):
     secs = "".join(f"<h2>{e(h)}</h2><p>{e(ptxt)}</p>" for h, ptxt in x["body"])
     srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(n)}</a></li>' for n, u in x["sources"])
     cat = CAT[a["category"]]
+    affv = [t["name"] for t in (a, b) if t["affiliate_program"] == "yes"]
+    affline = (f" · {e(' and '.join(affv))} {'runs an affiliate program' if len(affv) == 1 else 'run affiliate programs'}, so we may earn a commission from {'it' if len(affv) == 1 else 'them'} in future; it doesn't change the pick" if affv else "")
     body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / <a href="/category/{cat['slug']}/">{e(cat['name'])}</a> / Comparison</div>
 <h1>{e(x['h1'])}</h1>
-<p class="small">Checked {e(x['checked'])} on the vendors' sites and Substack's help center · Independent, no affiliate relationship with either tool</p>
+<p class="small">Checked {e(x['checked'])} on the vendors' sites and Substack's help center · Independent, no affiliate links on this page{affline}</p>
 <p><strong>The short answer:</strong> {e(x['short'])}</p></div>
 <h2>Side by side</h2><div class="table-wrap"><table class="cmp"><thead><tr><th></th><th><a href="/tools/{a['slug']}/">{e(a['name'])}</a></th><th><a href="/tools/{b['slug']}/">{e(b['name'])}</a></th></tr></thead><tbody>{rows}</tbody></table></div>
 <div class="prose">{secs}
