@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-10",
   "categories": [
     {
       "slug": "growth",
@@ -180,6 +180,22 @@
       "substack_specific": true,
       "verified_on": "2026-12-07",
       "notes": "Made by Frank Elda (Dispatchrly, Edinburgh, UK); independent, not affiliated with Substack. Chrome only."
+    },
+    {
+      "slug": "substack-autopilot",
+      "name": "Substack Autopilot",
+      "url": "https://substack-autopilot.vercel.app/",
+      "category": "growth",
+      "pricing": "Free: scheduling Notes, analytics, history and a Bestsellers leaderboard, with a 14-day trial of paid features. Monthly $9.99/mo or Annual $99.99/yr (Growth Radar, an unreplied-comments inbox, AI drafting with your own OpenAI, Gemini or Claude key); Prime $239.99/yr adds built-in AI with no key.",
+      "free_plan": true,
+      "pricing_source": "official site (substack-autopilot.vercel.app pricing section and FAQ, checked 2026-12-10: Free $0 'Scheduling, analytics, history and bestsellers are free, forever'; Monthly $9.99/mo; Annual $99.99/yr; Prime Member $239.99/yr) + privacy policy (substack-autopilot.vercel.app/privacy, last updated Oct 3, 2026) + Chrome Web Store listing (Substack Autopilot — Designed for Writers, v1.1.5, updated Oct 12, 2026, 15 users, no ratings; 'queued in Substack's native scheduler, so they publish even when your browser is closed')",
+      "best_for": "Writers who want to batch-schedule Notes for free and don't need anything else",
+      "verdict": "One of the few Notes schedulers whose free plan keeps batch scheduling with no monthly cap listed: its Chrome Web Store listing says Notes are queued in Substack's own scheduler, so they publish with your browser closed. The paid plans add AI drafting, a 'Growth Radar' that surfaces Notes gaining traction in your niche, and an inbox of unreplied comments: extras you don't need for scheduling, and we'd rewrite any AI draft before it goes out. It's a one-developer project with about 15 users and no ratings yet (v1.1.5, last updated Oct 12, 2026), it works through your logged-in Substack session, and registering sends your name, email and Substack username to its account database, so read its privacy policy first. StackBuddy's free plan (30 scheduled Notes a month) is the more established free option.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": true,
+      "verified_on": "2026-12-10",
+      "notes": "Made by Recep Taylanhan; independent, its listing says it is not affiliated with Substack Inc. Chromium browsers only (Chrome, Brave, Edge, Arc). Drafts, queue, analytics and API keys stay in your browser; Pro AI requests go through its server to Anthropic."
     },
     {
       "slug": "substack-pro-studio",
@@ -428,14 +444,14 @@
       "category": "analytics",
       "pricing": "Free for publications under 1,000 subscribers. Above that, the price is unclear: its Chrome Web Store listing says Pro $19.99/month, while its website said $9.99 one-time when we last loaded it (2026-10-31). Confirm in the extension before paying.",
       "free_plan": true,
-      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-06 and 2026-12-08, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
+      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-06, 2026-12-08 and 2026-12-10, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
       "best_for": "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
-      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Dec 6, its 13th day down; the bare domain shows the same expired page); its two price listings disagree, and it is small and new (v1.0.0, 2 ratings on the Chrome Web Store).",
+      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Dec 10, 2026, its 17th day down; the bare domain shows the same expired page), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 48 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
-      "verified_on": "2026-12-06",
-      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
+      "verified_on": "2026-12-10",
+      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
     },
     {
       "slug": "plotstack",
