@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "categories": [
     {
       "slug": "growth",
@@ -220,13 +220,13 @@
       "category": "growth",
       "pricing": "Pro Monthly $9.97/mo; Pro 5-Year $69.97 one-time; Premium $99.97 (5 years, includes Agent Mode for Claude/ChatGPT). Agent Mode is a $30 one-time add-on on the Monthly and 5-Year plans. 5-day free trial, no card; 14-day money-back guarantee on the 5-Year plans and the add-on.",
       "free_plan": false,
-      "pricing_source": "official site (genaiunplugged.com/subflowai pricing section and FAQ, re-checked 2026-12-06: prices unchanged, Connect renamed Agent Mode, welcome DMs added); Chrome Web Store listing v3.14.0, updated Dec 5, 2026, 5.0 from 10 ratings",
+      "pricing_source": "official site (genaiunplugged.com/subflowai pricing section and FAQ, re-checked 2026-12-06: prices unchanged, Connect renamed Agent Mode, welcome DMs added); Chrome Web Store listing v3.14.0, updated Dec 5, 2026, 5.0 from 10 ratings; re-checked 2026-12-11 after the 4.0 update: prices, 5-day trial and 14-day money-back guarantee unchanged; Chrome Web Store v4.0.0, updated Dec 8, 2026, 10 ratings, 186 users",
       "best_for": "Batch-scheduling a week or month of Notes cheaply, with a visual calendar and AI Note drafts from your articles",
-      "verdict": "The cheapest serious batch Notes scheduler we've found (the 5-year plan works out to about $1.17/mo), and Notes are queued on Substack's own scheduler so they publish with your laptop closed. It's a one-person product that works through your logged-in Substack session (its Claude/ChatGPT Agent Mode, formerly called Connect, runs through the maker's unofficial Substack connector), and the AI-in-your-voice features are optional: edit anything it drafts before it goes out. Its site now also advertises automatic welcome DMs to every new subscriber and follower; if you turn that on, keep the message short and personal, because a canned DM can read as spam.",
+      "verdict": "The cheapest serious batch Notes scheduler we've found (the 5-year plan works out to about $1.17/mo), and Notes are queued on Substack's own scheduler so they publish with your laptop closed. It's a one-person product that works through your logged-in Substack session (its Claude/ChatGPT Agent Mode, formerly called Connect, runs through the maker's unofficial Substack connector), and the AI-in-your-voice features are optional: edit anything it drafts before it goes out. Its site now also advertises automatic welcome DMs to every new subscriber and follower; if you turn that on, keep the message short and personal, because a canned DM can read as spam. Version 4.0 (Dec 8, 2026) reorganized the extension into Today, Create, Inbox, Audience, Automations and Analytics pages; the site says to keep Chrome open while the AI assistant works, though Notes already scheduled publish with it closed.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
-      "verified_on": "2026-12-06",
+      "verified_on": "2026-12-11",
       "notes": "Made by Dheeraj Sharma (GenAI Unplugged); independent, not affiliated with Substack."
     },
     {
@@ -444,14 +444,14 @@
       "category": "analytics",
       "pricing": "Free for publications under 1,000 subscribers. Above that, the price is unclear: its Chrome Web Store listing says Pro $19.99/month, while its website said $9.99 one-time when we last loaded it (2026-10-31). Confirm in the extension before paying.",
       "free_plan": true,
-      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-06, 2026-12-08 and 2026-12-10, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
+      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-06, 2026-12-08, 2026-12-10 and 2026-12-11, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
       "best_for": "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
-      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Dec 10, 2026, its 17th day down; the bare domain shows the same expired page), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 48 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
+      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Dec 11, 2026, its 18th day down; the bare domain shows the same expired page), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 49 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
       "verified_on": "2026-12-10",
-      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
+      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day; re-checked 2026-12-11: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still on the Namecheap expired-registration page, 18th day). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
     },
     {
       "slug": "plotstack",
@@ -468,6 +468,22 @@
       "substack_specific": true,
       "verified_on": "2026-10-31",
       "notes": "Made by Damian Soto (Objeto Brillante); independent, not affiliated with Substack. Interface in English or Spanish; *.substack.com publications only. Source is public on GitHub (no license file at time of checking)."
+    },
+    {
+      "slug": "substack-enhanced-stats",
+      "name": "Substack Enhanced Stats",
+      "url": "https://chromewebstore.google.com/detail/substack-enhanced-stats/dcakclmjodnmmpmchlpfmggkoopfabda",
+      "category": "analytics",
+      "pricing": "Free (no in-app purchases listed on its Chrome Web Store page).",
+      "free_plan": true,
+      "pricing_source": "Chrome Web Store listing (Substack Enhanced Stats, v2.0, updated Sep 8, 2026, 41 users, 5.0 from 1 rating; no in-app purchases listed; developer discloses it will not collect or use your data), checked 2026-12-11",
+      "best_for": "Writers who want to know whether their last post reached more people than usual, without another dashboard",
+      "verdict": "A tiny free, read-only Chrome extension that answers one question: did your last post reach more people than your own recent baseline? It compares openers and clickers, as counts of people, with the median of the ten posts before it, and also shows your last 90 days against the 90 before and the six posts that beat their baseline most in the past year. Counts are a fair fix for open rate, which can slide as a list grows even when more people are reading. It has no account and no server: its listing says it makes two read-only requests to Substack's own API using your logged-in session and writes nothing to Substack. It is small (v2.0, updated September 8, 2026, 41 users, one rating when we checked), so treat it as a quick second opinion next to Substack's own Stats; PlotStack is the free pick if you want a fuller dashboard.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": true,
+      "verified_on": "2026-12-11",
+      "notes": "Developer contact on the listing is at infusedata.io (the site showed a bot-check page when we tried to load it); independent, not affiliated with Substack. Chrome extension. Works for every publication you administer, including custom domains; results are cached in your browser for six hours."
     },
     {
       "slug": "notestack",
@@ -1414,6 +1430,22 @@
       "notes": null
     },
     {
+      "slug": "substack-table-injector",
+      "name": "Substack Table Injector",
+      "url": "https://chromewebstore.google.com/detail/substack-table-injector/pgpkmibpnlkchapapalpojdgpkkolbfi",
+      "category": "embeds",
+      "pricing": "Free (no in-app purchases listed on its Chrome Web Store page).",
+      "free_plan": true,
+      "pricing_source": "Chrome Web Store listing (Substack Table Injector, v1.7.0, updated Nov 21, 2026, 330 users, 3.3 from 3 ratings; no in-app purchases listed; developer discloses it will not collect or use your data), checked 2026-12-11 + the maker's guide vedhas.substack.com/p/how-to-insert-a-table-in-substack (Jul 14, 2026)",
+      "best_for": "Adding a simple comparison or pricing table to a Substack post without a screenshot",
+      "verdict": "Substack's post editor has no table block, and this free Chrome extension fills the gap: it adds a Table button to the editor toolbar, lets you type into a grid or paste a Markdown table (from Notion, ChatGPT or Claude), pick a theme and font, and inserts the result at your cursor as a sharp image. Because the table is an image, it looks the same in email and on the web, but readers can't select or copy the numbers, screen readers can't read the cells, and fixing a typo means inserting it again; add alt text that sums up the table. It runs in your browser with no external calls, per its listing. Small but actively updated (v1.7.0, updated November 21, 2026, 330 users, 3.3 from 3 ratings). For data you want readers to explore on the web, Datawrapper's free tables are the better choice.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": true,
+      "verified_on": "2026-12-11",
+      "notes": "Made by Vedhas Deshpande; independent, not affiliated with Substack. Chrome extension that runs in the Substack editor."
+    },
+    {
       "slug": "linktree",
       "name": "Linktree",
       "url": "https://linktr.ee/",
@@ -1491,7 +1523,7 @@
       "affiliate_url": null,
       "substack_specific": false,
       "verified_on": "2026-11-13",
-      "notes": null
+      "notes": "On 2026-12-11 (about 5:50 to 6:15 AM CT) www.swapstack.co, swapstack.co and /pricing returned a Cloudflare 522 error (its server was not responding) on repeated tries. If the site doesn't load when you look, try again later; we're re-checking daily."
     },
     {
       "slug": "gumroad",

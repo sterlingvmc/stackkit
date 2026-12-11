@@ -405,6 +405,34 @@ COMPARISONS = [
       ("Napkin AI pricing and FAQ", "https://www.napkin.ai/pricing/"),
       ("Excalidraw on GitHub (MIT license)", "https://github.com/excalidraw/excalidraw"),
     ]),
+  dict(slug="datawrapper-vs-substack-table-injector", a="datawrapper", b="substack-table-injector", checked="2026-12-11",
+    title="How to add a table to a Substack post: Datawrapper vs Substack Table Injector",
+    h1="Tables in Substack posts: Datawrapper vs Substack Table Injector",
+    desc="Substack's editor has no table block. Two free ways to add a table to a Substack post compared: a Datawrapper table embed (interactive on the web) or Substack Table Injector (an image made in the editor), plus how each looks in email.",
+    short="Substack's editor has no table block, so pick by what the table is for. Use Substack Table Injector (free Chrome extension) for a small comparison or pricing table you want to build without leaving the editor; it inserts the table as an image, so add alt text. Use Datawrapper (free) when the table holds real data readers may want to sort or search on the web; paste its share link into your draft, and email readers get a static image that opens the live table.",
+    rows=[
+      ("How you make it", "Build the table on datawrapper.de (paste or upload data), publish it, then paste the \"Visualization only\" link into your Substack draft.", "Click the Table button it adds to Substack's editor toolbar, type into a grid or paste a Markdown or JSON table, then insert."),
+      ("What lands in your post", "A native Substack embed of the live table.", "An image of the table at your cursor."),
+      ("On the web and in the app", "Interactive and responsive.", "A static image."),
+      ("In the email", "A static image; clicking opens the live table.", "The same image."),
+      ("Readers can copy or search the numbers", "Yes, on the web.", "No; it's an image, so add alt text that sums it up."),
+      ("Price", "Free (unlimited charts, maps and tables with a \"Created with Datawrapper\" credit); Pro $21/user/mo excl. VAT removes the credit.", "Free; no in-app purchases listed."),
+      ("Editing later", "Edit and republish in Datawrapper; the embed updates.", "Make a new table and insert it again."),
+      ("Account and data", "Free Datawrapper account; your table is hosted by Datawrapper.", "No account; its listing says it runs in your browser with no external calls."),
+    ],
+    body=[
+      ("Does Substack support tables?", "Not in the post editor: there is no table block, which is why writers fall back on screenshots. Substack does natively embed Datawrapper charts, maps and tables, documented in its help center and in Datawrapper's own guide, and an image works everywhere."),
+      ("When Substack Table Injector is the better fit", "Short tables that support a point: a pros-and-cons list, a plan comparison, a reading list with three columns. It's faster than leaving the editor, the image looks the same in every inbox, and themes let it match your publication. Keep it to a handful of rows so it stays readable on a phone, and write alt text, since screen readers can't read the cells."),
+      ("When Datawrapper is the better fit", "Tables with real data: survey results, prices you'll update, anything with more rows than fit on a phone screen. Web and app readers can interact with it, and you can fix a number later without touching the post. Remember that most readers meet the post in email, where it's a static image, so put the key number in your text too."),
+      ("Our pick", "Install Substack Table Injector if you add small tables now and then; it's free and stays inside the editor. Use Datawrapper for data-heavy posts and anything you'll update. For both, say the main takeaway in a sentence above the table, so readers get the point even if they skip it."),
+    ],
+    sources=[
+      ("Substack Table Injector on the Chrome Web Store (features, FAQ, version)", "https://chromewebstore.google.com/detail/substack-table-injector/pgpkmibpnlkchapapalpojdgpkkolbfi"),
+      ("Vedhas Deshpande: How to Insert a Table in Substack (the maker's guide)", "https://vedhas.substack.com/p/how-to-insert-a-table-in-substack"),
+      ("Datawrapper Docs: How to embed interactive visualizations in Substack posts", "https://www.datawrapper.de/academy/how-to-embed-visualizations-in-substack"),
+      ("Substack Help: How do I embed Datawrapper charts in a Substack post?", "https://support.substack.com/hc/en-us/articles/15722290158100-How-do-I-embed-Datawrapper-charts-in-a-Substack-post"),
+      ("Datawrapper pricing", "https://www.datawrapper.de/pricing"),
+    ]),
   dict(slug="unsplash-vs-pexels-substack-images", a="unsplash", b="pexels", checked="2026-12-05",
     title="Unsplash vs Pexels for Substack writers: free header photos, licenses and credit",
     h1="Unsplash vs Pexels for Substack header images",
@@ -1670,7 +1698,7 @@ def img_guide():
 <li><strong>{L('figma')}</strong> if you want a precise, reusable visual system and don't mind a steeper learning curve.</li>
 <li><strong>{L('coolors')}</strong> to pick a palette once and reuse the same hex codes in your images and in Substack's website editor.</li>
 <li><strong>Cutting out a headshot or product photo:</strong> remove.bg closed on December 1, 2026, and its address now redirects to Canva's Background Remover, which is included with Canva's paid plans (Pro is US$144/yr for one person), not the free plan. If you already pay for {L('canva')}, use it there.</li>
-<li><strong>{L('excalidraw')}</strong> for quick hand-drawn diagrams, {L('napkin-ai')} if you'd rather generate a diagram from text you've already written (free visuals carry Napkin branding), and {L('datawrapper')} for charts (Substack has a help article on embedding Datawrapper charts). Side by side: <a href="/compare/excalidraw-vs-napkin-ai-substack-diagrams/">Excalidraw vs Napkin AI</a>.</li>
+<li><strong>{L('excalidraw')}</strong> for quick hand-drawn diagrams, {L('napkin-ai')} if you'd rather generate a diagram from text you've already written (free visuals carry Napkin branding), and {L('datawrapper')} for charts (Substack has a help article on embedding Datawrapper charts). Side by side: <a href="/compare/excalidraw-vs-napkin-ai-substack-diagrams/">Excalidraw vs Napkin AI</a>. Substack's editor has no table block; for tables, {L('substack-table-injector')} inserts one as an image and Datawrapper embeds a live one: <a href="/compare/datawrapper-vs-substack-table-injector/">how to add a table to a Substack post</a>.</li>
 </ul>
 <p>Since November 12, 2026, Substack's own website editor handles your site's themes, colors, fonts, header and logo, so you only need outside tools for the images themselves. See the note on the <a href="/category/design/">Design tools</a> page.</p>
 
@@ -1828,7 +1856,7 @@ def paid_guide():
 
 # ---------------- Substack stats guide (long-form) ----------------
 STATS_SLUG = "/guides/substack-stats-guide/"
-STATS_TOOLS = ["google-analytics", "google-search-console", "data-studio", "bitly", "stackstats"]
+STATS_TOOLS = ["google-analytics", "google-search-console", "data-studio", "bitly", "stackstats", "substack-enhanced-stats"]
 # Every claim checked 2026-12-02 on the Substack help center and Google pages listed at the bottom of the page.
 def stats_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in STATS_TOOLS if s in BY)
