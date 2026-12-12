@@ -42,3 +42,5 @@ chatgpt https://chatgpt.com/pricing
 zapier https://zapier.com/pricing
 stackcontacts-studio https://finntropy.gumroad.com/l/stackcontacts_studio
 napkin-ai https://www.napkin.ai/pricing
+passionfroot https://www.passionfroot.me/creator-pricing
+toggl https://toggl.com/pricing
