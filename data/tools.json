@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "categories": [
     {
       "slug": "growth",
@@ -444,14 +444,14 @@
       "category": "analytics",
       "pricing": "Free for publications under 1,000 subscribers. Above that, the price is unclear: its Chrome Web Store listing says Pro $19.99/month, while its website said $9.99 one-time when we last loaded it (2026-10-31). Confirm in the extension before paying.",
       "free_plan": true,
-      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-06, 2026-12-08, 2026-12-10, 2026-12-11 and 2026-12-12, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
+      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-06, 2026-12-08, 2026-12-10, 2026-12-11, 2026-12-12 and 2026-12-13, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
       "best_for": "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
       "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Dec 12, 2026, its 19th day down; the bare domain shows the same expired page), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 49 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
-      "verified_on": "2026-12-12",
-      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day; re-checked 2026-12-11: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still on the Namecheap expired-registration page, 18th day; re-checked 2026-12-12: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 19th day). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
+      "verified_on": "2026-12-13",
+      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day; re-checked 2026-12-11: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still on the Namecheap expired-registration page, 18th day; re-checked 2026-12-12: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 19th day; re-checked 2026-12-13: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 20th day). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
     },
     {
       "slug": "plotstack",
@@ -604,13 +604,13 @@
       "category": "social",
       "pricing": "Free plan ($0, no card: 1 connected account per platform, 10 posts repurposed free, 30 days of analytics, a link-in-bio page); Starter $35/mo or $350/yr; Pro $79/mo or $790/yr; Agency from $179/mo or $1,790/yr (25 clients, custom pricing above that). Prices in USD.",
       "free_plan": true,
-      "pricing_source": "official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28, 2026-11-29 and 2026-11-30, unchanged; re-checked 2026-12-01: Free plan card now says 10 posts, paid prices unchanged; re-checked 2026-12-02, 2026-12-03, 2026-12-04 and 2026-12-06, unchanged)",
+      "pricing_source": "official site (repurpose.io/pricing, re-checked 2026-11-27: new Free plan card; Starter yearly now $350; Pro and Agency unchanged; re-checked 2026-11-28, 2026-11-29 and 2026-11-30, unchanged; re-checked 2026-12-01: Free plan card now says 10 posts, paid prices unchanged; re-checked 2026-12-02, 2026-12-03, 2026-12-04 and 2026-12-06, unchanged; re-checked 2026-12-13: Free 10 posts, Starter $350/yr, Pro $790/yr, Agency $1,790/yr, unchanged, no banner)",
       "best_for": "Automatically distributing video and podcast clips across platforms",
       "verdict": "Saves real time if you make video or audio and post clips to several networks. Pure text writers don't need it, and it doesn't post to Substack itself. The new free plan is enough to test whether automatic cross-posting fits your routine before paying.",
       "affiliate_program": "yes",
       "affiliate_url": "https://repurpose.io/become-an-affiliate/",
       "substack_specific": false,
-      "verified_on": "2026-12-06",
+      "verified_on": "2026-12-13",
       "notes": "Changed 2026-11-27: the pricing page now shows a Free plan; on 2026-12-01 its card says 10 posts repurposed free (it said 20 earlier). Its Black Friday $7 first-month offer was advertised to end Monday night (Nov 30, 2026); on 2026-12-01 the banner showed a Cyber Monday deal of $3 for the first month, still saying it ends Monday night (unchanged on 2026-12-02). On 2026-12-03 the banner was gone and no first-month discount was shown; still none on 2026-12-04 or 2026-12-06, so assume the prices above. The page's FAQ text still mentions a 14-day free trial and a $349 Starter yearly price, while the plan card says $350."
     },
     {
@@ -796,14 +796,30 @@
       "category": "editing",
       "pricing": "Free (includes 100 AI prompts/mo); Pro from $12/mo with a free trial (2,000 AI prompts/mo, full-sentence rewrites, tone adjustments, plagiarism and AI-text detection).",
       "free_plan": true,
-      "pricing_source": "official site (grammarly.com/plans, re-checked 2026-11-26 in USD: Free 100 AI prompts/mo, Pro $12 with 2,000 prompts/mo, unchanged) + grammarly.com/browser",
+      "pricing_source": "official site (grammarly.com/plans, re-checked 2026-11-26 and 2026-12-13 in USD: Free 100 AI prompts/mo, Pro $12 with 2,000 prompts/mo and a 14-day free trial, unchanged) + grammarly.com/browser + grammarly.com/ai-detector (free AI detector, checked 2026-12-13)",
       "best_for": "Catching typos and clarity issues everywhere you write, including the Substack editor",
       "verdict": "The free browser extension is worth installing. Pro's rewrites can flatten your voice, so accept suggestions selectively.",
       "affiliate_program": "yes",
       "affiliate_url": "https://www.grammarly.com/affiliates",
       "substack_specific": false,
-      "verified_on": "2026-11-26",
+      "verified_on": "2026-12-13",
       "notes": null
+    },
+    {
+      "slug": "pangram",
+      "name": "Pangram",
+      "url": "https://www.pangram.com/",
+      "category": "editing",
+      "pricing": "Free plan: 20 checks a day after signing up. Individual $20/mo (7-day free trial; Pangram says you save $60 a year billed annually): up to 300,000 words a month, similarity detection, browser extension, Google Docs and Gmail add-ons, $10 of API credits. Professional $65/mo (5x the scans, $200 of API credits). Prices plus tax.",
+      "free_plan": true,
+      "pricing_source": "official site (pangram.com/pricing, Individual and Professional cards, and the pangram.com FAQ 'Is Pangram's AI detector free?', checked 2026-12-13) + Substack Help Center 'How can I detect AI on Substack?' (updated Oct 26, 2026)",
+      "best_for": "Checking a draft, guest post or pitch for AI-written text with the same detector Substack uses",
+      "verdict": "Substack's Scan for AI text runs on Pangram, so this is the score your readers see. You don't need to pay to check your own posts: the Publish page of every Substack draft can scan it for free, and Pangram's free plan covers 20 checks a day. The $20 plan only makes sense if you edit guest posts or screen a lot of pitches. Treat any score as an estimate, not proof, and if a post you wrote yourself gets flagged, report it as a detection error.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": false,
+      "verified_on": "2026-12-13",
+      "notes": "Independent company; not affiliated with StackKit. Substack's Scan for AI text (launched July 21, 2026) uses Pangram on posts and Notes published on or after that date, in the Substack Reader on the web and the iOS app (Android coming soon), and not on emails, custom domains, audio or video. Writers can add a 'How I make this' statement in Settings and disable detection per post or Note."
     },
     {
       "slug": "hemingway-editor",
@@ -828,13 +844,13 @@
       "category": "editing",
       "pricing": "Free (500 words at a time, 2 runs per report a day, 10 Rephrases a day); Premium $10/mo billed yearly ($120) or $30/mo monthly; Premium Pro $12/mo billed yearly ($144) or $36/mo monthly. Lifetime Premium $399 or Premium Pro $699 (one-time). 3-day money-back guarantee on yearly and lifetime plans.",
       "free_plan": true,
-      "pricing_source": "official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30 and 2026-12-01: regular prices unchanged; Black Friday sale shown, renamed Cyber Monday sale on 2026-11-30 and Cyber Week sale on 2026-12-01; re-checked 2026-12-02: same, now with a countdown to Thu Dec 3 23:59 PT; re-checked 2026-12-03 morning: sale prices still shown, same end time; re-checked 2026-12-04: sale gone, regular prices shown: yearly $120/$144, monthly $30/$36, lifetime $399/$699; re-checked 2026-12-06: unchanged, no sale banner) + prowritingaid.com/integrations",
+      "pricing_source": "official site (prowritingaid.com/pricing, re-checked 2026-11-21, 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30 and 2026-12-01: regular prices unchanged; Black Friday sale shown, renamed Cyber Monday sale on 2026-11-30 and Cyber Week sale on 2026-12-01; re-checked 2026-12-02: same, now with a countdown to Thu Dec 3 23:59 PT; re-checked 2026-12-03 morning: sale prices still shown, same end time; re-checked 2026-12-04: sale gone, regular prices shown: yearly $120/$144, monthly $30/$36, lifetime $399/$699; re-checked 2026-12-06: unchanged, no sale banner; re-checked 2026-12-13: yearly $120/$144, monthly $30/$36, lifetime $399/$699, unchanged; the og:title still says 'Sale Now On' but no sale prices are shown) + prowritingaid.com/integrations",
       "best_for": "Deep style reports for long-form and fiction writers",
       "verdict": "More thorough reports than Grammarly. Worth trying if you write long essays or serialized fiction.",
       "affiliate_program": "yes",
       "affiliate_url": "https://prowritingaid.com/affiliates",
       "substack_specific": false,
-      "verified_on": "2026-12-06",
+      "verified_on": "2026-12-13",
       "notes": "Its Black Friday / Cyber Week sale (yearly Premium $60, Premium Pro $72, lifetime $199.50 / $349.50) ended Thu Dec 3, 2026 at 23:59 PT; on 2026-12-04 the pricing page showed regular prices only, with no sale banner or countdown."
     },
     {
@@ -1324,13 +1340,13 @@
       "category": "audio",
       "pricing": "Free (10k credits/mo, no commercial license); Starter $6/mo (30k credits, commercial license); Creator $22/mo (121k credits); Pro $99/mo; higher business tiers. Yearly billing costs 10x the monthly price (two months free).",
       "free_plan": true,
-      "pricing_source": "official site (elevenlabs.io/pricing plans and FAQ; first-month promo prices not included)",
+      "pricing_source": "official site (elevenlabs.io/pricing plans and FAQ; first-month promo prices not included; re-checked 2026-12-13: unchanged, with a first-month promo of $1 for Starter and $11 for Creator on monthly billing)",
       "best_for": "Producing audio versions of posts with natural-sounding AI voices",
       "verdict": "Best-in-class AI voice. Tell listeners when a voice is synthetic.",
       "affiliate_program": "yes",
       "affiliate_url": "https://elevenlabs.io/affiliates",
       "substack_specific": false,
-      "verified_on": "2026-11-02",
+      "verified_on": "2026-12-13",
       "notes": null
     },
     {
@@ -1338,16 +1354,16 @@
       "name": "Riverside",
       "url": "https://riverside.com/",
       "category": "audio",
-      "pricing": "Free (720p, Riverside watermark, 2 one-off hours of separate-track recording); Pro $24/mo billed annually ($288/yr) or $29 monthly; Grow $34/mo billed annually ($408/yr) or $39 monthly.",
-      "free_plan": true,
-      "pricing_source": "official site",
+      "pricing": "No free plan: a 14-day free trial of any plan (card required, billed when the trial ends). Pro $24/mo billed annually ($288/yr) or $29 monthly (15 hours of separate-track downloads); Grow $34/mo billed annually ($408/yr) or $39 monthly; Webinar $79/mo billed annually or $99 monthly; Business on request.",
+      "free_plan": false,
+      "pricing_source": "official site (riverside.com/pricing, checked 2026-12-13: Pro, Grow, Webinar and Business cards, 'Start yours with a free trial', FAQ 'Pro drops from $29 to $24/month, Grow from $39 to $34, and Webinar from $99 to $79') + Riverside Help Center 'Can I try Riverside for free?' (updated Oct 11, 2026: 14-day free trial, card required)",
       "best_for": "Recording remote interviews in high quality",
-      "verdict": "Records each guest locally, so remote interviews sound studio-grade. Ideal for interview-driven newsletters.",
+      "verdict": "Records each guest locally, so remote interviews sound studio-grade. Worth it for interview-driven newsletters that record every week. There's no free plan anymore, so if you record a guest now and then, start the trial when a real interview is booked, or record with Descript's free plan instead.",
       "affiliate_program": "yes",
       "affiliate_url": "https://riverside.com/affiliate-program",
       "substack_specific": false,
-      "verified_on": "2026-11-02",
-      "notes": null
+      "verified_on": "2026-12-13",
+      "notes": "Changed 2026-12-13: Riverside's pricing page no longer shows a Free plan (we last listed one on 2026-11-02: 720p, watermark, 2 one-off hours of separate-track recording); new accounts now start with a 14-day trial of a paid plan. Third-party reviews date the change to around September 2026. The Webinar card's 'Billed $408 annually' line looks like a page error ($79 x 12 is $948), so we leave out its yearly total."
     },
     {
       "slug": "audacity",
@@ -1404,13 +1420,13 @@
       "category": "embeds",
       "pricing": "Free (unlimited forms and submissions, within fair use); Pro $29/mo or $290/yr; Business $89/mo or $890/yr (USD; Tally shows euro prices to EU visitors).",
       "free_plan": true,
-      "pricing_source": "official site (tally.so/pricing; USD amounts from the page's plan data, the visible price depends on your location and monthly/yearly toggle)",
+      "pricing_source": "official site (tally.so/pricing; USD amounts from the page's plan data, the visible price depends on your location and monthly/yearly toggle; re-checked 2026-12-13: plan data PRO month 29 / year 290, BUSINESS 89 / 890, unchanged)",
       "best_for": "Reader surveys, sponsor inquiry forms and feedback forms",
       "verdict": "The most generous free form builder. Substack posts can't host forms directly, so link to it from your post or About page.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-11-02",
+      "verified_on": "2026-12-13",
       "notes": null
     },
     {
@@ -1539,7 +1555,7 @@
       "affiliate_url": null,
       "substack_specific": false,
       "verified_on": "2026-11-13",
-      "notes": "On 2026-12-11 (about 5:50 to 6:15 AM CT) and again on 2026-12-12 (about 5:48 to 5:51 AM CT) www.swapstack.co, swapstack.co and /pricing returned a Cloudflare 522 error (its server was not responding) on repeated tries, so the site has now been unreachable two mornings in a row. Its owner beehiiv has not announced a shutdown that we could find. Until it loads again, Hecto and Passionfroot are free alternatives; we're re-checking daily."
+      "notes": "On 2026-12-11 (about 5:50 to 6:15 AM CT) and again on 2026-12-12 (about 5:48 to 5:51 AM CT) www.swapstack.co, swapstack.co and /pricing returned a Cloudflare 522 error (its server was not responding) on repeated tries, and again on 2026-12-13 (about 5:46 AM CT), so the site has now been unreachable three mornings in a row. Its owner beehiiv has not announced a shutdown that we could find. Until it loads again, Hecto and Passionfroot are free alternatives; we're re-checking daily."
     },
     {
       "slug": "passionfroot",
