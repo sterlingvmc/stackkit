@@ -54,7 +54,8 @@ V49 = "2026-12-12"  # entries added or re-checked in the 2026-12-12 daily ops pa
 V50 = "2026-12-13"  # entries added or re-checked in the 2026-12-13 daily ops pass
 V51 = "2026-12-14"  # entries added or re-checked in the 2026-12-14 daily ops pass
 V52 = "2026-12-15"  # entries re-checked in the 2026-12-15 daily ops pass (Swapstack verdict changed after five days offline)
-UPDATED = V52
+V53 = "2026-12-16"  # entries added or re-checked in the 2026-12-16 daily ops pass
+UPDATED = V53
 def slug(n): return re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-')
 T = []
 def add(name,url,cat,pricing,best_for,verdict,aff=None,aff_url=None,substack_specific=False,pricing_source="official site",notes=None,free_plan=None,verified=None):
@@ -140,7 +141,7 @@ add("Byline OS","https://bylineos.com/","analytics",
  "Starter free (CSV import, 30-day retention); Growth $19/mo; Scale $49/mo. 14-day trial. Currently in private beta.",
  "Paid-newsletter writers who want MRR, churn, cohort and revenue-per-post analytics",
  "Promising revenue-first analytics built specifically for Substack. It is a beta product; live sync uses your Substack session cookie and undocumented internal APIs, so the CSV-upload mode is the safer start.",
- substack_specific=True, free_plan=True, verified=V17)
+ substack_specific=True, free_plan=True, verified=V53)
 add("Substack Engagement Plugin","https://thrivewithcarrie.substack.com/p/the-substack-engagement-plugin","growth",
  "$67 one-time for the Claude and ChatGPT versions, with updates included. A $97 bundle adds the maker's 35-page Substack Engagement Playbook. No free plan or trial listed.",
  "Writers who know commenting and replying grows their list but can't give it an hour a day, and want AI drafts in their own voice that they approve one by one",
@@ -264,8 +265,8 @@ add("Eden","https://eden.so/","social",
  "Free forever (100 saved items, no social scheduling). Creator Starter $25/mo billed yearly ($299/yr) or about $29/mo month-to-month; Pro $66/mo billed yearly ($790/yr) or about $79/mo month-to-month; Max $167/mo billed yearly ($1,999/yr) or about $199/mo month-to-month. Separate Personal library plans from $7.50/mo billed yearly. Social scheduling (including Substack) starts on Starter.",
  "Writers who want one queue for Substack Notes and articles plus X, LinkedIn, Threads and other networks, with research and AI in the same workspace",
  "The rare cross-platform scheduler that treats Substack as first-class: it hands most Notes and articles to Substack's native scheduler so they publish with your devices off (reply threads still post live and need Chrome or the Eden Mac app near the slot). Useful if Notes are one channel among several and you also want research/AI. Overkill and pricey if you only need Substack Notes — Substack's free built-in scheduler, Buffer's free plan, or a Substack-only batch tool will do more for less.",
- free_plan=True, verified=V16, substack_specific=False,
- pricing_source="official site (eden.so/pricing annual and monthly figures; schema offers list monthly Starter $29 / Pro $79 / Max $199) + Eden Help: Schedule Substack notes and articles (eden.so/help/scheduling/substack-scheduling/)",
+ free_plan=True, verified=V53, substack_specific=False,
+ pricing_source="official site (eden.so/pricing annual and monthly figures; schema offers list monthly Starter $29 / Pro $79 / Max $199; re-checked 2026-12-16: Personal $7.50/mo billed $90/yr, Starter $299/yr, Pro $790/yr, Max $1,999/yr and free plan with 100 saved items unchanged; the page still shows a Black Friday sale banner) + Eden Help: Schedule Substack notes and articles (eden.so/help/scheduling/substack-scheduling/)",
  notes="Independent; not affiliated with Substack. Free plan does not include social scheduling per the pricing comparison table.")
 add("Hypefury","https://hypefury.com/","social",
  "Flexible $6/mo per platform ($60/yr each); Creator $19/mo ($190/yr) for all 6 platforms; Pro $39/mo ($390/yr) adds team seats and social listening. Every plan starts with a 7-day Creator trial, no card. No free plan.",
@@ -516,7 +517,7 @@ add("ChatGPT","https://chatgpt.com/","ai",
  "Free; Go $8/mo (may include ads); Plus $20/mo; Pro from $100/mo. Monthly billing only for individual plans.",
  "Brainstorming angles, outlines, headlines and research summaries",
  "A versatile thinking partner. Use it for ideas and edits rather than finished prose your readers will recognize as generic.",
- pricing_source="chatgpt.com/pricing (plans and features; individual plans billed monthly) + OpenAI Help Center (Plus $20/mo) + OpenAI Go launch post (US $8/mo)", free_plan=True, verified=V10)
+ pricing_source="chatgpt.com/pricing (plans and features; individual plans billed monthly; re-checked 2026-12-16: Free $0, Go $8/mo with possible ads, Plus $20/mo, Pro from $100/mo, unchanged) + OpenAI Help Center (Plus $20/mo) + OpenAI Go launch post (US $8/mo)", free_plan=True, verified=V53)
 add("Claude","https://claude.ai/","ai",
  "Free; Pro $20/mo or $17/mo billed annually ($200 up front); Max $100/mo; Ultra $200/mo.",
  "Long-document feedback, structural edits and drafting help",
@@ -613,13 +614,19 @@ add("Linktree","https://linktr.ee/","embeds",
  "Free (unlimited basic links, email and phone sign-ups; Linktree calls it free with restrictions); Starter $7/mo billed annually ($9 monthly) adds basic analytics and unlimited featured links; Pro $14/mo billed annually ($17 monthly) removes Linktree branding and adds mailing list integrations; Premium $30/mo billed annually ($35 monthly). US prices; Linktree shows local prices by region.",
  "A link-in-bio page that points social followers to your Substack",
  "Fine for bios, but your Substack's /subscribe link can often serve as the link on its own. Click analytics start with Starter ($7/mo billed annually), so only pay if you'll actually check them.",
- free_plan=True, verified=V40, pricing_source="official site (linktr.ee/s/pricing, US prices, re-checked 2026-11-25 and 2026-12-03: prices unchanged; on 2026-12-03 the plan cards list basic analytics under Starter, not Free, so our free-plan description was corrected; removing Linktree branding and mailing list integrations start at Pro)")
+ free_plan=True, verified=V53, pricing_source="official site (linktr.ee/s/pricing, US prices, re-checked 2026-11-25, 2026-12-03 and 2026-12-16: prices unchanged; on 2026-12-03 the plan cards list basic analytics under Starter, not Free, so our free-plan description was corrected; removing Linktree branding and mailing list integrations start at Pro)")
 add("Carrd","https://carrd.com/","embeds",
  "Free: up to 3 one-page sites with Carrd's core features and \"Made with Carrd\" branding. Pro is billed yearly: Pro Lite from $9/yr (no branding, no custom domain), Pro Standard from $19/yr (custom domain, forms, embeds, analytics; 10 sites), Pro Plus $49/yr. Pay with card or PayPal; 7-day Pro trial.",
  "A cheap one-page home for your writing on your own domain, with a link or signup form pointing to your Substack",
  "The cheapest way to put your newsletter on a domain you own: Pro Standard is $19 a year. To show Substack's signup embed (or a Supascribe form) you need Pro Standard, because Carrd's Embed element requires it. The free plan works if a big Subscribe button linking to your Substack is enough. Skip it if your Substack page already does the job; most writers don't need a second site.",
- free_plan=True, verified=V40, pricing_source="official site (carrd.co home page + carrd.co/pro plan comparison + Carrd docs 'Embedding Custom Code': Embed element requires Pro Standard or higher; checked 2026-12-01; carrd.com/pro and the Embed doc re-checked 2026-12-03: unchanged)",
+ free_plan=True, verified=V53, pricing_source="official site (carrd.co home page + carrd.co/pro plan comparison + Carrd docs 'Embedding Custom Code': Embed element requires Pro Standard or higher; checked 2026-12-01; carrd.com/pro and the Embed doc re-checked 2026-12-03: unchanged; carrd.com/pro re-checked 2026-12-16: Pro Lite $9/yr and 'Go Pro from just $19 / year' unchanged)",
  notes="Since at least 2026-12-03, carrd.co addresses redirect (301) to carrd.com, so links here now use carrd.com.")
+add("own.page","https://own.page/","embeds",
+ "No free live plan: building a page is free, and going live needs a paid plan after a 7-day free trial. Creator $3/mo billed yearly ($36/yr; yearly only); Pro $9/mo billed yearly ($108/yr) or $12 monthly (own domain, up to 5 pages, full stats, no own.page badge); Business $19/mo billed yearly ($228/yr) or $25 monthly.",
+ "Writers who want a link-in-bio page that looks more like a small website, with their latest Substack posts shown automatically",
+ "A tile-based link-in-bio page: links, images and 50+ widgets (contact form, Calendly and Cal.com, services) instead of a plain list, and an AI builder that drafts the page from your Instagram, Linktree or website link. For Substack writers the useful part is the Latest Posts tile, which pulls new posts from your Substack feed. The catch is price: unlike Linktree or Carrd there is no free live page, and your own domain starts at Pro ($108/yr). Its built-in email sign-ups collect a separate list (200 on Pro), so point the Subscribe tile at your Substack instead. Most writers can use their Substack /subscribe link or Linktree's free plan; pick own.page if you want a nicer-looking hub and will pay for it.",
+ free_plan=False, verified=V53, pricing_source="official site (own.page/pricing plan cards, checked 2026-12-16: Creator $3/mo 'Billed yearly at $36/yr · yearly plan only', 'Free to build · 7 days free when you go live'; Pro $9/mo 'Billed yearly at $108/yr · $12 monthly'; Business $19/mo 'Billed yearly at $228/yr · $25 monthly'; own.page/for/writers: Latest Posts tile shows new posts from your blog, Substack or newsletter feed; FAQ 'Can I show articles from Medium or Substack? Yes. Link them, or use Latest Posts with your feed URL.')",
+ notes="Independent; not affiliated with Substack. own.page 2.0 launched on Product Hunt on Dec 16, 2026 (top launch that day per ProductList Daily).")
 
 # ---------- Sponsorships & monetization ----------
 add("Paved","https://www.paved.com/","monetization",

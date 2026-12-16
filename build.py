@@ -665,11 +665,11 @@ COMPARISONS = [
       ("Calendly pricing (USD)", "https://calendly.com/pricing"),
       ("Cal.com pricing and feature breakdown", "https://cal.com/pricing"),
     ]),
-  dict(slug="linktree-vs-carrd-substack", a="linktree", b="carrd", checked="2026-12-03",
+  dict(slug="linktree-vs-carrd-substack", a="linktree", b="carrd", also=("own-page",), checked="2026-12-16",
     title="Linktree vs Carrd for Substack writers: link-in-bio page or a one-page site?",
     h1="Linktree vs Carrd for Substack writers",
-    desc="Linktree vs Carrd for pointing readers to your Substack: free plans, removing branding ($14/mo vs $9/yr), custom domains, embedding Substack's signup form, and whether you need either.",
-    short="Pick Linktree if you only need a list of links in a social bio and are happy with the free plan. Pick Carrd if you want a page on your own domain or Substack's signup form embedded: Pro Standard is $19 a year, against Linktree's $14 a month just to remove its branding. Many writers need neither, because their Substack address already works as the bio link.",
+    desc="Linktree vs Carrd for pointing readers to your Substack: free plans, removing branding ($14/mo vs $9/yr), custom domains, embedding Substack's signup form, whether you need either, and where own.page fits.",
+    short="Pick Linktree if you only need a list of links in a social bio and are happy with the free plan. Pick Carrd if you want a page on your own domain or Substack's signup form embedded: Pro Standard is $19 a year, against Linktree's $14 a month just to remove its branding. Many writers need neither, because their Substack address already works as the bio link. own.page is a paid-only third option (from $36 a year) if you want a tile-style page that shows your latest Substack posts automatically.",
     rows=[
       ("Free plan", "Unlimited basic links plus email and phone sign-ups; Linktree branding stays on.", "Up to 3 one-page sites with \"Made with Carrd\" branding."),
       ("Billing", "Monthly or annual: Starter $7/mo billed annually ($9 monthly), Pro $14 ($17), Premium $30 ($35).", "Yearly only: Pro Lite from $9/yr, Pro Standard from $19/yr (10 sites), Pro Plus $49/yr."),
@@ -682,12 +682,15 @@ COMPARISONS = [
       ("Do you need either?", "Probably not at first. Your Substack homepage or yourname.substack.com/subscribe is already a good bio link: it has your posts, an about page and a subscribe button. A link page only earns its place when you have several destinations that matter, such as a podcast, a book or a paid consult, alongside the newsletter."),
       ("If you just want a list of links", "Linktree's free plan is enough and takes five minutes. Put your Substack subscribe link first. Paying mostly buys analytics (Starter) or removing the Linktree logo (Pro), and $14 a month is a lot for a logo."),
       ("If you want a home on your own domain", "Carrd is the cheaper and more flexible option. For $19 a year, Pro Standard puts a one-page site on a domain you own, and you can embed Substack's signup form so visitors subscribe without leaving the page. If you ever move platforms, the domain and the page stay yours."),
+      ("A third option: own.page", "own.page (relaunched as own.page 2.0 on Dec 16, 2026) sits between the two: a tile-based link-in-bio page with images and widgets instead of a plain list, and a Latest Posts tile that pulls new posts from your Substack feed. There is no free live page: building is free, going live needs Creator at $36 a year (yearly only) after a 7-day trial, and your own domain starts at Pro ($9/mo billed yearly, or $12 monthly). Its email sign-ups collect a separate list, so point its Subscribe tile at your Substack. Worth it only if you want a nicer-looking hub and are happy to pay; otherwise Linktree Free or Carrd does the job for less."),
       ("Our pick", "Start with your Substack link alone. If you need a list of links in a social bio, use Linktree Free. If you want your own domain or an embedded signup form, pay for Carrd Pro Standard once a year instead of Linktree Pro every month."),
     ],
     sources=[
       ("Linktree pricing (US prices)", "https://linktr.ee/s/pricing"),
       ("Carrd Pro plans and feature comparison", "https://carrd.com/pro"),
       ("Carrd docs: Embedding custom code", "https://carrd.com/docs/building/embedding-custom-code"),
+      ("own.page pricing", "https://own.page/pricing"),
+      ("own.page for writers (Latest Posts tile, Substack FAQ)", "https://own.page/for/writers"),
     ]),
   dict(slug="ko-fi-vs-buy-me-a-coffee-substack", a="ko-fi", b="buy-me-a-coffee", checked="2026-11-29",
     title="Ko-fi vs Buy Me a Coffee for Substack writers: tip jar fees compared",
@@ -1086,7 +1089,7 @@ def tool(t):
 {f'<p class="small">Note: {e(t["notes"])}</p>' if t.get("notes") and not t["notes"].startswith("Affiliate") else ''}
 <p class="small">Disclosure: {affnote} {BRAND} is independent and not affiliated with Substack Inc. Spot an error? Email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>.</p>
 {'<p><a href="/substack-notes-schedulers/">Compare every Substack Notes scheduler, including the free built-in one →</a></p>' if t["slug"] in [x[0] for x in SCHEDULERS] else ''}
-{''.join(f'<p><a href="/compare/{x["slug"]}/">Compare: {e(BY[x["a"]]["name"])} vs {e(BY[x["b"]]["name"])} for Substack →</a></p>' for x in COMPARISONS if t["slug"] in (x["a"], x["b"]))}
+{''.join(f'<p><a href="/compare/{x["slug"]}/">Compare: {e(BY[x["a"]]["name"])} vs {e(BY[x["b"]]["name"])} for Substack →</a></p>' for x in COMPARISONS if t["slug"] in (x["a"], x["b"], *x.get("also", ())))}
 <h2>Other {e(c['name'].lower())} tools</h2><div class="grid">{''.join(card(o) for o in rel)}</div>
 {f'<p><a href="/guides/substack-seo-guide/">How to use {e(t["name"])} in our Substack SEO guide →</a></p>' if t["slug"] in SEO_TOOLS else ''}
 {f'<p><a href="/guides/substack-recommendations-guide/">Where {e(t["name"])} fits in our Substack recommendations guide →</a></p>' if t["slug"] in REC_TOOLS else ''}
