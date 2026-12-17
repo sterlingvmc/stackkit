@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "categories": [
     {
       "slug": "growth",
@@ -179,7 +179,7 @@
       "affiliate_url": null,
       "substack_specific": true,
       "verified_on": "2026-12-07",
-      "notes": "Made by Frank Elda (Dispatchrly, Edinburgh, UK); independent, not affiliated with Substack. Chrome only."
+      "notes": "Made by Frank Elda (Dispatchrly, Edinburgh, UK); independent, not affiliated with Substack. Chrome only. On 2026-12-17 (about 5:56 AM CT) dispatchrly.com and www.dispatchrly.com did not load: the domain is registered until Aug 2027, but its GreenGeeks name servers refused DNS queries. The Chrome Web Store listing is still live (v4.3, updated Dec 22, 2025, 18 users, no ratings). We're re-checking daily; if the site stays down, don't pay for it until it's back."
     },
     {
       "slug": "substack-autopilot",
@@ -444,14 +444,14 @@
       "category": "analytics",
       "pricing": "Free for publications under 1,000 subscribers. Above that, the price is unclear: its Chrome Web Store listing says Pro $19.99/month, while its website said $9.99 one-time when we last loaded it (2026-10-31). Confirm in the extension before paying.",
       "free_plan": true,
-      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-06, 2026-12-08, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14 and 2026-12-15, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
+      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-06, 2026-12-08, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15 and 2026-12-17, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
       "best_for": "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
       "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Dec 15, 2026, its 22nd day down; the bare domain shows the same expired page), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 47 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
-      "verified_on": "2026-12-15",
-      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day; re-checked 2026-12-11: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still on the Namecheap expired-registration page, 18th day; re-checked 2026-12-12: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 19th day; re-checked 2026-12-13: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 20th day; re-checked 2026-12-14: same version 1.0.0, updated March 10, 2026, 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 21st day; re-checked 2026-12-15: same version 1.0.0, same price text and 2 ratings, 47 users, extension still installable; www and the bare domain still on the Namecheap expired-registration page, 22nd day. We keep it listed because the extension itself is still live in the Chrome Web Store, but we steer readers to PlotStack). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
+      "verified_on": "2026-12-17",
+      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day; re-checked 2026-12-11: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still on the Namecheap expired-registration page, 18th day; re-checked 2026-12-12: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 19th day; re-checked 2026-12-13: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 20th day; re-checked 2026-12-14: same version 1.0.0, updated March 10, 2026, 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 21st day; re-checked 2026-12-15: same version 1.0.0, same price text and 2 ratings, 47 users, extension still installable; www and the bare domain still on the Namecheap expired-registration page, 22nd day; re-checked 2026-12-17: same version 1.0.0, updated March 10, 2026, 2 ratings, 47 users; www and the bare domain (https) still show the Namecheap page saying the domain registration has expired, 24th day. We keep it listed because the extension itself is still live in the Chrome Web Store, but we steer readers to PlotStack). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
     },
     {
       "slug": "plotstack",
@@ -572,13 +572,13 @@
       "category": "social",
       "pricing": "Flexible $6/mo per platform ($60/yr each); Creator $19/mo ($190/yr) for all 6 platforms; Pro $39/mo ($390/yr) adds team seats and social listening. Every plan starts with a 7-day Creator trial, no card. No free plan.",
       "free_plan": false,
-      "pricing_source": "official site (hypefury.com/pricing on 2026-11-11: Flexible $6/platform, Creator $19, Pro $39, 7-day trial with no card)",
+      "pricing_source": "official site (hypefury.com/pricing on 2026-11-11, re-checked 2026-12-17 unchanged: Flexible $6/platform ($60/yr), Creator $19 ($190/yr), Pro $39 ($390/yr), prices in USD excluding VAT, 7-day Creator trial, 'No card needed'; platforms Instagram, Facebook, Threads, LinkedIn, TikTok and Bluesky)",
       "best_for": "Scheduling and cross-posting to Bluesky, Threads, LinkedIn, Instagram, Facebook and TikTok",
       "verdict": "Hypefury no longer supports X, so it's now a scheduler for six platforms (Instagram, Facebook, Threads, LinkedIn, TikTok and Bluesky), with auto first comments (Autoplugs), Instagram auto-DMs and an engagement builder. Creator is the cheapest flat price once you post to 4 or more platforms. Substack Notes isn't on its platform list, so pair it with Substack's own scheduler.",
       "affiliate_program": "yes",
       "affiliate_url": "https://hypefury.com/affiliate",
       "substack_specific": false,
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-17",
       "notes": null
     },
     {
@@ -586,15 +586,15 @@
       "name": "Taplio",
       "url": "https://taplio.com/",
       "category": "social",
-      "pricing": "Starter $39/mo; Growth $69/mo; Pro $199/mo (billed monthly). Its plan-comparison table also lists lower rates ($32, $49 and $149/mo) without stating the billing term. 7-day free trial with full Pro access; 30-day money-back guarantee.",
+      "pricing": "Starter $39/mo monthly or $32/mo billed yearly ($384/yr); Growth $69/mo or $49/mo billed yearly ($588/yr); Pro $199/mo or $149/mo billed yearly ($1,788/yr). 7-day free trial with every Pro feature and limited AI use; the paid plan starts when the trial ends or as soon as you hit the AI limit. No free plan; its Chrome extension for LinkedIn works without a plan.",
       "free_plan": false,
-      "pricing_source": "official site (taplio.com/pricing, monthly prices re-checked 2026-11-11; yearly toggle shows -25%)",
+      "pricing_source": "official site (taplio.com/pricing plan cards and FAQ, re-checked 2026-12-17: Starter $39 monthly, yearly card '$32' with '$384 billed yearly'; Growth $69 / $49 '$588 billed yearly'; Pro $199 / $149 '$1,788 billed yearly'; trial 'Every Pro feature during the free trial, with limited AI usage'. The 30-day money-back guarantee listed on 2026-11-11 no longer appears on the page, so it was removed)",
       "best_for": "Writers growing a professional audience on LinkedIn",
-      "verdict": "Effective for LinkedIn but expensive. Only worth it if LinkedIn is a primary acquisition channel. Its automation features (auto-DMs, bulk connection requests) are best left off if you want your LinkedIn presence to sound like you.",
+      "verdict": "Effective for LinkedIn but expensive. Only worth it if LinkedIn is a primary acquisition channel; if you share a post or two a week, LinkedIn's own free scheduler (up to 3 months ahead) does the job. Its automation features (auto-DMs, automated connection requests) are best left off: LinkedIn's User Agreement bans bots and unauthorized automated methods for adding contacts and sending messages, and you want your LinkedIn presence to sound like you.",
       "affiliate_program": "yes",
       "affiliate_url": "https://taplio.com/affiliates",
       "substack_specific": false,
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-17",
       "notes": null
     },
     {
@@ -636,13 +636,13 @@
       "category": "design",
       "pricing": "Free; Pro US$144/yr for one person (before tax).",
       "free_plan": true,
-      "pricing_source": "official site",
+      "pricing_source": "official site (canva.com/pricing, re-checked 2026-12-17: Pro yearly price data USD 144 for one person, unchanged)",
       "best_for": "Header images, social graphics, Notes images and simple brand kits",
       "verdict": "The default design tool for newsletter writers. The free plan covers most needs.",
       "affiliate_program": "yes",
       "affiliate_url": "https://www.canva.com/affiliates/",
       "substack_specific": false,
-      "verified_on": "2026-10-29",
+      "verified_on": "2026-12-17",
       "notes": "Affiliate: Canva Help Center page 'Become a Canva affiliate through the Canvassador Program'."
     },
     {
@@ -652,13 +652,13 @@
       "category": "design",
       "pricing": "Free Starter; Professional full seat $16/mo.",
       "free_plan": true,
-      "pricing_source": "official site",
+      "pricing_source": "official site (figma.com/pricing, re-checked 2026-12-17: Starter free; Professional full seat $16/mo, unchanged)",
       "best_for": "Custom visual systems, templates and detailed design work",
       "verdict": "More power than most writers need. Pick it if you already know it or want pixel-level control.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-11-07",
+      "verified_on": "2026-12-17",
       "notes": null
     },
     {
@@ -1004,13 +1004,13 @@
       "category": "planning",
       "pricing": "Free, no sign-up required; optional Sync $4/user/mo and Publish $8/site/mo (billed annually).",
       "free_plan": true,
-      "pricing_source": "official site (obsidian.md/pricing)",
+      "pricing_source": "official site (obsidian.md/pricing, re-checked 2026-12-17: Sync $4/user/mo yearly or $5 monthly, Publish $8/site/mo yearly or $10 monthly, unchanged)",
       "best_for": "Building a personal knowledge base of notes, quotes and ideas",
       "verdict": "Great for writers who think in linked notes. Your files stay local in Markdown.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-11-10",
+      "verified_on": "2026-12-17",
       "notes": null
     },
     {
@@ -1452,13 +1452,13 @@
       "category": "embeds",
       "pricing": "Free (public publishing with attribution); paid Presenter (via Canva Business) and Publisher/Enterprise plans on contract.",
       "free_plan": true,
-      "pricing_source": "official site",
+      "pricing_source": "official site (flourish.studio/pricing, re-checked 2026-12-17: Free with public publishing and embedding with attribution; Presenter via a Canva Business or Enterprise plan; Publisher and Enterprise 'Get in touch', unchanged)",
       "best_for": "Animated and interactive charts and scrollytelling",
       "verdict": "More dramatic visuals than Datawrapper, but Substack doesn't list Flourish among its supported embeds and pasted embed code doesn't work, so plan on a static image linked to the interactive version.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-10-31",
+      "verified_on": "2026-12-17",
       "notes": null
     },
     {
@@ -1566,12 +1566,12 @@
       "free_plan": true,
       "pricing_source": "official site (swapstack.co/pricing, last loaded 2026-11-13; unreachable since 2026-12-11)",
       "best_for": "Not recommended while its site is down; it was used for finding sponsors and affiliate deals for small and mid-sized newsletters",
-      "verdict": "Not recommended right now. Swapstack was one of the original newsletter sponsorship marketplaces (flat-rate sponsorships, pay-per-click and affiliate deals), but its website has returned Cloudflare 522 errors every morning we checked from Dec 11 to Dec 15, 2026, so you can't sign up, sign in or browse deals from it. Its co-founder's January 2025 account of the beehiiv acquisition says the deal was to move Swapstack users over to beehiiv as Swapstack's own platform wound down, and the paid publisher plans had shown 'coming soon' for years. Use Hecto or Passionfroot instead; if you publish on beehiiv, its own Ad Network is the successor. We'll restore the old verdict if the site comes back with live deals.",
+      "verdict": "Not recommended right now. Swapstack was one of the original newsletter sponsorship marketplaces (flat-rate sponsorships, pay-per-click and affiliate deals), but its website has returned Cloudflare 522 errors every morning we checked from Dec 11 to Dec 17, 2026, so you can't sign up, sign in or browse deals from it. Its co-founder's January 2025 account of the beehiiv acquisition says the deal was to move Swapstack users over to beehiiv as Swapstack's own platform wound down, and the paid publisher plans had shown 'coming soon' for years. Use Hecto or Passionfroot instead; if you publish on beehiiv, its own Ad Network is the successor. We'll restore the old verdict if the site comes back with live deals.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
       "verified_on": "2026-12-15",
-      "notes": "On 2026-12-11 (about 5:50 to 6:15 AM CT) and again on 2026-12-12 (about 5:48 to 5:51 AM CT) www.swapstack.co, swapstack.co and /pricing returned a Cloudflare 522 error (its server was not responding) on repeated tries, again on 2026-12-13 (about 5:46 AM CT) again on 2026-12-14 (about 5:52 AM CT) and again on 2026-12-15 (about 5:51 AM CT; HTTP 522 from Cloudflare on www, the bare domain and /pricing), so the site has been unreachable five mornings in a row. Its owner beehiiv has not announced a shutdown that we could find, but co-founder Jake Schonberger's January 26, 2025 account of the sale (opensourceceo.com/p/acquisition-beehiiv-swapstack) says beehiiv agreed to 'gradually move Swapstack users over to their platform as we wound ours down'. On 2026-12-15 we changed the verdict to not recommended; the prices shown are as last loaded on 2026-11-13. Hecto and Passionfroot are free alternatives; we're re-checking daily."
+      "notes": "On 2026-12-11 (about 5:50 to 6:15 AM CT) and again on 2026-12-12 (about 5:48 to 5:51 AM CT) www.swapstack.co, swapstack.co and /pricing returned a Cloudflare 522 error (its server was not responding) on repeated tries, again on 2026-12-13 (about 5:46 AM CT) again on 2026-12-14 (about 5:52 AM CT) and again on 2026-12-15 (about 5:51 AM CT; HTTP 522 from Cloudflare on www, the bare domain and /pricing), 2026-12-16 (about 5:55 AM CT) and 2026-12-17 (about 5:56 AM CT, www, bare domain and /pricing all 522), so the site has been unreachable seven mornings in a row. Its owner beehiiv has not announced a shutdown that we could find, but co-founder Jake Schonberger's January 26, 2025 account of the sale (opensourceceo.com/p/acquisition-beehiiv-swapstack) says beehiiv agreed to 'gradually move Swapstack users over to their platform as we wound ours down'. On 2026-12-15 we changed the verdict to not recommended; the prices shown are as last loaded on 2026-11-13. Hecto and Passionfroot are free alternatives; we're re-checking daily."
     },
     {
       "slug": "passionfroot",
