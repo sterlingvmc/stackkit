@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "categories": [
     {
       "slug": "growth",
@@ -179,7 +179,7 @@
       "affiliate_url": null,
       "substack_specific": true,
       "verified_on": "2026-12-07",
-      "notes": "Made by Frank Elda (Dispatchrly, Edinburgh, UK); independent, not affiliated with Substack. Chrome only. On 2026-12-17 (about 5:56 AM CT) dispatchrly.com and www.dispatchrly.com did not load: the domain is registered until Aug 2027, but its GreenGeeks name servers refused DNS queries. The Chrome Web Store listing is still live (v4.3, updated Dec 22, 2025, 18 users, no ratings). We're re-checking daily; if the site stays down, don't pay for it until it's back."
+      "notes": "Made by Frank Elda (Dispatchrly, Edinburgh, UK); independent, not affiliated with Substack. Chrome only. On 2026-12-17 (about 5:56 AM CT) dispatchrly.com and www.dispatchrly.com did not load: the domain is registered until Aug 2027, but its GreenGeeks name servers refused DNS queries. On 2026-12-18 (about 5:54 AM CT) dispatchrly.com failed to load a second morning in a row (HTTPS returned an SSL unexpected EOF / broken pipe and HTTP returned an empty reply). The Chrome Web Store listing is still live (v4.3, updated Dec 22, 2025, 18 users, no ratings). We're re-checking daily; if the site stays down, don't pay for it until it's back."
     },
     {
       "slug": "substack-autopilot",
@@ -314,15 +314,15 @@
       "name": "Subshack",
       "url": "https://www.subshack.pro/",
       "category": "analytics",
-      "pricing": "Free (Subshack 1.0), including a no-signup public profile audit.",
+      "pricing": "Free ($0: profile audit, Notes stats, audience and campaigns; 1 publication, 2 active campaigns, 3 custom segments); Growth $19/mo (more campaigns and conversion testing); Pro $49/mo (multiple publications from one account). Note: its FAQ still calls Subshack 1.0 free and says existing users will be told before paid plans arrive, so confirm in the app.",
       "free_plan": true,
-      "pricing_source": "official site",
+      "pricing_source": "official site (subshack.pro pricing cards and FAQ, checked 2026-12-18: Free $0 (1 publication, 2 active campaigns, 3 custom segments), Growth $19/month, Pro $49/month; FAQ still says Subshack 1.0 is free)",
       "best_for": "Finding out which Notes and posts actually bring subscribers, and auditing your profile",
-      "verdict": "A free, measurement-first browser extension (Chrome and Firefox) that never posts Notes or articles for you. Optional welcome-message sending is off unless you turn it on, with daily limits. New and small, so expect rough edges.",
+      "verdict": "A measurement-first browser extension (Chrome and Firefox) plus a no-signup public profile audit out of 100. It ranks Notes by subscribers gained, tracks opens and clicks as people counts, and never posts Notes or articles for you. Optional welcome-message campaigns stay off unless you turn them on, with daily limits. Its homepage now shows Growth ($19/mo) and Pro ($49/mo) plans above the free tier, though its FAQ still describes Subshack 1.0 as free; also note that its private cloud backup is on by default for new users (you can turn it off in Settings).",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
-      "verified_on": "2026-11-07",
+      "verified_on": "2026-12-18",
       "notes": null
     },
     {
@@ -444,14 +444,14 @@
       "category": "analytics",
       "pricing": "Free for publications under 1,000 subscribers. Above that, the price is unclear: its Chrome Web Store listing says Pro $19.99/month, while its website said $9.99 one-time when we last loaded it (2026-10-31). Confirm in the extension before paying.",
       "free_plan": true,
-      "pricing_source": "Chrome Web Store listing (checked 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-06, 2026-12-08, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15 and 2026-12-17, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
+      "pricing_source": "Chrome Web Store listing (checked 2026-11-25 through 2026-12-18, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
       "best_for": "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
-      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Dec 15, 2026, its 22nd day down; the bare domain shows the same expired page), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 47 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
+      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still the case Dec 18, 2026, its 25th day down; the bare domain shows the same expired page), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 46 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
-      "verified_on": "2026-12-17",
-      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day; re-checked 2026-12-11: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still on the Namecheap expired-registration page, 18th day; re-checked 2026-12-12: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 19th day; re-checked 2026-12-13: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 20th day; re-checked 2026-12-14: same version 1.0.0, updated March 10, 2026, 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 21st day; re-checked 2026-12-15: same version 1.0.0, same price text and 2 ratings, 47 users, extension still installable; www and the bare domain still on the Namecheap expired-registration page, 22nd day; re-checked 2026-12-17: same version 1.0.0, updated March 10, 2026, 2 ratings, 47 users; www and the bare domain (https) still show the Namecheap page saying the domain registration has expired, 24th day. We keep it listed because the extension itself is still live in the Chrome Web Store, but we steer readers to PlotStack). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
+      "verified_on": "2026-12-18",
+      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day; re-checked 2026-12-11: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still on the Namecheap expired-registration page, 18th day; re-checked 2026-12-12: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 19th day; re-checked 2026-12-13: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 20th day; re-checked 2026-12-14: same version 1.0.0, updated March 10, 2026, 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 21st day; re-checked 2026-12-15: same version 1.0.0, same price text and 2 ratings, 47 users, extension still installable; www and the bare domain still on the Namecheap expired-registration page, 22nd day; re-checked 2026-12-17: same version 1.0.0, updated March 10, 2026, 2 ratings, 47 users; 24th day; re-checked 2026-12-18: same version 1.0.0, updated March 10, 2026, 2 ratings, 46 users; substackinsights.com still serves the Namecheap parked/expired-domain page, 25th day. We keep it listed because the extension itself is still live in the Chrome Web Store, but we steer readers to PlotStack). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
     },
     {
       "slug": "plotstack",
@@ -460,13 +460,13 @@
       "category": "analytics",
       "pricing": "Free. No paid tier or in-app purchases listed; its maker says his newsletter tools are free and will stay free.",
       "free_plan": true,
-      "pricing_source": "Chrome Web Store listing (v1.6.0, updated Oct 24, 2026; no in-app purchases listed) + privacy policy (sotoplatero.github.io/plotstack/privacy/) + public source at github.com/sotoplatero/plotstack + maker's Sept 18, 2026 post (sotoplatero.substack.com/p/sistema-operativo: 'Las cuatro son gratis y van a seguir siéndolo')",
+      "pricing_source": "Chrome Web Store listing (v1.6.0, updated Oct 24, 2026, 17 users; no in-app purchases listed; re-checked 2026-12-18, unchanged) + privacy policy (sotoplatero.github.io/plotstack/privacy/) + public source at github.com/sotoplatero/plotstack + maker's Sept 18, 2026 post (sotoplatero.substack.com/p/sistema-operativo: 'Las cuatro son gratis y van a seguir siéndolo')",
       "best_for": "Writers who want Substack's stats, growth, posts and Notes numbers in one local dashboard, with CSV and PNG exports",
       "verdict": "A free, read-only Chrome dashboard that pulls together what Substack spreads across several screens (subscribers, open rate, acquisition sources, cohort retention, per-post and per-Note stats, attributed signups) and points out what stands out compared with your own past numbers. No account and no server: data stays in your browser, and paid and revenue figures are hidden by default. It reads Substack's undocumented internal endpoints through your logged-in session and syncs once a day in the background, it doesn't support custom domains yet, and it's a very new one-person project with no Chrome Web Store ratings yet, so expect breakage when Substack changes things.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
-      "verified_on": "2026-10-31",
+      "verified_on": "2026-12-18",
       "notes": "Made by Damian Soto (Objeto Brillante); independent, not affiliated with Substack. Interface in English or Spanish; *.substack.com publications only. Source is public on GitHub (no license file at time of checking)."
     },
     {
@@ -1274,15 +1274,15 @@
       "name": "Sudowrite",
       "url": "https://sudowrite.com/",
       "category": "ai",
-      "pricing": "Hobby & Student $10/mo; Professional $22/mo; Max $44/mo (credit-based; yearly billing advertised as up to 50% off). Free trial, no credit card.",
+      "pricing": "Hobby & Student $10/mo (300,000 credits); Professional $22/mo (1,500,000 credits, 6-month rollover); Max $75/mo (credit-based; yearly billing advertised as up to 50% off). Free trial, no credit card.",
       "free_plan": false,
-      "pricing_source": "official site (sudowrite.com/pricing; Max plan lists unused credits rolling over for 12 months)",
+      "pricing_source": "official site (sudowrite.com/pricing, re-checked 2026-12-18: Hobby & Student $10/mo, Professional $22/mo, Max $75/mo — up from $44/mo in Nov 2026)",
       "best_for": "Fiction writers publishing serialized stories",
       "verdict": "Purpose-built for fiction, with tools for matching your style and keeping continuity across a series. Not the right tool for essays or news-style newsletters.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-11-12",
+      "verified_on": "2026-12-18",
       "notes": null
     },
     {
@@ -1532,13 +1532,13 @@
       "category": "monetization",
       "pricing": "Free publisher account, no subscription. Flat-fee scheduled ads need at least 50k subscribers; pay-per-click native ads need at least 1M monthly impressions.",
       "free_plan": true,
-      "pricing_source": "official site (paved.com/publishers; minimums re-checked 2026-11-13)",
+      "pricing_source": "official site (paved.com/publishers; minimums re-checked 2026-12-18, unchanged: 50k subscribers for flat-fee scheduled ads, 1M monthly impressions for PPC native ads)",
       "best_for": "Established newsletters looking for sponsor demand",
       "verdict": "A large newsletter ad network (3,000+ newsletters, per Paved). Its stated minimums of 50k subscribers or 1M monthly impressions rule out most smaller Substacks; start with Hecto or Passionfroot until you're there.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-11-13",
+      "verified_on": "2026-12-18",
       "notes": null
     },
     {
@@ -1566,12 +1566,12 @@
       "free_plan": true,
       "pricing_source": "official site (swapstack.co/pricing, last loaded 2026-11-13; unreachable since 2026-12-11)",
       "best_for": "Not recommended while its site is down; it was used for finding sponsors and affiliate deals for small and mid-sized newsletters",
-      "verdict": "Not recommended right now. Swapstack was one of the original newsletter sponsorship marketplaces (flat-rate sponsorships, pay-per-click and affiliate deals), but its website has returned Cloudflare 522 errors every morning we checked from Dec 11 to Dec 17, 2026, so you can't sign up, sign in or browse deals from it. Its co-founder's January 2025 account of the beehiiv acquisition says the deal was to move Swapstack users over to beehiiv as Swapstack's own platform wound down, and the paid publisher plans had shown 'coming soon' for years. Use Hecto or Passionfroot instead; if you publish on beehiiv, its own Ad Network is the successor. We'll restore the old verdict if the site comes back with live deals.",
+      "verdict": "Not recommended right now. Swapstack was one of the original newsletter sponsorship marketplaces (flat-rate sponsorships, pay-per-click and affiliate deals), but its website has returned Cloudflare 522 errors every morning we checked from Dec 11 to Dec 18, 2026, so you can't sign up, sign in or browse deals from it. Its co-founder's January 2025 account of the beehiiv acquisition says the deal was to move Swapstack users over to beehiiv as Swapstack's own platform wound down, and the paid publisher plans had shown 'coming soon' for years. Use Hecto or Passionfroot instead; if you publish on beehiiv, its own Ad Network is the successor. We'll restore the old verdict if the site comes back with live deals.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
       "verified_on": "2026-12-15",
-      "notes": "On 2026-12-11 (about 5:50 to 6:15 AM CT) and again on 2026-12-12 (about 5:48 to 5:51 AM CT) www.swapstack.co, swapstack.co and /pricing returned a Cloudflare 522 error (its server was not responding) on repeated tries, again on 2026-12-13 (about 5:46 AM CT) again on 2026-12-14 (about 5:52 AM CT) and again on 2026-12-15 (about 5:51 AM CT; HTTP 522 from Cloudflare on www, the bare domain and /pricing), 2026-12-16 (about 5:55 AM CT) and 2026-12-17 (about 5:56 AM CT, www, bare domain and /pricing all 522), so the site has been unreachable seven mornings in a row. Its owner beehiiv has not announced a shutdown that we could find, but co-founder Jake Schonberger's January 26, 2025 account of the sale (opensourceceo.com/p/acquisition-beehiiv-swapstack) says beehiiv agreed to 'gradually move Swapstack users over to their platform as we wound ours down'. On 2026-12-15 we changed the verdict to not recommended; the prices shown are as last loaded on 2026-11-13. Hecto and Passionfroot are free alternatives; we're re-checking daily."
+      "notes": "On 2026-12-11 (about 5:50 to 6:15 AM CT) and again on 2026-12-12 (about 5:48 to 5:51 AM CT) www.swapstack.co, swapstack.co and /pricing returned a Cloudflare 522 error (its server was not responding) on repeated tries, again on 2026-12-13 (about 5:46 AM CT) again on 2026-12-14 (about 5:52 AM CT) and again on 2026-12-15 (about 5:51 AM CT; HTTP 522 from Cloudflare on www, the bare domain and /pricing), 2026-12-16 (about 5:55 AM CT) 2026-12-17 (about 5:56 AM CT, all 522) and 2026-12-18 (about 5:55 AM CT, www, bare domain and /pricing all 522), so the site has been unreachable eight mornings in a row. Its owner beehiiv has not announced a shutdown that we could find, but co-founder Jake Schonberger's January 26, 2025 account of the sale (opensourceceo.com/p/acquisition-beehiiv-swapstack) says beehiiv agreed to 'gradually move Swapstack users over to their platform as we wound ours down'. On 2026-12-15 we changed the verdict to not recommended; the prices shown are as last loaded on 2026-11-13. Hecto and Passionfroot are free alternatives; we're re-checking daily."
     },
     {
       "slug": "passionfroot",
@@ -1700,6 +1700,22 @@
       "substack_specific": true,
       "verified_on": "2026-12-08",
       "notes": "Made by Niklas Weber; independent, not affiliated with Substack. Chrome extension. Its listing says it needs no account, does no tracking and talks only to Substack to load the posts you choose; it works on substack.com, *.substack.com and newsletters on their own domain."
+    },
+    {
+      "slug": "substack-archive-search",
+      "name": "Substack Archive Search",
+      "url": "https://chromewebstore.google.com/detail/substack-archive-search-o/nfilihaooibglgilhcnipnifjjoeaenb",
+      "category": "planning",
+      "pricing": "Free (5 daily publication scans of headlines, dates and metrics, plus optional bonus credits). Deep Pro Tier: $1.99/wk, $3.99/mo or $34.99/yr via a 16-character license key (unlimited scans and full-text indexing of free and signed-in paid posts).",
+      "free_plan": true,
+      "pricing_source": "Chrome Web Store listing (Substack Archive Search - Offline Post Indexer, v1.1.1, updated Dec 13, 2026, 166 users, 5.0 from 19 ratings; Free 5 daily publication scans; Deep Pro Tier $1.99/wk, $3.99/mo, $34.99/yr), checked 2026-12-18",
+      "best_for": "Writers who research across their own backlist or dozens of Substack archives without slow scrolling",
+      "verdict": "A fast browser sidebar (Chrome and Firefox) that builds an offline IndexedDB index of any Substack publication, including custom domains, so you can filter posts by title, date, likes, comments or full-text prose in milliseconds. Full-text search and subscriber-only posts (read through your signed-in session) require Deep Pro ($3.99/mo or $34.99/yr); the free tier covers 5 daily scans of headlines and metrics. Worth noting before installing: it asks for broad <all_urls> host access to detect Substack newsletters on custom domains, and while stored articles stay locally in your browser, daily quota checks, Stripe licensing and stripped interaction metrics talk to its Google Cloud Run backend. Small (v1.1.1, updated Dec 13, 2026, 166 users, 5.0 from 19 ratings). If you only search your own archive occasionally, Substack's built-in search is free.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": true,
+      "verified_on": "2026-12-18",
+      "notes": "Made by Neo Cortex LLC (Sheridan, WY); independent, not affiliated with Substack. Works in Chromium browsers and Firefox on *.substack.com and custom writer domains."
     }
   ]
 }
