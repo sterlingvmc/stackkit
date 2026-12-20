@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "categories": [
     {
       "slug": "growth",
@@ -179,7 +179,7 @@
       "affiliate_url": null,
       "substack_specific": true,
       "verified_on": "2026-12-07",
-      "notes": "Made by Frank Elda (Dispatchrly, Edinburgh, UK); independent, not affiliated with Substack. Chrome only. On 2026-12-17 (about 5:56 AM CT) dispatchrly.com and www.dispatchrly.com did not load: the domain is registered until Aug 2027, but its GreenGeeks name servers refused DNS queries. On 2026-12-18 (about 5:54 AM CT) dispatchrly.com failed to load a second morning in a row (HTTPS returned an SSL unexpected EOF / broken pipe and HTTP returned an empty reply). The Chrome Web Store listing is still live (v4.3, updated Dec 22, 2025, 18 users, no ratings). On 2026-12-19 (about 5:52 AM CT) dispatchrly.com and www.dispatchrly.com failed to load a third morning in a row (HTTPS TLS handshake failure). We're re-checking daily; if the site stays down, don't pay for it until it's back."
+      "notes": "Made by Frank Elda (Dispatchrly, Edinburgh, UK); independent, not affiliated with Substack. Chrome only. On 2026-12-17 (about 5:56 AM CT) dispatchrly.com and www.dispatchrly.com did not load: the domain is registered until Aug 2027, but its GreenGeeks name servers refused DNS queries. On 2026-12-18 (about 5:54 AM CT) dispatchrly.com failed to load a second morning in a row (HTTPS returned an SSL unexpected EOF / broken pipe and HTTP returned an empty reply). The Chrome Web Store listing is still live (v4.3, updated Dec 22, 2025, 18 users, no ratings). On 2026-12-20 (about 5:52 AM CT) dispatchrly.com and www.dispatchrly.com failed to load a fourth morning in a row (HTTPS TLS handshake failure). We're re-checking daily; if the site stays down, don't pay for it until it's back."
     },
     {
       "slug": "substack-autopilot",
@@ -446,12 +446,12 @@
       "free_plan": true,
       "pricing_source": "Chrome Web Store listing (checked 2026-11-25 through 2026-12-18, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
       "best_for": "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
-      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still down Dec 19, 2026, its 26th day down, with the bare domain now serving a parked-domain lander), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 47 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
+      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still down Dec 19, 2026, its 27th day down, with the bare domain now serving a parked-domain lander), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 48 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
       "verified_on": "2026-12-18",
-      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 47 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day; re-checked 2026-12-11: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still on the Namecheap expired-registration page, 18th day; re-checked 2026-12-12: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 19th day; re-checked 2026-12-13: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 20th day; re-checked 2026-12-14: same version 1.0.0, updated March 10, 2026, 2 ratings, 47 users; www and the bare domain still on the Namecheap expired-registration page, 21st day; re-checked 2026-12-15: same version 1.0.0, same price text and 2 ratings, 47 users, extension still installable; www and the bare domain still on the Namecheap expired-registration page, 22nd day; re-checked 2026-12-17: same version 1.0.0, updated March 10, 2026, 2 ratings, 47 users; 24th day; re-checked 2026-12-18: same version 1.0.0, updated March 10, 2026, 2 ratings, 46 users; substackinsights.com still serves the Namecheap parked/expired-domain page, 25th day. We keep it listed because the extension itself is still live in the Chrome Web Store, but we steer readers to PlotStack). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
+      "notes": "Independent; its Chrome Web Store listing says it is not affiliated with Substack. substackinsights.com did not load on 2026-11-24, 2026-11-25, 2026-11-26 or 2026-11-27 (its DNS name servers were not responding). On 2026-11-28 the bare domain still did not load and www.substackinsights.com showed a Namecheap page saying the domain registration has expired, so the maker's site looks abandoned for now. Because of that, this listing now points to the extension's Chrome Web Store page (Substack Insights (Unofficial), v1.0.0, updated Mar 10, 2026, 5.0 from 2 ratings, 52 users), which is still live (re-checked 2026-11-29: same version, price text and 2 ratings; 49 users, down from 52; re-checked 2026-11-30: unchanged except 48 users; site still on the expired-domain page, seventh day; re-checked 2026-12-02: same version, price text and 2 ratings, 48 users; site still on the expired-domain page, ninth day; re-checked 2026-12-03: same version, price text and 2 ratings, 49 users; www and the bare domain both show the Namecheap expired-registration page, tenth day of the site being down; re-checked 2026-12-04: same version, price text and 2 ratings, 50 users; both addresses still on the expired-registration page, 11th day; re-checked 2026-12-06: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still show the Namecheap expired-registration page, 13th day; re-checked 2026-12-08: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 15th day; re-checked 2026-12-10: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 17th day; re-checked 2026-12-11: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 49 users; www and the bare domain still on the Namecheap expired-registration page, 18th day; re-checked 2026-12-12: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 19th day; re-checked 2026-12-13: same version 1.0.0, updated March 10, 2026, same price text and 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 20th day; re-checked 2026-12-14: same version 1.0.0, updated March 10, 2026, 2 ratings, 48 users; www and the bare domain still on the Namecheap expired-registration page, 21st day; re-checked 2026-12-15: same version 1.0.0, same price text and 2 ratings, 48 users, extension still installable; www and the bare domain still on the Namecheap expired-registration page, 22nd day; re-checked 2026-12-17: same version 1.0.0, updated March 10, 2026, 2 ratings, 48 users; 24th day; re-checked 2026-12-18: same version 1.0.0, updated March 10, 2026, 2 ratings, 46 users; substackinsights.com still serves the Namecheap parked/expired-domain page, 25th day. We keep it listed because the extension itself is still live in the Chrome Web Store, but we steer readers to PlotStack). The listing's support email is on the expired substackinsights.com domain, so support may not reach the maker."
     },
     {
       "slug": "plotstack",
@@ -546,7 +546,7 @@
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-20",
       "notes": null
     },
     {
@@ -1506,7 +1506,7 @@
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
-      "verified_on": "2026-12-16",
+      "verified_on": "2026-12-20",
       "notes": "Since at least 2026-12-03, carrd.co addresses redirect (301) to carrd.com, so links here now use carrd.com."
     },
     {
@@ -1732,6 +1732,22 @@
       "substack_specific": true,
       "verified_on": "2026-12-19",
       "notes": "Made by Neo Cortex LLC (Sheridan, WY; same studio behind Substack Archive Search); independent, not affiliated with Substack. Chrome extension (5.49 MiB). Developer is D-U-N-S verified and declares no data collection."
+    },
+    {
+      "slug": "substack-exporter",
+      "name": "Substack Exporter",
+      "url": "https://store.rxliuli.com/extensions/substack-exporter/",
+      "category": "planning",
+      "pricing": "Free ($0: Markdown, HTML and CSV exports up to 100 records per task, one export at a time, including paid posts you subscribe to). Pro $19.99 one-time lifetime license (unlimited records per task, EPUB export for Kindle/Kobo, PDF export, offline image/media bundling, unlimited concurrent tasks).",
+      "free_plan": true,
+      "pricing_source": "official site (store.rxliuli.com/extensions/substack-exporter/ pricing cards: Free $0 up to 100 records/task, Pro $19.99 one-time lifetime license) + Chrome Web Store listing (v0.0.19, updated Dec 18, 2026, 118 users, 5.0 from 2 ratings, developer rxliuli.com, discloses no data collection); checked 2026-12-20",
+      "best_for": "Writers who want an Obsidian/Notion-ready Markdown archive with YAML frontmatter, an EPUB of their publication, or CSV backups of comments, chat threads and Notes",
+      "verdict": "A local-only browser extension (Chrome, Edge and Firefox, including Edge on Android; no Safari) that exports Substack posts, paid subscriber posts you have access to, comment trees, chat threads, Notes and subscriptions to Markdown, HTML, EPUB, PDF or CSV, with automatic rate-limit pausing and resume. The $19.99 one-time Pro price is clear and avoids another subscription. It is still early (Chrome Web Store v0.0.19, updated Dec 18, 2026, 118 users, 5.0 from 2 ratings), so test the free 100-record tier on your own publication before buying Pro.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": true,
+      "verified_on": "2026-12-20",
+      "notes": "Chrome Web Store: https://chromewebstore.google.com/detail/substack-exporter-posts-t/kdjgakdlfmnannlinagjaegihjbfehom. Runs 100% locally in your browser using your existing session; does not bypass paywalls. Independent, not affiliated with Substack."
     }
   ]
 }

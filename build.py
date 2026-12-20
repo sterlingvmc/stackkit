@@ -1025,7 +1025,7 @@ def layout(path, title, desc, body, jsonld=None, js=False, current=None):
 <main id="main">{TOPCTA if (path == "/" or path.startswith("/tools/") or path.startswith("/compare/")) else ""}{body}</main>
 <footer class="site"><div class="wrap cols">
 <div><strong>{BRAND}</strong><br>{e(TAGLINE)}.<br>Independent. Not affiliated with, sponsored by, or endorsed by Substack Inc.</div>
-<div><a href="/">Directory</a><br><a href="/guides/{GUIDE_SLUG}/">Best tools to grow your Substack in 2026</a><br><a href="/free-substack-tools/">Free tools for Substack writers</a><br><a href="/substack-notes-schedulers/">Substack Notes schedulers compared</a><br><a href="/guides/substack-seo-guide/">Substack SEO guide</a><br><a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a><br><a href="/guides/substack-notes-guide/">Substack Notes guide</a><br><a href="/guides/substack-sponsorships-guide/">Substack sponsorships guide</a><br><a href="/guides/substack-images-guide/">Substack images guide</a><br><a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a><br><a href="/guides/substack-stats-guide/">Substack stats guide</a><br><a href="/guides/substack-chat-guide/">Substack Chat guide</a><br><a href="/guides/substack-collaborations-guide/">Substack collaborations guide</a><br>{''.join(f'<a href="/compare/{c["slug"]}/">{e(BY[c["a"]]["name"])} vs {e(BY[c["b"]]["name"])}</a><br>' for c in COMPARISONS)}<a href="/compare/">All comparisons</a><br><a href="/feature/">Feature your tool</a><br><a href="/about/">About &amp; disclosures</a></div>
+<div><a href="/">Directory</a><br><a href="/guides/{GUIDE_SLUG}/">Best tools to grow your Substack in 2026</a><br><a href="/free-substack-tools/">Free tools for Substack writers</a><br><a href="/substack-notes-schedulers/">Substack Notes schedulers compared</a><br><a href="/guides/substack-seo-guide/">Substack SEO guide</a><br><a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a><br><a href="/guides/substack-notes-guide/">Substack Notes guide</a><br><a href="/guides/substack-sponsorships-guide/">Substack sponsorships guide</a><br><a href="/guides/substack-images-guide/">Substack images guide</a><br><a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a><br><a href="/guides/substack-stats-guide/">Substack stats guide</a><br><a href="/guides/substack-chat-guide/">Substack Chat guide</a><br><a href="/guides/substack-collaborations-guide/">Substack collaborations guide</a><br><a href="/guides/substack-backup-export-guide/">Substack backup &amp; export guide</a><br>{''.join(f'<a href="/compare/{c["slug"]}/">{e(BY[c["a"]]["name"])} vs {e(BY[c["b"]]["name"])}</a><br>' for c in COMPARISONS)}<a href="/compare/">All comparisons</a><br><a href="/feature/">Feature your tool</a><br><a href="/about/">About &amp; disclosures</a></div>
 <div>Some links may be affiliate links; it never changes our verdicts.<br>Data last updated {e(data['generated'])}.<br><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap</a></div>
 </div></footer>
 {'<script src="/assets/app.js" defer></script>' if js else '<script src="/assets/app.js" defer></script>'}
@@ -1081,7 +1081,7 @@ def home():
 <div class="grid" id="grid">{grid}</div><p class="empty" id="empty">No tools match. Try a broader search.</p></div>
 <section class="block"><div class="wrap"><h2>Browse by use case</h2><p class="sub">Every category page lists tools with pricing and verdicts.</p><div class="cats">{cats}</div></div></section>
 <section class="block"><div class="wrap"><h2>New here? Start with the guide</h2><p class="sub">Our long-form guide picks the tools that matter at each stage, from $0 to a full paid-newsletter stack.</p>
-<a class="btn" href="/guides/{GUIDE_SLUG}/">Read: Best tools to grow your Substack in 2026 →</a> <a class="btn" href="/free-substack-tools/">Or start with the free tools →</a> <a class="btn" href="/guides/substack-seo-guide/">Get found on Google: Substack SEO guide →</a> <a class="btn" href="/guides/substack-recommendations-guide/">Grow with recommendations and lists →</a> <a class="btn" href="/guides/substack-notes-guide/">Grow on Substack Notes →</a> <a class="btn" href="/guides/substack-sponsorships-guide/">Land your first sponsor →</a> <a class="btn" href="/guides/substack-images-guide/">Get your Substack images right →</a> <a class="btn" href="/guides/substack-paid-subscriptions-guide/">Turn on paid subscriptions →</a> <a class="btn" href="/guides/substack-stats-guide/">Read your Substack stats →</a> <a class="btn" href="/guides/substack-chat-guide/">Run a subscriber chat →</a> <a class="btn" href="/guides/substack-collaborations-guide/">Collaborate with other writers →</a></div></section>
+<a class="btn" href="/guides/{GUIDE_SLUG}/">Read: Best tools to grow your Substack in 2026 →</a> <a class="btn" href="/free-substack-tools/">Or start with the free tools →</a> <a class="btn" href="/guides/substack-seo-guide/">Get found on Google: Substack SEO guide →</a> <a class="btn" href="/guides/substack-recommendations-guide/">Grow with recommendations and lists →</a> <a class="btn" href="/guides/substack-notes-guide/">Grow on Substack Notes →</a> <a class="btn" href="/guides/substack-sponsorships-guide/">Land your first sponsor →</a> <a class="btn" href="/guides/substack-images-guide/">Get your Substack images right →</a> <a class="btn" href="/guides/substack-paid-subscriptions-guide/">Turn on paid subscriptions →</a> <a class="btn" href="/guides/substack-stats-guide/">Read your Substack stats →</a> <a class="btn" href="/guides/substack-chat-guide/">Run a subscriber chat →</a> <a class="btn" href="/guides/substack-collaborations-guide/">Collaborate with other writers →</a> <a class="btn" href="/guides/substack-backup-export-guide/">Back up &amp; export your Substack →</a></div></section>
 {SIGNUP}"""
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE_URL + "/", "description": TAGLINE,
           "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/?q={search_term_string}", "query-input": "required name=search_term_string"}}
@@ -1174,6 +1174,7 @@ def tool(t):
 {f'<p><a href="/guides/substack-stats-guide/">Where {e(t["name"])} fits in our Substack stats guide →</a></p>' if t["slug"] in STATS_TOOLS else ''}
 {f'<p><a href="/guides/substack-chat-guide/">Where {e(t["name"])} fits in our Substack Chat guide →</a></p>' if t["slug"] in CHAT_TOOLS else ''}
 {f'<p><a href="/guides/substack-collaborations-guide/">Where {e(t["name"])} fits in our Substack collaborations guide →</a></p>' if t["slug"] in COLLAB_TOOLS else ''}
+{f'<p><a href="/guides/substack-backup-export-guide/">Where {e(t["name"])} fits in our Substack backup &amp; export guide →</a></p>' if t["slug"] in BACKUP_TOOLS else ''}
 {f'<p><a href="/guides/{GUIDE_SLUG}/">See where {e(t["name"])} fits in our 2026 growth guide →</a></p>' if t['slug'] in GUIDE_TOOLS else f'<p><a href="/guides/{GUIDE_SLUG}/">Read our 2026 growth guide →</a></p>'}</div>"""
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": t["name"], "url": t["url"], "applicationCategory": "BusinessApplication",
           "description": t["best_for"], "review": {"@type": "Review", "author": {"@type": "Organization", "name": BRAND}, "reviewBody": t["verdict"]}}
@@ -2377,6 +2378,74 @@ def collab_guide():
     write(COLLAB_SLUG, layout(COLLAB_SLUG, f"Substack collaborations guide: creator match, cross-posts, guest posts (2026) | {BRAND}",
         "How to collaborate on Substack in 2026, from its help center: find partners with creator match, cross-post free posts, publish guest posts, share bylines (Byline vs Contributor roles) and co-host live videos with up to two guests.", body, ld, current=COLLAB_SLUG), "0.9")
 
+# ---------------- Substack backup & export guide (long-form) ----------------
+BACKUP_SLUG = "/guides/substack-backup-export-guide/"
+BACKUP_TOOLS = ["substack-exporter", "substack-pdf-downloader", "substack-press", "substack-archive-search", "obsidian", "notion"]
+# Every Substack setting checked 2026-12-20 on support.substack.com help center articles listed at the bottom of the page.
+def backup_guide():
+    tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in BACKUP_TOOLS if s in BY)
+    HC = "https://support.substack.com/hc/en-us/articles/"
+    body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack backup &amp; export</div>
+<h1>Substack backup &amp; export guide: own your posts, subscribers, Notes and archive (2026)</h1>
+<p class="small">Updated 2026-12-20 · Every Substack setting checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
+<p><strong>The short version:</strong> Substack lets you download your publication's data at any time through <strong>Settings → Exports</strong> (a zip file of your posts, subscriber list and related stats) and <strong>Subscribers → All subscribers → three dots → Export</strong> (a <code>.csv</code> of your email list). That built-in export is enough for disaster recovery, but it gives you raw HTML post files, does not include subscriber full names, and does not turn your writing into clean Markdown for Obsidian or Notion, a bound PDF book, or a Kindle/Kobo EPUB. Pair Substack's built-in export with one of the local browser extensions below depending on what you actually want to do with your archive.</p>
+
+<h2>1. What Substack's built-in export gives you (and what it leaves out)</h2>
+<p>Substack has two native export paths documented in its help center:</p>
+<ul>
+<li><strong>Full publication export (Settings → Exports → Create new export):</strong> generates a downloadable <code>.zip</code> file containing your posts, subscriber list and related statistics. Substack emails you when the report is ready to download from the same Exports page.</li>
+<li><strong>Subscriber list CSV (Subscribers → All subscribers → three dots → Export):</strong> downloads a <code>.csv</code> of your subscribers with either <strong>All columns</strong> (including activity fields such as last email open and individual post views) or <strong>Visible columns only</strong> (default columns like subscription date and plan type plus any active filters). You can also check individual subscriber boxes first to export a subset.</li>
+</ul>
+<p><strong>Three real limits to know ahead of time:</strong></p>
+<ul>
+<li><strong>No full subscriber names in the CSV:</strong> Substack's help center states plainly that it is not currently possible to export a file with the full names of subscribers.</li>
+<li><strong>Raw HTML for posts:</strong> the native archive gives you raw HTML files, which are fine for migrating to another platform but clunky if you want to proofread on paper, hand a reader a clean PDF, drop essays into Obsidian or Notion, or feed past work into NotebookLM.</li>
+<li><strong>Notes, comments and print layouts:</strong> native exports do not bind selected posts into a formatted PDF or EPUB book, and do not give you a clean one-click Markdown/CSV backup of Substack Notes, comment trees or subscriber chat threads.</li>
+</ul>
+
+<h2>2. Best tools for exporting, backing up and searching your Substack</h2>
+<div class="table-wrap"><table class="cmp"><thead><tr><th>Tool</th><th>Best job</th><th>Formats</th><th>Price (verified)</th><th>Privacy / how it runs</th></tr></thead><tbody>
+<tr><td><strong>Substack's built-in Exports</strong></td><td>Official subscriber CSV &amp; full HTML zip</td><td>HTML zip, subscriber CSV</td><td>Free (built into Substack)</td><td>Generated on Substack's servers</td></tr>
+<tr><td>{L("substack-exporter")}</td><td>Obsidian/Notion Markdown, EPUB books, comments &amp; chat CSVs</td><td>Markdown (YAML frontmatter), HTML, EPUB, PDF, CSV</td><td>Free up to 100 records/task; Pro $19.99 one-time</td><td>Runs 100% locally in Chrome, Edge or Firefox (incl. Edge Android)</td></tr>
+<tr><td>{L("substack-pdf-downloader")}</td><td>Daily single-post PDF/Markdown &amp; Notes with media/replies</td><td>PDF, Markdown, JSON, Plain Text</td><td>Free 10 downloads/day; Pro adds batch archive &amp; cloud sync</td><td>Chrome extension (Pro price not public before install)</td></tr>
+<tr><td>{L("substack-press")}</td><td>Binding selected essays into one print-ready PDF</td><td>PDF (A5 book, A4 magazine, A4 classic with cover &amp; TOC)</td><td>100% free, no daily cap</td><td>Chrome extension; strips subscribe boxes &amp; buttons</td></tr>
+<tr><td>{L("substack-archive-search")}</td><td>Fast full-text search across your own or another archive</td><td>In-browser search index</td><td>Free 5 daily scans; Deep Pro $1.99/wk, $3.99/mo or $34.99/yr</td><td>Chrome extension</td></tr>
+</tbody></table></div>
+
+<h2>3. Which export format fits your workflow?</h2>
+<ul>
+<li><strong>Moving essays into Obsidian, Notion or a local writing vault:</strong> use {L("substack-exporter")} (Markdown with YAML frontmatter for title, subtitle, date, URL and word count; free up to 100 records per task, $19.99 one-time Pro for unlimited records and bundled offline images) or {L("substack-pdf-downloader")} (free up to 10 downloads/day).</li>
+<li><strong>Turning a year of posts into a readable book or lead magnet:</strong> use {L("substack-press")} for a free, print-ready bound PDF with a cover and table of contents, or {L("substack-exporter")} Pro ($19.99 one-time) if you want a chronological EPUB for Kindle or Kobo with embedded images. See our head-to-head <a href="/compare/substack-pdf-downloader-vs-substack-press/">Substack PDF Downloader vs Substack Press comparison</a>.</li>
+<li><strong>Backing up Substack Notes, comment trees and chat threads:</strong> {L("substack-pdf-downloader")} exports Substack Notes with media and replies; {L("substack-exporter")} exports Notes by handle plus comment threads, subscriber chat threads, Reads and subscriptions to CSV.</li>
+<li><strong>Finding a quote or topic in your own past issues:</strong> {L("substack-archive-search")} scans a publication's archive from Chrome when Substack's own search bar misses older paragraphs.</li>
+</ul>
+
+<h2>4. A 10-minute monthly backup routine</h2>
+<ol>
+<li><strong>First of the month — official export:</strong> open <strong>Subscribers → All subscribers → three dots → Export</strong> (All columns) and save the <code>.csv</code> into a dated folder (for example <code>substack-backups/2026-12/</code>). Then click <strong>Settings → Exports → Create new export</strong> and save the <code>.zip</code> when the email arrives.</li>
+<li><strong>Export your new posts in readable format:</strong> grab the month's new posts as Markdown (for {L("obsidian")} or {L("notion")}) or PDF (for proofreading and lead magnets).</li>
+<li><strong>Keep two copies:</strong> one folder on your computer and one synced copy in cloud storage or an external drive. Never rely on a single browser extension as your only backup of subscriber emails — always keep the official Substack CSV.</li>
+</ol>
+
+<h2>Tools mentioned in this guide</h2>
+<ul>{tl}</ul>
+
+<h2>Sources</h2>
+<ul>
+<li>Substack Help Center: <a href="{HC}360037466012-How-do-I-export-my-posts" rel="noopener noreferrer" target="_blank">How do I export my posts?</a></li>
+<li>Substack Help Center: <a href="{HC}6314498343700-How-do-I-export-my-email-list-on-Substack" rel="noopener noreferrer" target="_blank">How do I export my email list on Substack?</a></li>
+</ul>
+{SIGNUP}</div></div>"""
+    faq = [("How do I export my Substack posts and data?", "Go to your publication's Settings page, click Exports in the left navigation bar, and select Create new export. Substack generates a downloadable zip file of your posts, subscriber list and related statistics and notifies you by email when it is ready."),
+           ("Can I export my Substack subscribers' full names?", "No. Substack's help center states that it is not currently possible to export a file with the full names of subscribers. You can export email addresses and activity columns (All columns or Visible columns only) as a CSV from Subscribers → All subscribers → three dots → Export."),
+           ("How do I export Substack posts to Markdown for Obsidian or Notion?", "Substack's native export downloads raw HTML files. To get clean Markdown with YAML frontmatter, use a local browser extension such as Substack Exporter (free up to 100 records per task; $19.99 one-time Pro) or Substack PDF Downloader (free up to 10 downloads/day)."),
+           ("How do I turn my Substack posts into a PDF book or Kindle EPUB?", "Substack Press (100% free Chrome extension) strips out subscribe boxes and binds selected posts into a single PDF with a cover and table of contents in A5 book, A4 magazine or A4 classic layouts. Substack Exporter Pro ($19.99 one-time) compiles an entire publication chronologically into a Kindle/Kobo-ready EPUB with bundled images.")]
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack backup & export guide: own your posts, subscribers, Notes and archive (2026)", "datePublished": "2026-12-20", "dateModified": "2026-12-20",
+           "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}, "mainEntityOfPage": SITE_URL + BACKUP_SLUG},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    write(BACKUP_SLUG, layout(BACKUP_SLUG, f"Substack backup & export guide: posts, subscribers, Markdown & EPUB (2026) | {BRAND}",
+        "How to back up and export your Substack in 2026: official Settings → Exports zip and subscriber CSV (plus its limits), exporting to Obsidian/Notion Markdown, bound PDFs and Kindle EPUBs, and a 10-minute monthly backup routine.", body, ld, current=BACKUP_SLUG), "0.9")
+
 # ---------------- Extras ----------------
 def extras():
     write("/404.html", layout("/404.html", f"Page not found | {BRAND}", "Page not found.",
@@ -2400,6 +2469,7 @@ def extras():
              f"- [Substack stats guide]({SITE_URL}/guides/substack-stats-guide/): what Substack's built-in stats mean, from its help center: where stats live (Home, Posts, Analytics > Stats and Sources), how opens are counted and what's missed (images off, mail privacy, instant scanner opens, forwards; no email opens recorded from France or Italy since Oct 14, 2026), post metrics (views, recipients, delivery rate, open rate, engagement rate, click-through rate, new subscribers), traffic source definitions (Direct, Email clicks, Onboarding, Trackbacks, Direct to App), Network groups, subscriber activity stars, paid retention and unsubscribes, connecting Google Analytics (GA4 ID) and other pixels in Settings > Analytics, UTM-tagging links, Data Studio dashboards, Substack's official read-only MCP server for asking Claude or ChatGPT about your stats (Bestseller publications only; no Notes data), the Dec 2026 Delivery/Open rate recalculation that counts app inbox views (rates may rise on old posts), and a monthly routine",
              f"- [Substack Chat guide]({SITE_URL}/guides/substack-chat-guide/): how Substack Chat works, from its help center and Dec 4, 2026 announcement: Chat vs Notes (private to members vs public), starting a chat (first thread emails subscribers once; after that only threads sent as email), up to 16 chat channels with Who can join / start threads / reply / photos and videos settings, threads with images, videos up to 5 minutes, scheduling and Send as email, paywalling a whole chat or one thread (Paywall everything vs Paywall replies), moderation and Reply Rules with automatic moderation (hidden replies aren't deleted; who is excluded), Chat analytics (visitors, active participants, participation rate, messages, reactions, free and paid subscriptions incl. 24-hour attribution), reader notifications, and a weekly routine",
              f"- [Substack collaborations guide]({SITE_URL}/guides/substack-collaborations-guide/): how to collaborate with other Substack writers, from its help center and the Aug 25, 2026 creator match announcement: creator match in the publisher dashboard (similar audience size and interests, ranked, message from the dashboard), cross-posting free posts (blurb, audience, schedule, Publish cross-post to web, Admin required, stats, opting out under Settings → Privacy, notifications, unpublishing), guest posts (turn on Author names, Add byline, invite by name or email, guest needs an account, can't edit, readers prompted to subscribe to the guest), shared bylines and Team roles (Byline, Contributor, Admin; Public vs Private; per-author stats), co-hosted live video (up to three streamers, live-invite settings, guest can email their own subscribers, scheduling with a 15-minute start window, recording saved as a draft post), recommendations and subscribe-button embeds, and a first-collaboration plan",
+             f"- [Substack backup & export guide]({SITE_URL}/guides/substack-backup-export-guide/): how to back up and export your Substack posts, subscribers, Notes and archive, from Substack's help center (Settings → Exports zip, Subscribers CSV with all or visible columns, no full names exported) plus verified browser extensions for Markdown, EPUB, bound PDFs and archive search (Substack Exporter, Substack PDF Downloader, Substack Press, Substack Archive Search)",
              f"- [Substack Notes schedulers compared]({SITE_URL}/substack-notes-schedulers/): Substack's free built-in Notes scheduler vs every third-party scheduler in the directory, with prices, batch limits, how each one publishes, and which ones have a free plan (Buffer, Typefully, StackBuddy, Substack Autopilot)",
              f"- [All Substack tool comparisons]({SITE_URL}/compare/): index of every head-to-head page",
              *[f"- [{x['title']}]({SITE_URL}/compare/{x['slug']}/): {x['short']}" for x in COMPARISONS],
@@ -2427,7 +2497,7 @@ def main():
     for t in TOOLS: tool(t)
     for x in COMPARISONS: compare(x)
     compare_hub()
-    feature(); about(); guide(); free_tools(); schedulers(); seo_guide(); rec_guide(); notes_guide(); spon_guide(); img_guide(); paid_guide(); stats_guide(); chat_guide(); collab_guide(); extras()
+    feature(); about(); guide(); free_tools(); schedulers(); seo_guide(); rec_guide(); notes_guide(); spon_guide(); img_guide(); paid_guide(); stats_guide(); chat_guide(); collab_guide(); backup_guide(); extras()
     open(os.path.join(OUT, "CNAME"), "w").write(SITE_URL.split("://", 1)[1] + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     print(f"Built {len(pages)} pages into {OUT} (SITE_URL={SITE_URL})")
