@@ -587,6 +587,34 @@ COMPARISONS = [
       ("Neo Cortex: Substack PDF Downloader product page", "https://neocortexai.in/substack-pdf-downloader"),
       ("Substack Press Chrome Web Store listing (v1.1.0, Dec 15, 2026)", "https://chromewebstore.google.com/detail/substack-press/egnglokocbjadbmecmohjaachbbacabi"),
     ]),
+  dict(slug="substack-exporter-vs-substack-pdf-downloader", a="substack-exporter", b="substack-pdf-downloader", also=("stackscraper",), checked="2026-12-21",
+    title="Substack Exporter vs Substack PDF Downloader: full-archive Markdown and EPUB, or quick PDF and Notes downloads?",
+    h1="Substack Exporter vs Substack PDF Downloader for backing up Substack posts",
+    desc="Substack Exporter vs Substack PDF Downloader for Substack writers: free limits (100 records per task vs 10 downloads a day), Markdown, EPUB, PDF and Notes export, chat threads, browsers and paid plans, and which to pick for a backup.",
+    short="Pick Substack Exporter if you want a whole publication saved as Markdown with frontmatter for Obsidian or Notion, or as one EPUB for a Kindle or Kobo (free up to 100 records per task; Pro $19.99 one-time for unlimited records, EPUB, PDF and offline images). Pick Substack PDF Downloader if you mostly save single posts as clean PDFs, or want Substack Notes saved with their attachments and media (free for 10 downloads a day; Pro adds batch archive downloads and cloud sync, price not published).",
+    rows=[
+      ("Free plan", "Markdown, HTML and CSV exports, up to 100 records per task, one export at a time, including paid posts you subscribe to.", "10 downloads per day."),
+      ("Paid plan", "Pro $19.99 one-time lifetime license: unlimited records per task, EPUB and PDF export, offline image bundling, unlimited concurrent tasks.", "Pro plans add higher limits, batch archive downloads with duplicate skipping, and Google Drive, Dropbox or Yandex Disk sync. The price is not listed on its Chrome Web Store page or website."),
+      ("Whole-publication export", "Yes, on the free tier within the 100-record limit; unlimited on Pro. Walks the archive and saves one Markdown file per post with a metadata index.", "Batch archive download is a Pro feature."),
+      ("Output formats", "Markdown (YAML frontmatter), HTML, CSV; EPUB and PDF on Pro.", "PDF, Markdown (.md), JSON and plain text."),
+      ("Substack Notes", "Exports public Notes by handle.", "Exports Substack Notes with attachments, media and replies."),
+      ("Comments and chat threads", "Comment trees and subscriber chat threads to CSV. For chat threads with nested replies saved as JSON or Markdown, see Stackscraper.", "Focused on posts and Notes."),
+      ("Browsers", "Chrome, Edge and Firefox, including Edge and Firefox on Android. No Safari.", "Chrome."),
+      ("Custom domains", "Yes; it detects Substack publications on their own domains.", "Exports paid and private content you can access in your logged-in browser."),
+      ("Size and uptake (Chrome Web Store, Dec 21, 2026)", "v0.0.19, updated Dec 18, 2026, 122 users, 5.0 from 2 ratings.", "v1.5.0, updated Dec 18, 2026, 3,000 users, 4.9 from 78 ratings."),
+    ],
+    body=[
+      ("Two different backup habits", "Both are browser extensions that save Substack content to your own computer, and both work inside your logged-in browser session, so paid posts you already have access to come out in full. Neither gets around a paywall for publications you don't subscribe to. The difference is how you back up: one publication at a time as a complete archive, or one post at a time as you read or publish."),
+      ("When Substack Exporter is the better fit", "If you want your whole archive in a folder you control, Substack Exporter is built for that. It walks a publication's archive and saves each post as Markdown with YAML frontmatter (title, subtitle, date, URL and word count), which imports cleanly into Obsidian or Notion. Pro adds a single chronological EPUB for reading on a Kindle or Kobo, PDF export and images bundled for offline reading. It also saves comment trees, subscriber chat threads, Notes and your subscriptions to CSV, and it pauses and resumes by itself when Substack rate-limits it. The $19.99 one-time Pro price is published and avoids a subscription."),
+      ("When Substack PDF Downloader is the better fit", "If you mostly want a clean PDF of one post to proofread, print or keep, or you save Substack Notes and want their images and replies kept, Substack PDF Downloader is quicker: open the post or Note, click the floating download button, and the file saves. It also offers JSON and plain text. It is the more established of the two, with 3,000 users and 78 ratings. The catch is that whole-archive downloads and cloud sync need Pro, and Pro's price isn't published before you install it."),
+      ("Our pick", "For a full backup of your own publication as Markdown, start with Substack Exporter's free tier and pay the $19.99 once if your archive is over 100 posts or you want an EPUB. For occasional single-post PDFs or saving Notes with media, Substack PDF Downloader's 10 free downloads a day are enough for most writers. Either way, also run Substack's own export (Settings, then Exports) and keep the subscriber CSV, because no extension replaces the official subscriber list."),
+    ],
+    sources=[
+      ("Substack Exporter official site (pricing cards and FAQ)", "https://store.rxliuli.com/extensions/substack-exporter/"),
+      ("Substack Exporter Chrome Web Store listing (v0.0.19, Dec 18, 2026)", "https://chromewebstore.google.com/detail/substack-exporter-posts-t/kdjgakdlfmnannlinagjaegihjbfehom"),
+      ("Substack PDF Downloader Chrome Web Store listing (v1.5.0, Dec 18, 2026)", "https://chromewebstore.google.com/detail/substack-pdf-downloader-e/nmdgbflelkmbjonflhecblchpglckegk"),
+      ("Neo Cortex: Substack PDF Downloader product page", "https://neocortexai.in/substack-pdf-downloader"),
+    ]),
   dict(slug="subshack-vs-plotstack-substack-analytics", a="subshack", b="plotstack", checked="2026-12-18",
     title="Subshack vs PlotStack for Substack analytics: local dashboard or profile audit and growth tools?",
     h1="Subshack vs PlotStack for Substack analytics",
@@ -2143,7 +2171,7 @@ def stats_guide():
 
 # ---------------- Substack Chat guide (long-form) ----------------
 CHAT_SLUG = "/guides/substack-chat-guide/"
-CHAT_TOOLS = ["loom", "descript", "canva"]
+CHAT_TOOLS = ["loom", "descript", "canva", "vurro", "stackscraper"]
 # Every claim checked 2026-12-08 on the Substack help center articles and the Dec 4, 2026 announcement listed at the bottom of the page.
 def chat_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in CHAT_TOOLS if s in BY)
@@ -2224,7 +2252,7 @@ def chat_guide():
 <ul>
 <li>Readers open chats from the Chat icon on the web or in the app. A locked chat shows a lock and an option to upgrade.</li>
 <li>They can reply with text, an image or a video, react to other readers, and @mention other subscribers (unless that person has mentions turned off).</li>
-<li>Search sits in the top-right of each chat; since December 4 it can search within a thread, sort by most recent, and filter by a publisher's name.</li>
+<li>Search sits in the top-right of each chat; since December 4 it can search within a thread, sort by most recent, and filter by a publisher's name. If a busy chat is still hard to keep up with, {L("vurro")} is a free browser extension and app that opens threads at the first message you haven't seen, and adds bookmarks and filters for unread threads.</li>
 <li>In the app they choose push notifications for new threads, replies and reactions, can turn off notifications for one thread, mute a chat (1 hour, 8 hours, 24 hours on iOS, or until unmuted), or leave it by long-pressing the publication.</li>
 <li>They can report a thread to you (it lands in Settings → Community) or to Substack.</li>
 </ul>
@@ -2235,7 +2263,7 @@ def chat_guide():
 <li>Schedule one thread a week tied to your latest post: a question it raised, or something you cut from it.</li>
 <li>Use Send as email only for threads you'd want every subscriber to see; leave the rest to app notifications so the chat doesn't feel like extra newsletters.</li>
 <li>Reply to the first few people who answer. A quiet chat usually needs the writer to go first; once regulars talk to each other, you can step back. One writer in Substack's announcement calls her role "a quiet gardener".</li>
-<li>Collect the questions people ask. They are ready-made topics for posts.</li>
+<li>Collect the questions people ask. They are ready-made topics for posts. To keep them in a searchable file, {L("stackscraper")} saves a chat thread with its replies as JSON, CSV or Markdown.</li>
 <li>Check the Chat stats once a month, next to your post stats, before deciding to add a channel or a paywall.</li>
 </ol>
 
@@ -2380,14 +2408,14 @@ def collab_guide():
 
 # ---------------- Substack backup & export guide (long-form) ----------------
 BACKUP_SLUG = "/guides/substack-backup-export-guide/"
-BACKUP_TOOLS = ["substack-exporter", "substack-pdf-downloader", "substack-press", "substack-archive-search", "obsidian", "notion"]
+BACKUP_TOOLS = ["substack-exporter", "substack-pdf-downloader", "substack-press", "substack-archive-search", "stackscraper", "obsidian", "notion"]
 # Every Substack setting checked 2026-12-20 on support.substack.com help center articles listed at the bottom of the page.
 def backup_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in BACKUP_TOOLS if s in BY)
     HC = "https://support.substack.com/hc/en-us/articles/"
     body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack backup &amp; export</div>
 <h1>Substack backup &amp; export guide: own your posts, subscribers, Notes and archive (2026)</h1>
-<p class="small">Updated 2026-12-20 · Every Substack setting checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
+<p class="small">Updated 2026-12-21 · Every Substack setting checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
 <p><strong>The short version:</strong> Substack lets you download your publication's data at any time through <strong>Settings → Exports</strong> (a zip file of your posts, subscriber list and related stats) and <strong>Subscribers → All subscribers → three dots → Export</strong> (a <code>.csv</code> of your email list). That built-in export is enough for disaster recovery, but it gives you raw HTML post files, does not include subscriber full names, and does not turn your writing into clean Markdown for Obsidian or Notion, a bound PDF book, or a Kindle/Kobo EPUB. Pair Substack's built-in export with one of the local browser extensions below depending on what you actually want to do with your archive.</p>
 
 <h2>1. What Substack's built-in export gives you (and what it leaves out)</h2>
@@ -2409,14 +2437,15 @@ def backup_guide():
 <tr><td>{L("substack-exporter")}</td><td>Obsidian/Notion Markdown, EPUB books, comments &amp; chat CSVs</td><td>Markdown (YAML frontmatter), HTML, EPUB, PDF, CSV</td><td>Free up to 100 records/task; Pro $19.99 one-time</td><td>Runs 100% locally in Chrome, Edge or Firefox (incl. Edge Android)</td></tr>
 <tr><td>{L("substack-pdf-downloader")}</td><td>Daily single-post PDF/Markdown &amp; Notes with media/replies</td><td>PDF, Markdown, JSON, Plain Text</td><td>Free 10 downloads/day; Pro adds batch archive &amp; cloud sync</td><td>Chrome extension (Pro price not public before install)</td></tr>
 <tr><td>{L("substack-press")}</td><td>Binding selected essays into one print-ready PDF</td><td>PDF (A5 book, A4 magazine, A4 classic with cover &amp; TOC)</td><td>100% free, no daily cap</td><td>Chrome extension; strips subscribe boxes &amp; buttons</td></tr>
+<tr><td>{L("stackscraper")}</td><td>Saving subscriber chat threads with nested replies</td><td>JSON, CSV, Markdown</td><td>Free 10 exports/month; Pro $5.99/mo or $39/yr</td><td>Chrome extension; runs locally in your browser</td></tr>
 <tr><td>{L("substack-archive-search")}</td><td>Fast full-text search across your own or another archive</td><td>In-browser search index</td><td>Free 5 daily scans; Deep Pro $1.99/wk, $3.99/mo or $34.99/yr</td><td>Chrome extension</td></tr>
 </tbody></table></div>
 
 <h2>3. Which export format fits your workflow?</h2>
 <ul>
 <li><strong>Moving essays into Obsidian, Notion or a local writing vault:</strong> use {L("substack-exporter")} (Markdown with YAML frontmatter for title, subtitle, date, URL and word count; free up to 100 records per task, $19.99 one-time Pro for unlimited records and bundled offline images) or {L("substack-pdf-downloader")} (free up to 10 downloads/day).</li>
-<li><strong>Turning a year of posts into a readable book or lead magnet:</strong> use {L("substack-press")} for a free, print-ready bound PDF with a cover and table of contents, or {L("substack-exporter")} Pro ($19.99 one-time) if you want a chronological EPUB for Kindle or Kobo with embedded images. See our head-to-head <a href="/compare/substack-pdf-downloader-vs-substack-press/">Substack PDF Downloader vs Substack Press comparison</a>.</li>
-<li><strong>Backing up Substack Notes, comment trees and chat threads:</strong> {L("substack-pdf-downloader")} exports Substack Notes with media and replies; {L("substack-exporter")} exports Notes by handle plus comment threads, subscriber chat threads, Reads and subscriptions to CSV.</li>
+<li><strong>Turning a year of posts into a readable book or lead magnet:</strong> use {L("substack-press")} for a free, print-ready bound PDF with a cover and table of contents, or {L("substack-exporter")} Pro ($19.99 one-time) if you want a chronological EPUB for Kindle or Kobo with embedded images. See our head-to-head <a href="/compare/substack-pdf-downloader-vs-substack-press/">Substack PDF Downloader vs Substack Press comparison</a>, or <a href="/compare/substack-exporter-vs-substack-pdf-downloader/">Substack Exporter vs Substack PDF Downloader</a> if you're choosing between a full Markdown archive and quick PDF downloads.</li>
+<li><strong>Backing up Substack Notes, comment trees and chat threads:</strong> {L("substack-pdf-downloader")} exports Substack Notes with media and replies; {L("substack-exporter")} exports Notes by handle plus comment threads, subscriber chat threads, Reads and subscriptions to CSV; {L("stackscraper")} saves a chat thread with its replies and nested sub-replies as JSON, CSV or Markdown (free for 10 exports a month).</li>
 <li><strong>Finding a quote or topic in your own past issues:</strong> {L("substack-archive-search")} scans a publication's archive from Chrome when Substack's own search bar misses older paragraphs.</li>
 </ul>
 
