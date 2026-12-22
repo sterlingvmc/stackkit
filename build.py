@@ -615,6 +615,33 @@ COMPARISONS = [
       ("Substack PDF Downloader Chrome Web Store listing (v1.5.0, Dec 18, 2026)", "https://chromewebstore.google.com/detail/substack-pdf-downloader-e/nmdgbflelkmbjonflhecblchpglckegk"),
       ("Neo Cortex: Substack PDF Downloader product page", "https://neocortexai.in/substack-pdf-downloader"),
     ]),
+  dict(slug="substat-vs-substack-control-center", a="substat", b="substack-control-center", also=("stackstats",), checked="2026-12-22",
+    title="SubStat vs Substack Control Center: which one-time-payment Substack analytics extension?",
+    h1="SubStat vs Substack Control Center for Substack analytics",
+    desc="SubStat vs Substack Control Center for Substack writers: free tiers and trials, one-time prices ($49 vs $25), unsubscribes per email, upgrade candidates, Notes and revenue stats, refunds, browsers and which to pick.",
+    short="Pick SubStat if you want to know which emails lose subscribers and which free readers look ready to pay: it reports unsubscribes in the 24 hours after each email, builds reader segments in your Substack and shows paid subscribers who cancelled but still have access (7 days of the full dashboard free, then a limited free tier; $49 one-time, no refunds). Pick Substack Control Center if you want a cheaper, simpler one-tab view of which posts and Notes brought subscribers, where subscribers came from and what paid subscribers pay you ($25 one-time, 30-day refund).",
+    rows=[
+      ("Price", "Free: 7 days with the full dashboard, then the report on your latest post plus one more full report a week, Momentum cards, alerts and the daily AI prompt. Full: $49 one-time, 12 months of updates, up to 3 browsers.", "$25 one-time, lifetime updates. Also in an $89 Growth Bundle with Substack Pro Studio."),
+      ("Free trial or refund", "7 full days free, no card. No refunds; the maker points to the 7 days before paying.", "No trial listed. 30-day money-back guarantee."),
+      ("Where it runs", "Chrome extension that adds its views inside your Substack dashboard. Desktop Chrome, Edge or Brave.", "Chrome extension that opens your posts, Notes, subscribers and revenue in one tab. Works on custom domains."),
+      ("Unsubscribes", "Unsubscribes in the 24 hours after each email, compared with your usual email, so you can see which emails cost you readers.", "Weekly growth heat map including paid subscribers who lapsed; drifting-reader filter for people who haven't opened in a month."),
+      ("Paid subscribers and revenue", "Money view: how much paid subscribers read, why they cancel, which plan lasts longest, how many still pay after 6 months, and paid subscribers who cancelled but still have access.", "Monthly revenue and earnings to date from what people actually paid, a new-payers chart, and paid subscribers counted as Substack counts them (monthly, annual, founding, gifts, comps)."),
+      ("Readers to act on", "One-click segments created in your Substack: upgrade candidates, people who pay but rarely open, people about to leave, dormant readers. Suggests which newsletters to collaborate with.", "Drifting and Clicked filters in its subscriber list."),
+      ("Notes", "Momentum cards that open Notes prefilled to thank recommending newsletters or welcome new readers; you press Post.", "Impressions, new people reached and new subscribers for your newest 300 Notes, sorted into five kinds."),
+      ("AI help", "Sets up a question with your numbers for ChatGPT, Claude or Gemini; full version exports stats as CSV for AI.", "CSV exports of Notes, posts and subscribers; the maker points to StackContacts Studio for asking Claude about stats."),
+      ("Size and uptake", "Chrome Web Store v1.0.2, updated Dec 19, 2026, 39 users, 5.0 from 3 ratings.", "Sold on Gumroad (170+ writers have bought it, per its page on Dec 22, 2026); download version 1.2.0."),
+    ],
+    body=[
+      ("Two one-time-price dashboards with different questions", "Both are Chrome extensions that read your Substack stats through the session you're already logged in to, and both are paid once rather than monthly. They answer different questions. Substack Control Center is built to show what happened: which posts and Notes brought subscribers, where subscribers came from, and what paid subscribers pay you. SubStat leans toward what to do next: which emails lost readers, which free readers look ready to upgrade, and which paid subscribers are slipping away."),
+      ("When SubStat is the better fit", "If you send regularly and want to protect the list you have, SubStat's per-post reports compare each email with your usual one, including how many people unsubscribed in the next 24 hours. Its Readers view creates segments in your own Substack, such as upgrade candidates or dormant readers, so you can email just those people, and its Money view shows paid subscribers who already cancelled but still have access. It also prepares prompts with your numbers for ChatGPT, Claude or Gemini. The full dashboard is free for 7 days; after that the free tier keeps the latest post report, one more full report a week and a few extras. There are no refunds, and it is very new (39 users)."),
+      ("When Substack Control Center is the better fit", "If you want one clear tab that pulls Notes, posts, subscribers and revenue together, Control Center is cheaper at $25 once and gives you 30 days to ask for a refund. It shows impressions and subscribers for your newest 300 Notes, sorts posts by what they did, lists subscribers by channel and exports Notes, posts and subscribers to CSV. It works on custom domains. It is less focused on unsubscribes after each email and doesn't create reader segments for you."),
+      ("Our pick", "Start with Substack's own Stats, then use SubStat's 7 free days if your main questions are about unsubscribes and upgrades, and decide before the trial ends, since there are no refunds. Choose Substack Control Center if you want the cheaper overview of posts, Notes, sources and revenue, with a refund window. If you want deeper retention and cohort analysis from your own exports on your computer, see StackStats."),
+    ],
+    sources=[
+      ("SubStat official site (pricing cards and FAQ)", "https://escribirycobrar.com/substat/en/"),
+      ("SubStat Chrome Web Store listing (v1.0.2, Dec 19, 2026)", "https://chromewebstore.google.com/detail/substat-%C2%B7-substack-analyt/gnffigeekbpggkdfodbbaaofkhfmeoii"),
+      ("Substack Control Center Gumroad product page ($25)", "https://finntropy.gumroad.com/l/substack_control_center"),
+    ]),
   dict(slug="subshack-vs-plotstack-substack-analytics", a="subshack", b="plotstack", checked="2026-12-18",
     title="Subshack vs PlotStack for Substack analytics: local dashboard or profile audit and growth tools?",
     h1="Subshack vs PlotStack for Substack analytics",
@@ -2045,13 +2072,13 @@ def paid_guide():
 
 # ---------------- Substack stats guide (long-form) ----------------
 STATS_SLUG = "/guides/substack-stats-guide/"
-STATS_TOOLS = ["google-analytics", "google-search-console", "data-studio", "bitly", "stackstats", "substack-enhanced-stats"]
+STATS_TOOLS = ["google-analytics", "google-search-console", "data-studio", "bitly", "stackstats", "substack-enhanced-stats", "substat", "substack-control-center"]
 # Every claim checked 2026-12-02 on the Substack help center and Google pages listed at the bottom of the page.
 def stats_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in STATS_TOOLS if s in BY)
     body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack stats</div>
 <h1>Substack stats guide: open rate, traffic sources, engagement and Google Analytics (2026)</h1>
-<p class="small">Updated 2026-12-08 · Every definition checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
+<p class="small">Updated 2026-12-22 · Every definition checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
 <p><strong>The short version:</strong> Substack's dashboard already answers the questions most writers have. Use a post's page for open rate, engagement and new subscribers, <strong>Analytics → Sources</strong> to see where readers and subscribers come from, and the <strong>Subscribers</strong> tab to see who reads. Open rate undercounts readers who block images or use privacy features, so watch the trend rather than the exact number. Connect Google Analytics in Settings when you want more detail, and tag the links you share elsewhere so you can tell those channels apart.</p>
 
 <h2>1. Where your stats live</h2>
@@ -2141,6 +2168,7 @@ def stats_guide():
 </ol>
 
 <h2>Tools mentioned in this guide</h2><ul>{tl}</ul>
+<p><strong>Extensions that go past the built-in stats:</strong> {L("substat")} (7 days of its full dashboard free, then $49 one-time) reports how many readers unsubscribed in the 24 hours after each email and builds reader segments such as upgrade candidates inside your Substack; {L("substack-control-center")} ($25 one-time) puts posts, Notes, subscriber sources and revenue in one tab. See <a href="/compare/substat-vs-substack-control-center/">SubStat vs Substack Control Center</a>.</p>
 <p>More analytics tools, including Substack-specific extensions that rank your Notes, are in the <a href="/category/analytics/">Analytics category</a>.</p>
 <h2>Sources</h2><ul>
 <li><a href="https://on.substack.com/p/how-writers-and-podcasters-use-substack" target="_blank" rel="noopener">Substack: How writers and podcasters use Substack Chat to build their communities</a> (December 4, 2026: Chat analytics, channels and Reply Rules)</li>
@@ -2408,14 +2436,14 @@ def collab_guide():
 
 # ---------------- Substack backup & export guide (long-form) ----------------
 BACKUP_SLUG = "/guides/substack-backup-export-guide/"
-BACKUP_TOOLS = ["substack-exporter", "substack-pdf-downloader", "substack-press", "substack-archive-search", "stackscraper", "obsidian", "notion"]
+BACKUP_TOOLS = ["substack-exporter", "substack-pdf-downloader", "substack-press", "substack-archive-search", "stackscraper", "substack-video-downloader", "obsidian", "notion"]
 # Every Substack setting checked 2026-12-20 on support.substack.com help center articles listed at the bottom of the page.
 def backup_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in BACKUP_TOOLS if s in BY)
     HC = "https://support.substack.com/hc/en-us/articles/"
     body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack backup &amp; export</div>
 <h1>Substack backup &amp; export guide: own your posts, subscribers, Notes and archive (2026)</h1>
-<p class="small">Updated 2026-12-21 · Every Substack setting checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
+<p class="small">Updated 2026-12-22 · Every Substack setting checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
 <p><strong>The short version:</strong> Substack lets you download your publication's data at any time through <strong>Settings → Exports</strong> (a zip file of your posts, subscriber list and related stats) and <strong>Subscribers → All subscribers → three dots → Export</strong> (a <code>.csv</code> of your email list). That built-in export is enough for disaster recovery, but it gives you raw HTML post files, does not include subscriber full names, and does not turn your writing into clean Markdown for Obsidian or Notion, a bound PDF book, or a Kindle/Kobo EPUB. Pair Substack's built-in export with one of the local browser extensions below depending on what you actually want to do with your archive.</p>
 
 <h2>1. What Substack's built-in export gives you (and what it leaves out)</h2>
@@ -2438,6 +2466,7 @@ def backup_guide():
 <tr><td>{L("substack-pdf-downloader")}</td><td>Daily single-post PDF/Markdown &amp; Notes with media/replies</td><td>PDF, Markdown, JSON, Plain Text</td><td>Free 10 downloads/day; Pro adds batch archive &amp; cloud sync</td><td>Chrome extension (Pro price not public before install)</td></tr>
 <tr><td>{L("substack-press")}</td><td>Binding selected essays into one print-ready PDF</td><td>PDF (A5 book, A4 magazine, A4 classic with cover &amp; TOC)</td><td>100% free, no daily cap</td><td>Chrome extension; strips subscribe boxes &amp; buttons</td></tr>
 <tr><td>{L("stackscraper")}</td><td>Saving subscriber chat threads with nested replies</td><td>JSON, CSV, Markdown</td><td>Free 10 exports/month; Pro $5.99/mo or $39/yr</td><td>Chrome extension; runs locally in your browser</td></tr>
+<tr><td>{L("substack-video-downloader")}</td><td>Saving your own video posts and podcast episodes as files</td><td>MP4 (video), MP3 (audio)</td><td>Listed as Free; 1080p marked Pro, Pro price not published</td><td>Chrome extension; runs in your browser</td></tr>
 <tr><td>{L("substack-archive-search")}</td><td>Fast full-text search across your own or another archive</td><td>In-browser search index</td><td>Free 5 daily scans; Deep Pro $1.99/wk, $3.99/mo or $34.99/yr</td><td>Chrome extension</td></tr>
 </tbody></table></div>
 
@@ -2446,6 +2475,7 @@ def backup_guide():
 <li><strong>Moving essays into Obsidian, Notion or a local writing vault:</strong> use {L("substack-exporter")} (Markdown with YAML frontmatter for title, subtitle, date, URL and word count; free up to 100 records per task, $19.99 one-time Pro for unlimited records and bundled offline images) or {L("substack-pdf-downloader")} (free up to 10 downloads/day).</li>
 <li><strong>Turning a year of posts into a readable book or lead magnet:</strong> use {L("substack-press")} for a free, print-ready bound PDF with a cover and table of contents, or {L("substack-exporter")} Pro ($19.99 one-time) if you want a chronological EPUB for Kindle or Kobo with embedded images. See our head-to-head <a href="/compare/substack-pdf-downloader-vs-substack-press/">Substack PDF Downloader vs Substack Press comparison</a>, or <a href="/compare/substack-exporter-vs-substack-pdf-downloader/">Substack Exporter vs Substack PDF Downloader</a> if you're choosing between a full Markdown archive and quick PDF downloads.</li>
 <li><strong>Backing up Substack Notes, comment trees and chat threads:</strong> {L("substack-pdf-downloader")} exports Substack Notes with media and replies; {L("substack-exporter")} exports Notes by handle plus comment threads, subscriber chat threads, Reads and subscriptions to CSV; {L("stackscraper")} saves a chat thread with its replies and nested sub-replies as JSON, CSV or Markdown (free for 10 exports a month).</li>
+<li><strong>Keeping copies of your video posts and podcast episodes:</strong> {L("substack-video-downloader")} saves the video or audio on a Substack post as MP4 or MP3 and can sync downloads to Google Drive or Dropbox. Text exports don't include these media files.</li>
 <li><strong>Finding a quote or topic in your own past issues:</strong> {L("substack-archive-search")} scans a publication's archive from Chrome when Substack's own search bar misses older paragraphs.</li>
 </ul>
 
