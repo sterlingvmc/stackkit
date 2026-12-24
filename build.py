@@ -1052,6 +1052,33 @@ COMPARISONS = [
       ("Grammarly AI Detector (free tool and Pro AI Detector agent)", "https://www.grammarly.com/ai-detector"),
       ("Grammarly plans (Free and Pro, checked Dec 13, 2026)", "https://www.grammarly.com/plans"),
     ]),
+  dict(
+    slug="letterstats-vs-substat-substack",
+    a="letterstats", b="substat", also=["plotstack", "subshack"],
+    checked="2026-12-24",
+    title="Letterstats vs SubStat for Substack analytics",
+    h1="Letterstats vs SubStat for Substack analytics",
+    desc="Letterstats vs SubStat for Substack writers: public market benchmarks, recommendation partners and sponsor leads vs private dashboard retention and unsubscribe diagnostics.",
+    short="Pick Letterstats if you want outside-in market intelligence — benchmarking your growth against 507K+ Substack newsletters, finding recommendation partners, and spotting sponsor brands ($0 free tier, Creator $15/mo, Sponsor Seller $49/mo). Pick SubStat if you want inside-out diagnostics on your own private subscriber list — which emails triggered unsubscribes, which free readers look ready to upgrade, and which paid readers are at risk of cancelling (7-day free trial, $49 one-time Chrome extension).",
+    rows=[
+      ("Data source", "Public Substack market data across 507K newsletters, 27M posts, 1.6M recommendation links, and 4,800+ sponsor brands. No Substack login or browser extension required.", "Your own private Substack dashboard, read locally through a Chrome/Edge/Brave extension using your logged-in session."),
+      ("Core questions answered", "How do I compare to peers my size? Who recommends whom? Which brands sponsor newsletters like mine?", "Which emails caused unsubscribes within 24 hours? Which free readers look ready to pay? Which paid subscribers are about to cancel?"),
+      ("Free option", "Free forever: search all 507K newsletters, 30 days of growth history, category leaderboards, watch 1 newsletter or brand, 3 full views/mo. Plus a 14-day no-card trial of paid plans.", "7 days with the full dashboard (no card), then limited to your latest post report, 1 extra full report/week, Momentum cards, Today, alerts and the daily AI prompt."),
+      ("Paid pricing", "Creator $15/mo ($150/yr); Sponsor Seller $49/mo ($490/yr); Pro $149/mo ($1,490/yr); Agency $299/mo ($2,990/yr). USD, tax included; 14-day full refund.", "$49 one-time (taxes included), no subscription, 12 months of updates included, up to 3 browsers. No refunds."),
+      ("Growth & monetization extras", "Recommendation-partner discovery, sponsor leads with ad copy/promo codes and suggested rates, category leaderboards, revenue estimate ranges.", "Reader segments you can create inside Substack (upgrade candidates, dormant readers, churn risks), Momentum cards for Notes, and AI prompt packages."),
+      ("Best for", "Writers benchmarking against peers, seeking recommendation swaps, or pitching newsletter sponsors.", "Writers sending regularly who want to cut unsubscribes and convert free readers into paid subscribers without a monthly subscription."),
+    ],
+    body=[
+      ("Outside-in market data vs inside-out list diagnostics", "Both Letterstats and SubStat sit in StackKit's Analytics category, but they look at completely different data. Letterstats indexes public Substack signals across more than 500,000 publications in a web app, so it can tell you how peers your size grow, who recommends them, and which brands sponsor them. SubStat is a Chrome extension that sits inside your own Substack dashboard and analyzes your private subscriber and email events."),
+      ("When Letterstats is the better pick", "Choose Letterstats when your bottleneck is external: you want realistic growth benchmarks for your size band, a shortlist of publications likely to recommend you back, or real sponsor leads (brands already buying placements in newsletters like yours, along with their promo codes, ad copy, and a suggested rate on the $49/mo Sponsor Seller tier). Because it requires no browser extension or Substack login and includes a Free forever tier plus a 14-day no-card trial, it is zero-friction to test."),
+      ("When SubStat is the better pick", "Choose SubStat when your bottleneck is retention and conversion inside your own list. Its per-post reports flag who read to the end and who unsubscribed within 24 hours, and its reader segments highlight free subscribers who look ready to upgrade and paid subscribers showing churn signals. You pay $49 once instead of a monthly subscription, though there are no refunds — so test it thoroughly during the 7-day full-access trial."),
+      ("Can you use both?", "Yes, and they barely overlap. Many growing writers check Letterstats' free tier (or a month of Creator) to find recommendation partners and benchmark cadence, while using a local dashboard extension like SubStat or PlotStack to track their own email retention and conversions."),
+    ],
+    sources=[
+      ("Letterstats home page (507K newsletters, 27M posts, 1.6M recommendation links, 4,800+ sponsor brands, checked Dec 24, 2026)", "https://letterstats.com/"),
+      ("Letterstats pricing (Free, 14-day no-card trial, Creator $15/mo, Sponsor Seller $49/mo, Pro $149/mo, Agency $299/mo, 14-day refund, checked Dec 24, 2026)", "https://letterstats.com/pricing"),
+      ("SubStat official site (7-day full trial, limited free tier, $49 one-time, no refunds, checked Dec 22, 2026)", "https://escribirycobrar.com/substat/en/"),
+    ]),
 ]
 
 data = json.load(open(os.path.join(ROOT, "data", "tools.json")))

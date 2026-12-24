@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "categories": [
     {
       "slug": "growth",
@@ -174,7 +174,7 @@
       "free_plan": false,
       "pricing_source": "official site (dispatchrly.com FAQ: 7-day trial, then $39 one-time; 30-day refund) + dispatchrly.com/dispatchrly-user-guide (Keep Google Chrome open; keep a Substack tab open) + Chrome Web Store listing (v4.3, updated Dec 22, 2025, 18 users, no ratings, data stored locally); checked 2026-12-07",
       "best_for": "Writers who want a one-time-price Notes calendar and queue and don't mind leaving Chrome open",
-      "verdict": "Cheap and simple: a calendar, a posting-time queue, templates and a vault for saving other writers' Notes, all for $39 once. The catch is how it publishes: its own user guide says Chrome and a Substack tab must stay open for scheduled Notes to post, while several tools here (and Substack's free built-in scheduler) hand Notes to Substack's servers instead. It is also quiet: its Chrome Web Store listing was last updated December 22, 2025, with 18 users and no ratings when we checked on Dec 22, 2026. Its website has also failed to load every morning from Dec 17 to Dec 23, 2026. Try the free trial before paying, and prefer a tool that uses Substack's own scheduler if you want Notes to go out with your laptop closed.",
+      "verdict": "Cheap and simple: a calendar, a posting-time queue, templates and a vault for saving other writers' Notes, all for $39 once. The catch is how it publishes: its own user guide says Chrome and a Substack tab must stay open for scheduled Notes to post, while several tools here (and Substack's free built-in scheduler) hand Notes to Substack's servers instead. It is also quiet: its Chrome Web Store listing was last updated December 22, 2025, with 18 users and no ratings when we checked on Dec 22, 2026. Its website has also failed to load every morning from Dec 17 to Dec 24, 2026. Try the free trial before paying, and prefer a tool that uses Substack's own scheduler if you want Notes to go out with your laptop closed.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
@@ -446,7 +446,7 @@
       "free_plan": true,
       "pricing_source": "Chrome Web Store listing (checked 2026-11-25 through 2026-12-18, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
       "best_for": "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
-      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still down Dec 23, 2026, its 30th day down; the bare domain and www both serve a Namecheap page saying the registration has expired), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 48 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
+      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still down Dec 24, 2026, its 31st day down; the bare domain and www both serve a Namecheap page saying the registration has expired), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 48 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
@@ -1566,7 +1566,7 @@
       "free_plan": true,
       "pricing_source": "official site (swapstack.co/pricing, last loaded 2026-11-13; unreachable since 2026-12-11)",
       "best_for": "Not recommended while its site is down; it was used for finding sponsors and affiliate deals for small and mid-sized newsletters",
-      "verdict": "Not recommended right now. Swapstack was one of the original newsletter sponsorship marketplaces (flat-rate sponsorships, pay-per-click and affiliate deals), but its website has failed to load (Cloudflare 522 errors or connection timeouts) every morning we checked from Dec 11 to Dec 23, 2026, so you can't sign up, sign in or browse deals from it. Its co-founder's January 2025 account of the beehiiv acquisition says the deal was to move Swapstack users over to beehiiv as Swapstack's own platform wound down, and the paid publisher plans had shown 'coming soon' for years. Use Hecto or Passionfroot instead; if you publish on beehiiv, its own Ad Network is the successor. We'll restore the old verdict if the site comes back with live deals.",
+      "verdict": "Not recommended right now. Swapstack was one of the original newsletter sponsorship marketplaces (flat-rate sponsorships, pay-per-click and affiliate deals), but its website has failed to load (Cloudflare 522 errors or connection timeouts) every morning we checked from Dec 11 to Dec 24, 2026, so you can't sign up, sign in or browse deals from it. Its co-founder's January 2025 account of the beehiiv acquisition says the deal was to move Swapstack users over to beehiiv as Swapstack's own platform wound down, and the paid publisher plans had shown 'coming soon' for years. Use Hecto or Passionfroot instead; if you publish on beehiiv, its own Ad Network is the successor. We'll restore the old verdict if the site comes back with live deals.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
@@ -1844,6 +1844,22 @@
       "substack_specific": false,
       "verified_on": "2026-12-23",
       "notes": "Web app; processes single-track and multitrack audio/video files and outputs MP3, AAC and other podcast formats. Loyalty Rewards add extra monthly hours on recurring plans after 6, 12 and 24 months."
+    },
+    {
+      "slug": "letterstats",
+      "name": "Letterstats",
+      "url": "https://letterstats.com/",
+      "category": "analytics",
+      "pricing": "Free forever (search 507K Substack newsletters, 30 days of growth history, category leaderboards, watch 1 newsletter or brand, 3 full views/mo). 14-day free trial of paid plans (no credit card). Creator $15/mo ($150/yr), Sponsor Seller $49/mo ($490/yr), Pro $149/mo ($1,490/yr), Agency $299/mo ($2,990/yr), Enterprise custom. USD, tax included; 14-day full refund.",
+      "free_plan": true,
+      "pricing_source": "official site (letterstats.com and letterstats.com/pricing: Free $0/mo, 14-day no-card trial, Creator $15/mo or $150/yr, Sponsor Seller $49/mo or $490/yr, Pro $149/mo or $1,490/yr, Agency $299/mo or $2,990/yr, Enterprise custom; USD tax included, 14-day full refund; checked 2026-12-24)",
+      "best_for": "Benchmarking your newsletter against Substack peers, finding recommendation partners, and spotting brands that sponsor newsletters like yours",
+      "verdict": "A public Substack market-intelligence database tracking over 500,000 newsletters, 1.6M recommendation links, and 4,800+ sponsor brands — no Chrome extension or Substack login needed. It answers the outside-in questions your own dashboard cannot: how your growth and cadence compare to newsletters in your size band, who recommends whom (and who is likely to recommend you back), and which brands already buy ads in similar publications (with the post, promo code, ad copy, and a suggested rate on Sponsor Seller). Revenue figures are public estimates shown as low/mid/high ranges rather than exact Stripe totals. The Free forever tier and 14-day no-card trial make it easy to test before paying $15/mo for Creator or $49/mo for Sponsor Seller.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": true,
+      "verified_on": "2026-12-24",
+      "notes": "Web app using public Substack data (507K newsletters tracked, 27M posts indexed, 1.6M recommendation links, 4,800+ sponsor brands as of Dec 24, 2026). Independent, not affiliated with Substack."
     }
   ]
 }
