@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "categories": [
     {
       "slug": "growth",
@@ -174,7 +174,7 @@
       "free_plan": false,
       "pricing_source": "official site (dispatchrly.com FAQ: 7-day trial, then $39 one-time; 30-day refund) + dispatchrly.com/dispatchrly-user-guide (Keep Google Chrome open; keep a Substack tab open) + Chrome Web Store listing (v4.3, updated Dec 22, 2025, 18 users, no ratings, data stored locally); checked 2026-12-07",
       "best_for": "Writers who want a one-time-price Notes calendar and queue and don't mind leaving Chrome open",
-      "verdict": "Cheap and simple: a calendar, a posting-time queue, templates and a vault for saving other writers' Notes, all for $39 once. The catch is how it publishes: its own user guide says Chrome and a Substack tab must stay open for scheduled Notes to post, while several tools here (and Substack's free built-in scheduler) hand Notes to Substack's servers instead. It is also quiet: its Chrome Web Store listing was last updated December 22, 2025, with 18 users and no ratings when we checked on Dec 22, 2026. Its website has also failed to load every morning from Dec 17 to Dec 24, 2026. Try the free trial before paying, and prefer a tool that uses Substack's own scheduler if you want Notes to go out with your laptop closed.",
+      "verdict": "Cheap and simple: a calendar, a posting-time queue, templates and a vault for saving other writers' Notes, all for $39 once. The catch is how it publishes: its own user guide says Chrome and a Substack tab must stay open for scheduled Notes to post, while several tools here (and Substack's free built-in scheduler) hand Notes to Substack's servers instead. It is also quiet: its Chrome Web Store listing was last updated December 22, 2025, with 18 users and no ratings when we checked on Dec 22, 2026. Its website has also failed to load every morning from Dec 17 to Dec 25, 2026 (9th consecutive morning, DNS resolution failure). Try the free trial before paying, and prefer a tool that uses Substack's own scheduler if you want Notes to go out with your laptop closed.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
@@ -446,7 +446,7 @@
       "free_plan": true,
       "pricing_source": "Chrome Web Store listing (checked 2026-11-25 through 2026-12-18, unchanged: 'Free for publications under 1,000 subscribers', 'Pro plan ($19.99/month) for publications with 1,000+ subscribers', offers in-app purchases) + substackinsights.com pricing section (last loaded 2026-10-31: $9.99 one-time)",
       "best_for": "Writers who want a cheap, private look at their best posts, best publishing times and Notes engagement",
-      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still down Dec 24, 2026, its 31st day down; the bare domain and www both serve a Namecheap page saying the registration has expired), and the support email in its store listing is on that domain. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 48 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
+      "verdict": "A simple Chrome side panel that ranks your posts and Notes and exports a CSV with ready-made AI prompts. Analysis runs in your browser using your logged-in Substack session; it only reads, never posts. Free under 1,000 subscribers is a good deal. Above that, be careful: its website has been unreachable since Nov 24, 2026, and since Nov 28 its www address has shown a domain registrar page saying the registration has expired (still down Dec 24, 2026, its 32nd day parked as of Dec 25, 2026. Its two price listings disagree, and it is small (v1.0.0, not updated since March 10, 2026, 2 ratings, 48 users). Until the maker's site is back, we don't recommend paying for Pro; if you're under 1,000 subscribers the free tier is fine to try, and PlotStack is a free alternative that's still being updated.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": true,
@@ -1566,7 +1566,7 @@
       "free_plan": true,
       "pricing_source": "official site (swapstack.co/pricing, last loaded 2026-11-13; unreachable since 2026-12-11)",
       "best_for": "Not recommended while its site is down; it was used for finding sponsors and affiliate deals for small and mid-sized newsletters",
-      "verdict": "Not recommended right now. Swapstack was one of the original newsletter sponsorship marketplaces (flat-rate sponsorships, pay-per-click and affiliate deals), but its website has failed to load (Cloudflare 522 errors or connection timeouts) every morning we checked from Dec 11 to Dec 24, 2026, so you can't sign up, sign in or browse deals from it. Its co-founder's January 2025 account of the beehiiv acquisition says the deal was to move Swapstack users over to beehiiv as Swapstack's own platform wound down, and the paid publisher plans had shown 'coming soon' for years. Use Hecto or Passionfroot instead; if you publish on beehiiv, its own Ad Network is the successor. We'll restore the old verdict if the site comes back with live deals.",
+      "verdict": "Not recommended right now. Swapstack was one of the original newsletter sponsorship marketplaces (flat-rate sponsorships, pay-per-click and affiliate deals), but its website has failed to load (Cloudflare 522 errors or connection timeouts) every morning we checked from Dec 11 to Dec 25, 2026 (15th consecutive morning, timeout). Its co-founder's January 2025 account of the beehiiv acquisition says the deal was to move Swapstack users over to beehiiv as Swapstack's own platform wound down, and the paid publisher plans had shown 'coming soon' for years. Use Hecto or Passionfroot instead; if you publish on beehiiv, its own Ad Network is the successor. We'll restore the old verdict if the site comes back with live deals.",
       "affiliate_program": "not verified",
       "affiliate_url": null,
       "substack_specific": false,
@@ -1860,6 +1860,38 @@
       "substack_specific": true,
       "verified_on": "2026-12-24",
       "notes": "Web app using public Substack data (507K newsletters tracked, 27M posts indexed, 1.6M recommendation links, 4,800+ sponsor brands as of Dec 24, 2026). Independent, not affiliated with Substack."
+    },
+    {
+      "slug": "wispr-flow",
+      "name": "Wispr Flow",
+      "url": "https://wisprflow.ai/",
+      "category": "ai",
+      "pricing": "Free: $0 (no credit card; dictation in any app with a weekly word allowance, plus Notetaker with 30-day history and MCP access). Pro: $15/mo or $12/mo billed annually (unlimited dictation, unlimited Notetaker history, Gmail/Slack/Notion connectors). Growth: $23–$33/mo ($18–$26/mo annual); Enterprise custom.",
+      "free_plan": true,
+      "pricing_source": "official site (wisprflow.ai/pricing: Free $0 with weekly dictation allowance and 30-day Notetaker history; Pro $15/mo or $12/mo billed annually for unlimited dictation and Notetaker history; Growth $23 limited / $33 full monthly or $18 / $26 annual; Enterprise custom; checked 2026-12-25)",
+      "best_for": "Writers who think faster out loud and want clean first drafts, Notes, and replies typed straight into Substack or any editor",
+      "verdict": "A genuinely fast voice-to-text dictation app (Mac, Windows, Linux, iPhone, iPad, Android) that cleans up filler words, self-corrections, and repetition as you speak, rather than dumping raw transcript text into your draft. It also bundles a meeting and voice-memo Notetaker with speaker ID and MCP access for Claude or ChatGPT. The free tier requires no card and is enough to test whether dictating first drafts fits your rhythm before paying $12/mo billed annually for Pro. The catch: dictation still needs a real editing pass so your posts keep your written voice, and daily writers will hit the free weekly word allowance quickly.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": false,
+      "verified_on": "2026-12-25",
+      "notes": "Works system-wide in any app (including the Substack editor, Notes, Notion, and Google Docs) across Mac, Windows, Linux, iPhone, iPad, and Android. SOC 2 Type II and ISO 27001 certified; users can opt out of model training in settings."
+    },
+    {
+      "slug": "book-a-sponsor",
+      "name": "Book a Sponsor",
+      "url": "https://bookasponsor.com/",
+      "category": "monetization",
+      "pricing": "$1 card check unlocks 200 sponsor emails sent for you; after that, 10¢ per email sent (initial pitches and follow-ups both count), invoiced weekly in blocks ($20 first block, then $50), or optional non-expiring credit packs ($37 for 500 emails up to $599 for 10,000). 0% commission when you close deals yourself, or 15% only when a sponsor pays if you turn on Close-for-You. 30-day first-reply money-back guarantee.",
+      "free_plan": false,
+      "pricing_source": "official site (bookasponsor.com/pricing: $1 card check for 200 emails, then 10¢/email in weekly $20/$50 blocks; optional non-expiring credit packs $37/500, $79/1,000, $299/4,000, $599/10,000; 0% commission self-closed or 15% Close-for-You; 30-day first-reply guarantee; live 30-day stats through Dec 25, 2026: 50,628 pitches, 132 brand yeses, 8 booked sponsorships averaging $486; checked 2026-12-25)",
+      "best_for": "Niche newsletters ready to pitch brands that already sponsor similar publications, without paying a monthly retainer",
+      "verdict": "A transparent outbound alternative to passive sponsorship marketplaces: paste your publication link to see brands that sponsored similar newsletters, podcasts, or YouTube channels in the last 90 days, then pay 10¢ per automated pitch instead of a monthly subscription. Includes a hosted media kit and booking page, 0% commission if you close replies yourself, and a 30-day first-reply guarantee. Its own live 30-day numbers (through Dec 25, 2026) set realistic expectations: 2.6 brand yeses per 1,000 pitches sent and an average booked sponsorship of $486. The catch: cold outreach works best once your niche has active sponsors and enough opens to justify $300–$500+ placements; smaller or general-interest Substacks can burn through pitch credits faster than deals close.",
+      "affiliate_program": "not verified",
+      "affiliate_url": null,
+      "substack_specific": false,
+      "verified_on": "2026-12-25",
+      "notes": "Works for newsletters, podcasts, and YouTube channels. Independent third-party service, not affiliated with Substack. Daily sending defaults to 50 new brands/day (adjustable 10–100 on the dashboard); pause or cancel anytime with nothing owed for unsent emails."
     }
   ]
 }

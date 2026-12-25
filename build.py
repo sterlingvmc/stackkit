@@ -1079,6 +1079,30 @@ COMPARISONS = [
       ("Letterstats pricing (Free, 14-day no-card trial, Creator $15/mo, Sponsor Seller $49/mo, Pro $149/mo, Agency $299/mo, 14-day refund, checked Dec 24, 2026)", "https://letterstats.com/pricing"),
       ("SubStat official site (7-day full trial, limited free tier, $49 one-time, no refunds, checked Dec 22, 2026)", "https://escribirycobrar.com/substat/en/"),
     ]),
+  dict(slug="book-a-sponsor-vs-passionfroot-substack-sponsorships", a="book-a-sponsor", b="passionfroot", checked="2026-12-25",
+    title="Book a Sponsor vs Passionfroot for Substack sponsorships",
+    h1="Book a Sponsor vs Passionfroot for Substack sponsorships",
+    desc="Book a Sponsor vs Passionfroot for Substack writers: outbound pay-per-pitch outreach vs inbound storefront and brand matching, fees, commissions, and which fits your newsletter size.",
+    short="Pick Passionfroot if you want a free storefront where inbound brands can book and pay you (0% creator fee on inbound deals; 2% paid by the brand; 15% when Passionfroot matches you). Pick Book a Sponsor if you have a clear niche and want active outbound pitching to brands already buying ads in similar newsletters ($1 card check for 200 emails, then 10¢/email, 0% commission if you close yourself or 15% with Close-for-You).",
+    rows=[
+      ("Model", "Outbound sponsorship pitching: scans brands that sponsored similar creators in the last 90 days and emails verified ad buyers for you.", "Inbound creator storefront and B2B marketplace: publish ad slots, take bookings, manage briefs, and get paid in one place."),
+      ("Upfront cost", "$1 card check for 200 emails sent, then 10¢/email (weekly $20/$50 blocks) or non-expiring credit packs starting at $37 for 500 emails.", "Free for creators, no monthly subscription or upfront cost."),
+      ("Commission / fees", "0% commission if you close replies yourself; 15% only when a sponsor pays if you turn on Close-for-You.", "2% transaction fee paid by the brand on inbound storefront bookings; 15% (including payment fees) when Passionfroot matches you with a brand."),
+      ("Media kit & booking", "Hosted media kit and booking page included, or link your own sponsor page.", "Polished storefront with ad packages, calendar availability, invoicing, and campaign workflow."),
+      ("Realistic expectations", "Live 30-day stats (through Dec 25, 2026): 2.6 brand yeses per 1,000 pitches sent, $486 average booked sponsorship; 30-day first-reply money-back guarantee.", "Strongest for business, tech, AI, and productivity newsletters that already get inbound sponsor interest or want brand-matching discovery."),
+      ("Best for", "Niche writers ready to proactively pitch sponsors without paying a monthly SaaS subscription.", "Writers who want a clean booking storefront at $0 upfront and want inbound + matched B2B sponsors."),
+    ],
+    body=[
+      ("Outbound pitching vs inbound storefront", "Both Book a Sponsor and Passionfroot work for small and mid-sized Substack newsletters that don't meet Paved's 50,000-subscriber minimum — and both are active while Swapstack remains offline. The core difference is how deals start. Passionfroot gives you a free storefront and marketplace listing so brands can book you; Book a Sponsor actively emails ad buyers who sponsored similar newsletters in the last 90 days."),
+      ("When Passionfroot is the better pick", "Start with Passionfroot if you want zero upfront spend and a professional link you can put in your Substack About page and footer. Inbound deals cost you nothing (the brand pays a 2% transaction fee), and if Passionfroot matches you with a brand, you only pay 15% when the sponsorship happens. It is especially strong in business, tech, AI, and productivity niches."),
+      ("When Book a Sponsor is the better pick", "Choose Book a Sponsor when your storefront is quiet and you want outbound volume without spending hours hunting ad-buyer emails. A $1 card check tests 200 pitches, and after that you pay 10¢ per email with no monthly fee and 0% commission if you close deals yourself. Keep the conversion math in mind: at their published 2.6 yeses per 1,000 pitches, you need a niche where a single $300–$500+ booking easily covers your outreach credits."),
+      ("Can you use both?", "Yes. You can use Passionfroot as your public booking and payment storefront, and point Book a Sponsor's outbound pitches directly to your Passionfroot sponsor page so you get outbound deal flow without building a second checkout."),
+    ],
+    sources=[
+      ("Book a Sponsor pricing ($1 card check for 200 emails, 10¢/email, credit packs, 0% self-close / 15% Close-for-You, live 30-day stats, checked Dec 25, 2026)", "https://bookasponsor.com/pricing"),
+      ("Book a Sponsor home page (90-day brand lookup, 30-day first-reply guarantee, checked Dec 25, 2026)", "https://bookasponsor.com/"),
+      ("Passionfroot for creators (free for creators, 2% brand-paid fee, 15% on matched deals)", "https://www.passionfroot.me/creators"),
+    ]),
 ]
 
 data = json.load(open(os.path.join(ROOT, "data", "tools.json")))
