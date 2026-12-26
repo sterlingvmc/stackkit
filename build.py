@@ -1155,7 +1155,7 @@ def layout(path, title, desc, body, jsonld=None, js=False, current=None):
 <main id="main">{TOPCTA if (path == "/" or path.startswith("/tools/") or path.startswith("/compare/")) else ""}{body}</main>
 <footer class="site"><div class="wrap cols">
 <div><strong>{BRAND}</strong><br>{e(TAGLINE)}.<br>Independent. Not affiliated with, sponsored by, or endorsed by Substack Inc.</div>
-<div><a href="/">Directory</a><br><a href="/guides/{GUIDE_SLUG}/">Best tools to grow your Substack in 2026</a><br><a href="/free-substack-tools/">Free tools for Substack writers</a><br><a href="/substack-notes-schedulers/">Substack Notes schedulers compared</a><br><a href="/guides/substack-seo-guide/">Substack SEO guide</a><br><a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a><br><a href="/guides/substack-notes-guide/">Substack Notes guide</a><br><a href="/guides/substack-sponsorships-guide/">Substack sponsorships guide</a><br><a href="/guides/substack-images-guide/">Substack images guide</a><br><a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a><br><a href="/guides/substack-stats-guide/">Substack stats guide</a><br><a href="/guides/substack-chat-guide/">Substack Chat guide</a><br><a href="/guides/substack-collaborations-guide/">Substack collaborations guide</a><br><a href="/guides/substack-backup-export-guide/">Substack backup &amp; export guide</a><br>{''.join(f'<a href="/compare/{c["slug"]}/">{e(BY[c["a"]]["name"])} vs {e(BY[c["b"]]["name"])}</a><br>' for c in COMPARISONS)}<a href="/compare/">All comparisons</a><br><a href="/feature/">Feature your tool</a><br><a href="/about/">About &amp; disclosures</a></div>
+<div><a href="/">Directory</a><br><a href="/guides/{GUIDE_SLUG}/">Best tools to grow your Substack in 2026</a><br><a href="/free-substack-tools/">Free tools for Substack writers</a><br><a href="/substack-notes-schedulers/">Substack Notes schedulers compared</a><br><a href="/guides/substack-seo-guide/">Substack SEO guide</a><br><a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a><br><a href="/guides/substack-notes-guide/">Substack Notes guide</a><br><a href="/guides/substack-sponsorships-guide/">Substack sponsorships guide</a><br><a href="/guides/substack-images-guide/">Substack images guide</a><br><a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a><br><a href="/guides/substack-stats-guide/">Substack stats guide</a><br><a href="/guides/substack-chat-guide/">Substack Chat guide</a><br><a href="/guides/substack-collaborations-guide/">Substack collaborations guide</a><br><a href="/guides/substack-backup-export-guide/">Substack backup &amp; export guide</a><br><a href="/guides/substack-podcast-audio-guide/">Substack podcast, audio &amp; voice-to-text guide</a><br>{''.join(f'<a href="/compare/{c["slug"]}/">{e(BY[c["a"]]["name"])} vs {e(BY[c["b"]]["name"])}</a><br>' for c in COMPARISONS)}<a href="/compare/">All comparisons</a><br><a href="/feature/">Feature your tool</a><br><a href="/about/">About &amp; disclosures</a></div>
 <div>Some links may be affiliate links; it never changes our verdicts.<br>Data last updated {e(data['generated'])}.<br><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap</a></div>
 </div></footer>
 {'<script src="/assets/app.js" defer></script>' if js else '<script src="/assets/app.js" defer></script>'}
@@ -1305,6 +1305,7 @@ def tool(t):
 {f'<p><a href="/guides/substack-chat-guide/">Where {e(t["name"])} fits in our Substack Chat guide →</a></p>' if t["slug"] in CHAT_TOOLS else ''}
 {f'<p><a href="/guides/substack-collaborations-guide/">Where {e(t["name"])} fits in our Substack collaborations guide →</a></p>' if t["slug"] in COLLAB_TOOLS else ''}
 {f'<p><a href="/guides/substack-backup-export-guide/">Where {e(t["name"])} fits in our Substack backup &amp; export guide →</a></p>' if t["slug"] in BACKUP_TOOLS else ''}
+{f'<p><a href="/guides/substack-podcast-audio-guide/">Where {e(t["name"])} fits in our Substack podcast, audio &amp; voice-to-text guide →</a></p>' if t["slug"] in AUDIO_TOOLS else ''}
 {f'<p><a href="/guides/{GUIDE_SLUG}/">See where {e(t["name"])} fits in our 2026 growth guide →</a></p>' if t['slug'] in GUIDE_TOOLS else f'<p><a href="/guides/{GUIDE_SLUG}/">Read our 2026 growth guide →</a></p>'}</div>"""
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": t["name"], "url": t["url"], "applicationCategory": "BusinessApplication",
           "description": t["best_for"], "review": {"@type": "Review", "author": {"@type": "Organization", "name": BRAND}, "reviewBody": t["verdict"]}}
@@ -2581,6 +2582,74 @@ def backup_guide():
         "How to back up and export your Substack in 2026: official Settings → Exports zip and subscriber CSV (plus its limits), exporting to Obsidian/Notion Markdown, bound PDFs and Kindle EPUBs, and a 10-minute monthly backup routine.", body, ld, current=BACKUP_SLUG), "0.9")
 
 # ---------------- Extras ----------------
+AUDIO_SLUG = "/guides/substack-podcast-audio-guide/"
+AUDIO_TOOLS = ["riverside", "descript", "audacity", "auphonic", "adobe-podcast", "opusclip", "otter-ai", "elevenlabs", "wispr-flow", "superwhisper"]
+
+def audio_guide():
+    tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in AUDIO_TOOLS if s in BY)
+    body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack podcast, audio &amp; voice-to-text</div>
+<h1>Substack podcast, audio &amp; voice-to-text guide (2026)</h1>
+<p class="small">Updated 2026-12-26 · Independent, not affiliated with Substack Inc.</p>
+<p><strong>The short version:</strong> Substack already hosts podcasts, private RSS feeds for paid subscribers, and native voiceovers on written posts at no extra cost. You do not need a separate podcast host. Where third-party tools earn their keep is before you upload: recording remote interviews cleanly, removing background noise and filler words, cutting short clips for Notes and social, or dictating first drafts by voice when typing slows you down.</p>
+
+<h2>1. What Substack's built-in audio already covers</h2>
+<p>Before paying for another subscription, use what Substack includes out of the box:</p>
+<ul>
+<li><strong>Free podcast hosting and RSS distribution:</strong> Publish audio episodes straight from your Substack dashboard and distribute the RSS feed to Apple Podcasts, Spotify, and other podcast apps.</li>
+<li><strong>Paid-only episodes and private feeds:</strong> Lock full episodes or bonus audio behind your paid tier; paying subscribers get a private RSS link for their podcast app.</li>
+<li><strong>Post voiceovers:</strong> Record a human voiceover directly on a written post so subscribers can listen in the Substack app like an audiobook.</li>
+</ul>
+<p>If you only record a 5-minute solo voiceover once a week in a quiet room, Substack's built-in recorder plus a decent USB microphone is enough.</p>
+
+<h2>2. Recording &amp; cleaning up podcast episodes</h2>
+<ul>
+<li><strong>Remote interviews:</strong> {L("riverside")} records each guest locally on their own machine so choppy Wi-Fi does not ruin the audio track.</li>
+<li><strong>Editing audio like a document:</strong> {L("descript")} transcribes your recording and lets you cut mistakes, filler words, and awkward pauses by deleting text.</li>
+<li><strong>Free solo recording &amp; editing:</strong> {L("audacity")} is free, open-source desktop software that handles solo episodes and voiceovers with zero subscription cost.</li>
+<li><strong>One-click leveling and noise cleanup:</strong> {L("auphonic")} automatically levels loudness, trims hum, and exports podcast-ready MP3/AAC files (with 2 free hours a month); {L("adobe-podcast")} cleans up echoey room recordings quickly in the browser.</li>
+</ul>
+<p>Compare the main audio choices head to head: <a href="/compare/riverside-vs-descript-substack-podcast/">Riverside vs Descript</a> and <a href="/compare/auphonic-vs-adobe-podcast-substack/">Auphonic vs Adobe Podcast</a>.</p>
+
+<h2>3. Clips, transcripts &amp; AI narration</h2>
+<ul>
+<li><strong>Turning episodes into short clips:</strong> {L("opusclip")} pulls short vertical clips from longer video podcasts so you can share highlights on Notes, YouTube Shorts, or LinkedIn without manual scrubbing.</li>
+<li><strong>Interview transcripts for written posts:</strong> {L("otter-ai")} transcribes calls and interviews so you can turn a 30-minute conversation into a structured newsletter issue. See <a href="/compare/otter-vs-descript-substack-transcription/">Otter.ai vs Descript</a>.</li>
+<li><strong>AI narration for written archives:</strong> {L("elevenlabs")} generates natural-sounding audio versions of written posts if you do not have time to record voiceovers yourself—though most loyal Substack readers still prefer your real voice when you have the time.</li>
+</ul>
+
+<h2>4. Drafting Substack posts and Notes by voice</h2>
+<p>Voice-to-text has quietly become one of the highest-leverage writing habits for solo newsletter writers who talk faster than they type:</p>
+<ul>
+<li><strong>Cloud-first dictation with automatic cleanup:</strong> {L("wispr-flow")} works in any app (including the Substack editor and Notes), strips out filler words and self-corrections as you speak, and includes a free weekly allowance before Pro ($12/mo billed annually).</li>
+<li><strong>Offline-capable dictation with a lifetime option:</strong> {L("superwhisper")} offers unlimited free local Whisper transcription, custom AI formatting modes, audio/video file transcription, and a $249.99 one-time Pro lifetime license (or $8.49/mo / $84.99/yr).</li>
+</ul>
+<p><strong>Practical rule:</strong> Use dictation to get the raw argument and examples onto the page in 10 minutes, then do a real human editing pass so the finished post reads like your written voice rather than a transcript.</p>
+
+<h2>5. Lean setups by budget</h2>
+<ul>
+<li><strong>$0 starter stack:</strong> Substack native podcast/voiceover hosting + {L("audacity")} for recording + {L("auphonic")} (2 free hours/mo) for leveling + {L("superwhisper")} (free local tier) or {L("wispr-flow")} (free weekly tier) for voice drafting.</li>
+<li><strong>Paid interview &amp; repurposing stack:</strong> {L("riverside")} for remote guests + {L("descript")} for text-based editing + {L("opusclip")} for short social/Notes clips.</li>
+</ul>
+
+<h2>Tools in this guide</h2>
+<ul>{tl}</ul>
+
+<p>Next: <a href="/guides/substack-notes-guide/">Substack Notes guide</a> · <a href="/guides/substack-backup-export-guide/">Substack backup &amp; export guide</a> · <a href="/category/audio/">All audio &amp; video tools</a> · <a href="/category/ai/">All AI writing &amp; dictation tools</a></p>
+{SIGNUP}</div></div>"""
+    faq = [
+        ("Do I need a separate podcast host for a Substack podcast?", "No. Substack includes free podcast hosting, public RSS feeds for Apple Podcasts and Spotify, and private RSS feeds for paid-only episodes directly inside your publication dashboard."),
+        ("What is the best free tool for cleaning up Substack audio?", "Audacity is free for recording and manual editing, while Auphonic gives you 2 free hours a month of automatic loudness leveling and noise reduction, and Adobe Podcast offers fast browser-based speech enhancement."),
+        ("Should I use Wispr Flow or Superwhisper to dictate Substack drafts?", "Choose Wispr Flow if you want quick cloud-based filler cleanup and a built-in meeting Notetaker across devices ($12/mo annual). Choose Superwhisper if you want unlimited free local Whisper transcription, custom AI formatting prompts, audio file transcription, or a $249.99 one-time lifetime license instead of a recurring subscription."),
+        ("Can I turn podcast interviews into written Substack posts?", "Yes. Record remote interviews in Riverside or locally, transcribe them with Descript or Otter.ai, and edit the transcript into a Q&A or essay—then embed the audio episode at the top of the same post.")
+    ]
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack podcast, audio & voice-to-text guide (2026)",
+           "dateModified": data["generated"], "datePublished": "2026-12-26",
+           "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}, "mainEntityOfPage": SITE_URL + AUDIO_SLUG},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    write(AUDIO_SLUG, layout(AUDIO_SLUG, f"Substack podcast, audio & voice-to-text guide (2026) | {BRAND}",
+        "How to run a Substack podcast, record clean voiceovers, repurpose audio clips, and dictate Substack drafts by voice in 2026 — with verified free and paid tools.",
+        body, ld, current=AUDIO_SLUG), "0.8")
+
 def extras():
     write("/404.html", layout("/404.html", f"Page not found | {BRAND}", "Page not found.",
         '<div class="wrap page"><h1>Page not found</h1><p>That page doesn\'t exist. <a href="/">Back to the directory</a>.</p></div>'))
@@ -2604,6 +2673,7 @@ def extras():
              f"- [Substack Chat guide]({SITE_URL}/guides/substack-chat-guide/): how Substack Chat works, from its help center and Dec 4, 2026 announcement: Chat vs Notes (private to members vs public), starting a chat (first thread emails subscribers once; after that only threads sent as email), up to 16 chat channels with Who can join / start threads / reply / photos and videos settings, threads with images, videos up to 5 minutes, scheduling and Send as email, paywalling a whole chat or one thread (Paywall everything vs Paywall replies), moderation and Reply Rules with automatic moderation (hidden replies aren't deleted; who is excluded), Chat analytics (visitors, active participants, participation rate, messages, reactions, free and paid subscriptions incl. 24-hour attribution), reader notifications, and a weekly routine",
              f"- [Substack collaborations guide]({SITE_URL}/guides/substack-collaborations-guide/): how to collaborate with other Substack writers, from its help center and the Aug 25, 2026 creator match announcement: creator match in the publisher dashboard (similar audience size and interests, ranked, message from the dashboard), cross-posting free posts (blurb, audience, schedule, Publish cross-post to web, Admin required, stats, opting out under Settings → Privacy, notifications, unpublishing), guest posts (turn on Author names, Add byline, invite by name or email, guest needs an account, can't edit, readers prompted to subscribe to the guest), shared bylines and Team roles (Byline, Contributor, Admin; Public vs Private; per-author stats), co-hosted live video (up to three streamers, live-invite settings, guest can email their own subscribers, scheduling with a 15-minute start window, recording saved as a draft post), recommendations and subscribe-button embeds, and a first-collaboration plan",
              f"- [Substack backup & export guide]({SITE_URL}/guides/substack-backup-export-guide/): how to back up and export your Substack posts, subscribers, Notes and archive, from Substack's help center (Settings → Exports zip, Subscribers CSV with all or visible columns, no full names exported) plus verified browser extensions for Markdown, EPUB, bound PDFs and archive search (Substack Exporter, Substack PDF Downloader, Substack Press, Substack Archive Search)",
+             f"- [Substack podcast, audio & voice-to-text guide]({SITE_URL}/guides/substack-podcast-audio-guide/): native Substack podcasts and voiceovers, recording and audio cleanup (Riverside, Descript, Audacity, Auphonic, Adobe Podcast), clips and transcripts, and voice-to-text drafting (Wispr Flow, Superwhisper)",
              f"- [Substack Notes schedulers compared]({SITE_URL}/substack-notes-schedulers/): Substack's free built-in Notes scheduler vs every third-party scheduler in the directory, with prices, batch limits, how each one publishes, and which ones have a free plan (Buffer, Typefully, StackBuddy, Substack Autopilot)",
              f"- [All Substack tool comparisons]({SITE_URL}/compare/): index of every head-to-head page",
              *[f"- [{x['title']}]({SITE_URL}/compare/{x['slug']}/): {x['short']}" for x in COMPARISONS],
@@ -2631,7 +2701,7 @@ def main():
     for t in TOOLS: tool(t)
     for x in COMPARISONS: compare(x)
     compare_hub()
-    feature(); about(); guide(); free_tools(); schedulers(); seo_guide(); rec_guide(); notes_guide(); spon_guide(); img_guide(); paid_guide(); stats_guide(); chat_guide(); collab_guide(); backup_guide(); extras()
+    feature(); about(); guide(); free_tools(); schedulers(); seo_guide(); rec_guide(); notes_guide(); spon_guide(); img_guide(); paid_guide(); stats_guide(); chat_guide(); collab_guide(); backup_guide(); audio_guide(); extras()
     open(os.path.join(OUT, "CNAME"), "w").write(SITE_URL.split("://", 1)[1] + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     print(f"Built {len(pages)} pages into {OUT} (SITE_URL={SITE_URL})")
