@@ -54,7 +54,7 @@ COMPARISONS = [
     title="Substack Insights vs NoteStack: which Substack Notes analytics extension to use",
     h1="Substack Insights vs NoteStack for Substack analytics",
     desc="Substack Insights vs NoteStack compared for Substack writers: Notes and post analytics, pricing (both now have free analytics; paid tiers from $19.99/mo vs $8/mo), scheduling, AI features and what each does with your data.",
-    short="Both now have free analytics. We no longer recommend new installs of Substack Insights: its website has been down since Nov 24, 2026 and its domain registration has shown as expired since Nov 28 (still expired Dec 29, 2026, when the domain no longer resolved and was in a redemption period), although the extension remains in the Chrome Web Store. Pick NoteStack if Notes are your main growth channel: its free tier ranks every Note by the subscribers it brought, and Starter ($8/mo) adds the free/paid split and a scheduler.",
+    short="Both now have free analytics. We no longer recommend new installs of Substack Insights: its website has been down since Nov 24, 2026 and its domain registration has shown as expired since Nov 28 (still expired Dec 30, 2026, when the domain no longer resolved and was in a redemption period), although the extension remains in the Chrome Web Store. Pick NoteStack if Notes are your main growth channel: its free tier ranks every Note by the subscribers it brought, and Starter ($8/mo) adds the free/paid split and a scheduler.",
     rows=[
       ("What it is", "Chrome extension side panel: post and Notes analytics plus CSV export.", "Chrome extension side panel: Notes analytics, scheduler, competitor research (Spy Mode), media kit and AI tools."),
       ("Price", "Free for publications under 1,000 subscribers. Above that, its Chrome Web Store listing says Pro $19.99/month; its website said $9.99 one-time on Oct 31, has not loaded since Nov 24, and on Nov 28 showed a registrar page saying the domain registration has expired.", "Free tier with every install (Notes analytics and 11 free tools, no trial needed). Starter $8/mo or $60/yr (7-day free trial); Pro $12/mo or $99/yr."),
@@ -183,7 +183,7 @@ COMPARISONS = [
     title="PlotStack vs Substack Insights: which free Substack analytics extension to use",
     h1="PlotStack vs Substack Insights for Substack analytics",
     desc="PlotStack vs Substack Insights for Substack writers: two read-only Chrome extensions compared on price (free vs free under 1,000 subscribers, then a paid Pro plan), what they show, Notes stats, exports and how they handle your data.",
-    short="Both are read-only Chrome extensions that work from your logged-in Substack session and keep data in your browser. We no longer recommend new installs of Substack Insights because its website has been down since Nov 24, 2026 and its domain registration is still expired as of Dec 29, 2026, and the domain no longer resolves. Pick PlotStack for one detailed dashboard, including growth sources, retention and per-Note signups, at no cost, and don't mind a very new one-person tool that doesn't support custom domains yet.",
+    short="Both are read-only Chrome extensions that work from your logged-in Substack session and keep data in your browser. We no longer recommend new installs of Substack Insights because its website has been down since Nov 24, 2026 and its domain registration is still expired as of Dec 30, 2026, and the domain no longer resolves. Pick PlotStack for one detailed dashboard, including growth sources, retention and per-Note signups, at no cost, and don't mind a very new one-person tool that doesn't support custom domains yet.",
     rows=[
       ("Price", "Free. No paid tier or in-app purchases listed.", "Free for publications under 1,000 subscribers. Above that, its Chrome Web Store listing says Pro $19.99/month; its website said $9.99 one-time on Oct 31, has not loaded since Nov 24, and on Nov 28 showed a registrar page saying the domain registration has expired."),
       ("What it shows", "Subscribers, open rate, clicks, growth curve, acquisition and traffic sources with conversion, cohort retention, countries, per-post metrics and per-Note stats, plus written findings that compare you with your own previous 30 days.", "Top posts by likes, comments and restacks, top converting posts, best day and time to publish, post length and topics that resonate."),
@@ -196,7 +196,7 @@ COMPARISONS = [
       ("Check Substack's own stats first", "Substack's dashboard already shows your subscriber growth, each post's opens and signups, and per-Note stats (open a Note and click View stats). An extension is worth installing when you want those numbers side by side, over time, or exported, instead of clicking through one post or Note at a time."),
       ("Simple answers vs a full dashboard", "Substack Insights answers a few questions well: which posts land, which convert, and when to publish. PlotStack gathers almost everything Substack spreads across its stats, growth, posts and Notes screens into one place and writes short findings, such as a Note far above your usual or your main source of new readers. If you'd rather not dig through charts, the simpler tool is the better one."),
       ("What both have in common", "Neither asks for your password and neither posts anything. Both read your stats through the Substack session already open in Chrome, which is how most Substack analytics tools work because Substack has no public stats API. That also means either can break when Substack changes its site; your built-in dashboard is always the fallback."),
-      ("Our pick", "Pick PlotStack if your publication is on a substack.com address: it gives you Notes and conversion stats for free. We no longer recommend installing Substack Insights, because its website has been down since Nov 24, 2026 and its domain registration was still expired on Dec 29, 2026, when the domain no longer resolved. If you already use Substack Insights, don't pay for Pro ($19.99/month on its Chrome Web Store listing)."),
+      ("Our pick", "Pick PlotStack if your publication is on a substack.com address: it gives you Notes and conversion stats for free. We no longer recommend installing Substack Insights, because its website has been down since Nov 24, 2026 and its domain registration was still expired on Dec 30, 2026, when the domain no longer resolved. If you already use Substack Insights, don't pay for Pro ($19.99/month on its Chrome Web Store listing)."),
     ],
     sources=[
       ("PlotStack on the Chrome Web Store (features, limitations, version)", "https://chromewebstore.google.com/detail/plotstack-%E2%80%94-newsletter-an/odcgiilenioilmnaimbcaamocnmhhaib"),
@@ -509,7 +509,7 @@ COMPARISONS = [
       ("Descript pricing", "https://www.descript.com/pricing"),
       ("Google Docs Help: Type & edit with your voice", "https://support.google.com/docs/answer/4492226"),
     ]),
-  dict(slug="riverside-vs-descript-substack-podcast", a="riverside", b="descript", checked="2026-12-15",
+  dict(slug="riverside-vs-descript-substack-podcast", a="riverside", b="descript", checked="2026-12-30",
     title="Riverside vs Descript for a Substack podcast: recording remote guests, editing, and what each costs",
     h1="Riverside vs Descript for recording and editing a Substack podcast",
     desc="Riverside vs Descript for Substack podcasts and video interviews: no free plan vs a free plan with 2 recording hours, paid prices in USD ($24 vs $16 a month billed yearly), separate-track recording hours, and when Substack's free Recording Studio is enough.",
@@ -517,7 +517,7 @@ COMPARISONS = [
     rows=[
       ("Main job", "Recording remote interviews in studio quality, with each guest recorded locally on their own device; editing, clips and hosting built in.", "Editing audio and video by editing the transcript; its Rooms feature records remote guests straight into a project."),
       ("Free plan", "None. A 14-day free trial of any plan, card required, billed when the trial ends.", "Yes: 60 media minutes a month, 2 hours of remote recording, 720p export with a watermark."),
-      ("Paid price", "Pro $24/mo billed yearly ($288) or $29 monthly; Grow $34/mo yearly ($408) or $39 monthly.", "Hobbyist $16/mo billed yearly or $24 monthly; Creator $24/mo yearly or $35 monthly."),
+      ("Paid price", "Pro $24/mo billed yearly ($288) or $35 monthly; Grow $34/mo yearly ($408) or $45 monthly.", "Hobbyist $16/mo billed yearly or $24 monthly; Creator $24/mo yearly or $35 monthly."),
       ("Recording limits", "Pro: 15 hours of separate-track downloads a month; Grow: 20 hours.", "Remote recording: 5 hours a month on Hobbyist, 15 on Creator; up to 10 people in a room. Editing: 10 media hours a month on Hobbyist, 30 on Creator."),
       ("Export", "Up to 4K video and 48kHz audio, no watermark, on Pro.", "1080p on Hobbyist, 4K on Creator, watermark-free on paid plans."),
       ("Best at", "A weekly interview show where a guest's bad Wi-Fi shouldn't ruin the recording.", "Turning an hour of conversation into a tight episode, with filler words and long pauses removed."),
@@ -666,13 +666,13 @@ COMPARISONS = [
       ("Auphonic Pricing FAQ (2h free, 3-min minimum, credit rules)", "https://auphonic.com/help/web/pricing_faq.html"),
       ("Adobe Podcast", "https://podcast.adobe.com/"),
     ]),
-  dict(slug="subshack-vs-plotstack-substack-analytics", a="subshack", b="plotstack", checked="2026-12-18",
+  dict(slug="subshack-vs-plotstack-substack-analytics", a="subshack", b="plotstack", checked="2026-12-30",
     title="Subshack vs PlotStack for Substack analytics: local dashboard or profile audit and growth tools?",
     h1="Subshack vs PlotStack for Substack analytics",
     desc="Subshack vs PlotStack for Substack writers: free local-only Chrome dashboard vs Chrome/Firefox extension with a no-signup profile audit, Note format rankings and paid tiers ($19 and $49/mo).",
     short="Pick PlotStack if you want a completely free, local-only Chrome dashboard with no server, no account and clean CSV/PNG exports (for *.substack.com publications). Pick Subshack if you use Firefox, want a quick public profile audit out of 100 without signing up, or want Note format rankings and optional welcome-message campaigns alongside your stats.",
     rows=[
-      ("Price", "Free ($0: profile audit, Notes stats, audience and campaigns; 1 publication, 2 active campaigns, 3 custom segments); Growth $19/mo; Pro $49/mo. (Its FAQ still describes Subshack 1.0 as free.)", "Free. No paid tier or in-app purchases listed; maker says his newsletter tools will stay free."),
+      ("Price", "Free ($0: profile audit, Notes stats, audience and campaigns; 1 publication, 2 active campaigns, 3 custom segments); Growth $19/mo; Pro $49/mo. (As of Dec 30, 2026, Subshack says paid plans open soon and nothing is charged until then.)", "Free. No paid tier or in-app purchases listed; maker says his newsletter tools will stay free."),
       ("Browsers", "Chrome, Firefox, Edge, Brave and Arc.", "Chrome (and Chromium browsers via Chrome Web Store)."),
       ("Domain support", "Works on your logged-in Substack account and public profiles.", "Supports *.substack.com publications; custom domains are not supported yet."),
       ("What it measures", "Notes ranked by subscribers gained, subscribers per 1,000 impressions, opens and clicks as people counts, best Note formats vs your baseline, plus a 17-check public profile audit out of 100.", "Seven views (Overview, Audience, Growth, Notes, plus findings) pulling subscribers, open rate, clicks, acquisition sources, cohort retention and attributed signups into one dashboard."),
@@ -1142,6 +1142,39 @@ COMPARISONS = [
       ('NoStack on the Chrome Web Store (features and privacy; checked Dec 28, 2026)', 'https://chromewebstore.google.com/detail/nostack/akoofgheifegigjjajhbagjfnnfkhean'),
       ('Readwise pricing and plan features (checked Dec 28, 2026)', 'https://readwise.io/pricing'),
     ]),
+  {'slug': 'vocascript-vs-otter-ai-substack-transcription',
+ 'a': 'vocascript',
+ 'b': 'otter-ai',
+ 'checked': '2026-12-30',
+ 'also': ['descript', 'castmagic'],
+ 'title': 'VocaScript vs Otter.ai: transcribing Substack podcasts and interviews',
+ 'h1': 'VocaScript vs Otter.ai for transcribing Substack audio and interviews',
+ 'desc': 'VocaScript vs Otter.ai for Substack writers: free transcription limits, paid prices ($10/mo vs $16.99/mo on monthly billing), live recording, file uploads and exports.',
+ 'short': 'Pick VocaScript if you already have recordings to transcribe: its free plan includes 120 minutes a month, with up to 25 minutes per transcription, and Plus is $10/mo. Pick Otter.ai if you '
+          'want to transcribe interviews and calls live as they happen, especially on Zoom, Teams or Google Meet; its free plan allows only 3 file imports in total.',
+ 'rows': [('Price',
+           'Free; Plus $10/mo, Pro $25/mo, Max $100/mo on monthly billing, plus taxes.',
+           'Free Basic plan; Pro $16.99/mo monthly or $8.33/mo billed annually; Business and Enterprise plans for teams.'),
+          ('Free transcription', '120 minutes a month, up to 25 minutes per transcription and 15 transcriptions a day.', '300 minutes a month, up to 30 minutes per conversation.'),
+          ('Importing existing recordings',
+           'Upload audio or video, or paste a Substack post link; most Substack links need its browser extension.',
+           '3 file imports in total on Free; 10 a month on Pro.'),
+          ('Live transcription', 'Its Substack page describes transcribing uploaded files and links to published audio or video.', 'Live transcription, with Zoom, Microsoft Teams and Google Meet support.'),
+          ('First paid plan', 'Plus: 30 hours a month and up to 4 hours per transcription.', 'Pro: 1,200 in-app recording minutes a month and up to 90 minutes per meeting.'),
+          ('Free exports', 'Text only; other formats need a paid plan.', 'MP3 and TXT; Pro adds PDF, DOCX and SRT.')],
+ 'body': [('Transcribing files you already have',
+           'VocaScript suits writers who recorded an interview or podcast somewhere else and now want a written transcript to pull quotes from or adapt into a post. Its free plan renews every month, '
+           'so you can use it regularly for short recordings. For a full-length episode, the 25-minute free limit per transcription means continuing in another part or upgrading.'),
+          ('Transcribing a conversation as it happens',
+           'Otter.ai transcribes live and is built largely around meetings, which helps if your interviews happen over video calls. Its free plan still gives you 300 minutes a month, but the limit '
+           'of 3 file imports over the life of the account makes it a poor fit if most of your audio is already recorded.'),
+          ('From transcript to Substack post',
+           'Whichever you use, read the quotes you plan to publish against the audio and fix names and punctuation. A full transcript usually needs a lot of cutting before it works as a newsletter. '
+           'If you want an audio editor that lets you cut the recording by editing text, see our Otter.ai and Descript comparison.')],
+ 'sources': [('VocaScript pricing (checked Dec 30, 2026)', 'https://vocascript.com/pricing'),
+             ('VocaScript Substack transcriber (checked Dec 30, 2026)', 'https://vocascript.com/transcribe/substack'),
+             ('Otter.ai pricing (checked Dec 30, 2026)', 'https://otter.ai/pricing')]},
+
 ]
 
 data = json.load(open(os.path.join(ROOT, "data", "tools.json")))
@@ -2622,7 +2655,7 @@ def backup_guide():
 
 # ---------------- Extras ----------------
 AUDIO_SLUG = "/guides/substack-podcast-audio-guide/"
-AUDIO_TOOLS = ["riverside", "descript", "audacity", "auphonic", "adobe-podcast", "opusclip", "otter-ai", "elevenlabs", "wispr-flow", "superwhisper"]
+AUDIO_TOOLS = ["riverside", "descript", "audacity", "auphonic", "adobe-podcast", "opusclip", "otter-ai", "elevenlabs", "wispr-flow", "superwhisper", "vocascript", "castmagic"]
 
 def audio_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in AUDIO_TOOLS if s in BY)
@@ -2647,7 +2680,7 @@ def audio_guide():
 <li><strong>Free solo recording &amp; editing:</strong> {L("audacity")} is free, open-source desktop software that handles solo episodes and voiceovers with zero subscription cost.</li>
 <li><strong>One-click leveling and noise cleanup:</strong> {L("auphonic")} automatically levels loudness, trims hum, and exports podcast-ready MP3/AAC files (with 2 free hours a month); {L("adobe-podcast")} cleans up echoey room recordings quickly in the browser.</li>
 </ul>
-<p>Compare the main audio choices head to head: <a href="/compare/riverside-vs-descript-substack-podcast/">Riverside vs Descript</a> and <a href="/compare/auphonic-vs-adobe-podcast-substack/">Auphonic vs Adobe Podcast</a>.</p>
+<p>Compare the main audio choices head to head: <a href="/compare/riverside-vs-descript-substack-podcast/">Riverside vs Descript</a>, <a href="/compare/auphonic-vs-adobe-podcast-substack/">Auphonic vs Adobe Podcast</a> and <a href="/compare/vocascript-vs-otter-ai-substack-transcription/">VocaScript vs Otter.ai</a>.</p>
 
 <h2>3. Clips, transcripts &amp; AI narration</h2>
 <ul>
