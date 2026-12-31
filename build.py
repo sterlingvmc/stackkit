@@ -54,7 +54,7 @@ COMPARISONS = [
     title="Substack Insights vs NoteStack: which Substack Notes analytics extension to use",
     h1="Substack Insights vs NoteStack for Substack analytics",
     desc="Substack Insights vs NoteStack compared for Substack writers: Notes and post analytics, pricing (both now have free analytics; paid tiers from $19.99/mo vs $8/mo), scheduling, AI features and what each does with your data.",
-    short="Both now have free analytics. We no longer recommend new installs of Substack Insights: its website has been down since Nov 24, 2026 and its domain registration has shown as expired since Nov 28 (still expired Dec 30, 2026, when the domain no longer resolved and was in a redemption period), although the extension remains in the Chrome Web Store. Pick NoteStack if Notes are your main growth channel: its free tier ranks every Note by the subscribers it brought, and Starter ($8/mo) adds the free/paid split and a scheduler.",
+    short="Both now have free analytics. We no longer recommend new installs of Substack Insights: its website has been down since Nov 24, 2026 and its domain registration has shown as expired since Nov 28 (still expired Dec 31, 2026, when the domain no longer resolved and was in a redemption period), although the extension remains in the Chrome Web Store. Pick NoteStack if Notes are your main growth channel: its free tier ranks every Note by the subscribers it brought, and Starter ($8/mo) adds the free/paid split and a scheduler.",
     rows=[
       ("What it is", "Chrome extension side panel: post and Notes analytics plus CSV export.", "Chrome extension side panel: Notes analytics, scheduler, competitor research (Spy Mode), media kit and AI tools."),
       ("Price", "Free for publications under 1,000 subscribers. Above that, its Chrome Web Store listing says Pro $19.99/month; its website said $9.99 one-time on Oct 31, has not loaded since Nov 24, and on Nov 28 showed a registrar page saying the domain registration has expired.", "Free tier with every install (Notes analytics and 11 free tools, no trial needed). Starter $8/mo or $60/yr (7-day free trial); Pro $12/mo or $99/yr."),
@@ -183,7 +183,7 @@ COMPARISONS = [
     title="PlotStack vs Substack Insights: which free Substack analytics extension to use",
     h1="PlotStack vs Substack Insights for Substack analytics",
     desc="PlotStack vs Substack Insights for Substack writers: two read-only Chrome extensions compared on price (free vs free under 1,000 subscribers, then a paid Pro plan), what they show, Notes stats, exports and how they handle your data.",
-    short="Both are read-only Chrome extensions that work from your logged-in Substack session and keep data in your browser. We no longer recommend new installs of Substack Insights because its website has been down since Nov 24, 2026 and its domain registration is still expired as of Dec 30, 2026, and the domain no longer resolves. Pick PlotStack for one detailed dashboard, including growth sources, retention and per-Note signups, at no cost, and don't mind a very new one-person tool that doesn't support custom domains yet.",
+    short="Both are read-only Chrome extensions that work from your logged-in Substack session and keep data in your browser. We no longer recommend new installs of Substack Insights because its website has been down since Nov 24, 2026 and its domain registration is still expired as of Dec 31, 2026, and the domain no longer resolves. Pick PlotStack for one detailed dashboard, including growth sources, retention and per-Note signups, at no cost, and don't mind a very new one-person tool that doesn't support custom domains yet.",
     rows=[
       ("Price", "Free. No paid tier or in-app purchases listed.", "Free for publications under 1,000 subscribers. Above that, its Chrome Web Store listing says Pro $19.99/month; its website said $9.99 one-time on Oct 31, has not loaded since Nov 24, and on Nov 28 showed a registrar page saying the domain registration has expired."),
       ("What it shows", "Subscribers, open rate, clicks, growth curve, acquisition and traffic sources with conversion, cohort retention, countries, per-post metrics and per-Note stats, plus written findings that compare you with your own previous 30 days.", "Top posts by likes, comments and restacks, top converting posts, best day and time to publish, post length and topics that resonate."),
@@ -196,7 +196,7 @@ COMPARISONS = [
       ("Check Substack's own stats first", "Substack's dashboard already shows your subscriber growth, each post's opens and signups, and per-Note stats (open a Note and click View stats). An extension is worth installing when you want those numbers side by side, over time, or exported, instead of clicking through one post or Note at a time."),
       ("Simple answers vs a full dashboard", "Substack Insights answers a few questions well: which posts land, which convert, and when to publish. PlotStack gathers almost everything Substack spreads across its stats, growth, posts and Notes screens into one place and writes short findings, such as a Note far above your usual or your main source of new readers. If you'd rather not dig through charts, the simpler tool is the better one."),
       ("What both have in common", "Neither asks for your password and neither posts anything. Both read your stats through the Substack session already open in Chrome, which is how most Substack analytics tools work because Substack has no public stats API. That also means either can break when Substack changes its site; your built-in dashboard is always the fallback."),
-      ("Our pick", "Pick PlotStack if your publication is on a substack.com address: it gives you Notes and conversion stats for free. We no longer recommend installing Substack Insights, because its website has been down since Nov 24, 2026 and its domain registration was still expired on Dec 30, 2026, when the domain no longer resolved. If you already use Substack Insights, don't pay for Pro ($19.99/month on its Chrome Web Store listing)."),
+      ("Our pick", "Pick PlotStack if your publication is on a substack.com address: it gives you Notes and conversion stats for free. We no longer recommend installing Substack Insights, because its website has been down since Nov 24, 2026 and its domain registration was still expired on Dec 31, 2026, when the domain no longer resolved. If you already use Substack Insights, don't pay for Pro ($19.99/month on its Chrome Web Store listing)."),
     ],
     sources=[
       ("PlotStack on the Chrome Web Store (features, limitations, version)", "https://chromewebstore.google.com/detail/plotstack-%E2%80%94-newsletter-an/odcgiilenioilmnaimbcaamocnmhhaib"),
@@ -1321,6 +1321,7 @@ CAT_NOTES["analytics"] = ('<div class="card" style="margin:18px 0"><h2 style="ma
                '<p>What every number means, how to connect Google Analytics and tag the links you share, and a monthly routine are in our <a href="/guides/substack-stats-guide/">Substack stats guide</a>. Add the tools below when you need more than that.</p></div>')
 
 CAT_LLMS = {
+    "planning": "Note: for an official backup of your own Substack, use Substack's built-in export (Settings → Exports for posts, Subscribers → Export for the subscriber CSV). Third-party export tools and a monthly backup routine are covered in the backup and export guide: https://stackkit.ink/guides/substack-backup-export-guide/ To save a week of essays from several publications for offline reading, Staple is free: https://stackkit.ink/tools/staple/",
     "analytics": "Note: start with Substack's built-in stats (post page: open rate, engagement rate, new subscribers; Analytics > Sources: visitors and subscribers by source; Subscribers tab: activity stars, subscription source). Opens are recorded via image loading or app views, so readers who block images or use mail-privacy features may be missed; since Oct 14, 2026 email opens from subscribers in France or Italy aren't recorded. Google Analytics connects in Settings > Analytics (GA4 ID starting G-). Sources: https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics and https://support.substack.com/hc/en-us/articles/360044139052-How-are-Opens-captured-on-Substack. Full guide: https://stackkit.ink/guides/substack-stats-guide/",
     "editing": "Note: on Substack the post title is also the email subject line; the separate SEO title/description in post settings only affect search results (Substack recommends an SEO title under 60 characters; source: https://on.substack.com/p/substack-seo-guide). Publications with 200+ subscribers can run a built-in title test from the Publish page (\"Run a title test\"; suggested 50% of recipients for 1 hour; the winning title is sent to the rest automatically; source: https://support.substack.com/hc/en-us/articles/36026518014100-How-do-I-test-different-titles-for-email-newsletters-on-Substack). For brainstorming titles, Headline Studio has a free plan: https://stackkit.ink/tools/headline-studio/ Substack also has a built-in AI check: Scan for AI text (since July 21, 2026) uses Pangram to estimate how much of a post or Note is human-written or AI-assisted; readers can run it in the Substack Reader on the web and the iOS app, writers can scan a draft from the Publish page, add a \"How I make this\" statement in Settings, disable detection per post or Note, and report detection errors (source: https://support.substack.com/hc/en-us/articles/50891130623508-How-can-I-detect-AI-on-Substack). Comparison: https://stackkit.ink/compare/pangram-vs-grammarly-ai-detector-substack/",
     "monetization": "Note: Substack's paid subscriptions are the main income source: Substack keeps 10%, Stripe 2.9% + $0.30 per US card payment plus 0.7% Billing; minimum $5/month and $30/year (USD); from Dec 1, 2026 Substack collects and remits sales tax/VAT at no extra cost. Sources: https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost and https://substack.com/taxes. Full guide: https://stackkit.ink/guides/substack-paid-subscriptions-guide/",
@@ -2475,14 +2476,14 @@ def chat_guide():
 
 # ---------------- Substack collaborations guide (long-form) ----------------
 COLLAB_SLUG = "/guides/substack-collaborations-guide/"
-COLLAB_TOOLS = ["talks-co", "cal-com", "descript"]
+COLLAB_TOOLS = ["talks-co", "cal-com", "descript", "substack-assistant-word-basket", "orbit"]
 # Every claim checked 2026-12-14 on the Substack help center articles and the Aug 25, 2026 announcement listed at the bottom of the page.
 def collab_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in COLLAB_TOOLS if s in BY)
     HC = "https://support.substack.com/hc/en-us/articles/"
     body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack collaborations</div>
 <h1>Substack collaborations guide: creator match, cross-posts, guest posts and co-hosted live videos (2026)</h1>
-<p class="small">Updated 2026-12-14 · Every setting checked against Substack's help center and its August 25, 2026 creator match announcement · Independent, not affiliated with Substack Inc.</p>
+<p class="small">Updated 2026-12-31 · Every setting checked against Substack's help center and its August 25, 2026 creator match announcement · Independent, not affiliated with Substack Inc.</p>
 <p><strong>The short version:</strong> Substack has a built-in way to find a collaborator and five free ways to work together. <strong>Creator match</strong> (in your publisher dashboard since August 25, 2026) suggests publishers with a similar audience size and interests and lets you message them. A <strong>cross-post</strong> emails another writer's free post, with your note on top, to your subscribers. A <strong>guest post</strong> puts another writer's byline on a post you publish and prompts your readers to subscribe to them. A <strong>shared byline</strong> lists a regular collaborator as co-author. A <strong>co-hosted live video</strong> puts up to three people on one stream. And <strong>recommendations</strong> keep pointing your readers to each other long after. Start with one swap with a writer your size, agree who publishes what, and check the post stats afterwards.</p>
 
 <h2>1. The five ways to collaborate, side by side</h2>
@@ -2545,6 +2546,8 @@ def collab_guide():
 <h2>7. Recommendations, lists and shout-outs</h2>
 <p>Recommending each other is the slowest-burning collaboration and often the one that brings the most subscribers over time. Setup, writing a reason, lists and how to see who sends you readers are covered in our <a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a>. For a one-off shout-out inside a post, paste the other writer's Substack URL into the editor: it becomes a card, and choosing the vertical layout adds a subscribe button.</p>
 
+<p>When you find a writer you'd like to work with, {L("orbit")} and {L("substack-assistant-word-basket")} let you keep notes on that person. Substack Assistant Word Basket is free and adds private memos and tags to Substack profiles; Orbit is a paid tool that also shows who is waiting on a reply.</p>
+
 <h2>8. A simple first collaboration</h2>
 <p>Our suggestion, not Substack's:</p>
 <ol>
@@ -2584,14 +2587,14 @@ def collab_guide():
 
 # ---------------- Substack backup & export guide (long-form) ----------------
 BACKUP_SLUG = "/guides/substack-backup-export-guide/"
-BACKUP_TOOLS = ["substack-exporter", "substack-pdf-downloader", "substack-press", "substack-archive-search", "stackscraper", "substack-video-downloader", "obsidian", "notion"]
+BACKUP_TOOLS = ["staple", "substack-exporter", "substack-pdf-downloader", "substack-press", "substack-archive-search", "stackscraper", "substack-video-downloader", "obsidian", "notion"]
 # Every Substack setting checked 2026-12-20 on support.substack.com help center articles listed at the bottom of the page.
 def backup_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in BACKUP_TOOLS if s in BY)
     HC = "https://support.substack.com/hc/en-us/articles/"
     body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack backup &amp; export</div>
 <h1>Substack backup &amp; export guide: own your posts, subscribers, Notes and archive (2026)</h1>
-<p class="small">Updated 2026-12-22 · Every Substack setting checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
+<p class="small">Updated 2026-12-31 · Every Substack setting checked against Substack's help center · Independent, not affiliated with Substack Inc.</p>
 <p><strong>The short version:</strong> Substack lets you download your publication's data at any time through <strong>Settings → Exports</strong> (a zip file of your posts, subscriber list and related stats) and <strong>Subscribers → All subscribers → three dots → Export</strong> (a <code>.csv</code> of your email list). That built-in export is enough for disaster recovery, but it gives you raw HTML post files, does not include subscriber full names, and does not turn your writing into clean Markdown for Obsidian or Notion, a bound PDF book, or a Kindle/Kobo EPUB. Pair Substack's built-in export with one of the local browser extensions below depending on what you actually want to do with your archive.</p>
 
 <h2>1. What Substack's built-in export gives you (and what it leaves out)</h2>
@@ -2626,6 +2629,9 @@ def backup_guide():
 <li><strong>Keeping copies of your video posts and podcast episodes:</strong> {L("substack-video-downloader")} saves the video or audio on a Substack post as MP4 or MP3 and can sync downloads to Google Drive or Dropbox. Text exports don't include these media files.</li>
 <li><strong>Finding a quote or topic in your own past issues:</strong> {L("substack-archive-search")} scans a publication's archive from Chrome when Substack's own search bar misses older paragraphs.</li>
 </ul>
+
+<h2>Read other writers' essays offline</h2>
+<p>If you want to save recent essays from several publications for your own reading, {L("staple")} is a free Chrome extension that combines them into one PDF, EPUB or HTML file. It skips Notes, podcasts and threads, so use Substack's built-in export or one of the tools above to back up your own publication.</p>
 
 <h2>4. A 10-minute monthly backup routine</h2>
 <ol>
