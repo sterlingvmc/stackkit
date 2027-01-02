@@ -54,7 +54,7 @@ COMPARISONS = [
     title="Substack Insights vs NoteStack: which Substack Notes analytics extension to use",
     h1="Substack Insights vs NoteStack for Substack analytics",
     desc="Substack Insights vs NoteStack compared for Substack writers: Notes and post analytics, pricing (both now have free analytics; paid tiers from $19.99/mo vs $8/mo), scheduling, AI features and what each does with your data.",
-    short="Both now have free analytics. We no longer recommend new installs of Substack Insights: its website has been down since Nov 24, 2026 and its domain registration has shown as expired since Nov 28 (still expired Jan 1, 2027, when the domain no longer resolved and was in a redemption period), although the extension remains in the Chrome Web Store. Pick NoteStack if Notes are your main growth channel: its free tier ranks every Note by the subscribers it brought, and Starter ($8/mo) adds the free/paid split and a scheduler.",
+    short="Both now have free analytics. We no longer recommend new installs of Substack Insights: its website has been down since Nov 24, 2026 and its domain registration has shown as expired since Nov 28 (still expired Jan 2, 2027, when the domain no longer resolved and was in a redemption period), although the extension remains in the Chrome Web Store. Pick NoteStack if Notes are your main growth channel: its free tier ranks every Note by the subscribers it brought, and Starter ($8/mo) adds the free/paid split and a scheduler.",
     rows=[
       ("What it is", "Chrome extension side panel: post and Notes analytics plus CSV export.", "Chrome extension side panel: Notes analytics, scheduler, competitor research (Spy Mode), media kit and AI tools."),
       ("Price", "Free for publications under 1,000 subscribers. Above that, its Chrome Web Store listing says Pro $19.99/month; its website said $9.99 one-time on Oct 31, has not loaded since Nov 24, and on Nov 28 showed a registrar page saying the domain registration has expired.", "Free tier with every install (Notes analytics and 11 free tools, no trial needed). Starter $8/mo or $60/yr (7-day free trial); Pro $12/mo or $99/yr."),
@@ -183,7 +183,7 @@ COMPARISONS = [
     title="PlotStack vs Substack Insights: which free Substack analytics extension to use",
     h1="PlotStack vs Substack Insights for Substack analytics",
     desc="PlotStack vs Substack Insights for Substack writers: two read-only Chrome extensions compared on price (free vs free under 1,000 subscribers, then a paid Pro plan), what they show, Notes stats, exports and how they handle your data.",
-    short="Both are read-only Chrome extensions that work from your logged-in Substack session and keep data in your browser. We no longer recommend new installs of Substack Insights because its website has been down since Nov 24, 2026 and its domain registration is still expired as of Jan 1, 2027, and the domain no longer resolves. Pick PlotStack for one detailed dashboard, including growth sources, retention and per-Note signups, at no cost, and don't mind a very new one-person tool that doesn't support custom domains yet.",
+    short="Both are read-only Chrome extensions that work from your logged-in Substack session and keep data in your browser. We no longer recommend new installs of Substack Insights because its website has been down since Nov 24, 2026 and its domain registration is still expired as of Jan 2, 2027, and the domain no longer resolves. Pick PlotStack for one detailed dashboard, including growth sources, retention and per-Note signups, at no cost, and don't mind a very new one-person tool that doesn't support custom domains yet.",
     rows=[
       ("Price", "Free. No paid tier or in-app purchases listed.", "Free for publications under 1,000 subscribers. Above that, its Chrome Web Store listing says Pro $19.99/month; its website said $9.99 one-time on Oct 31, has not loaded since Nov 24, and on Nov 28 showed a registrar page saying the domain registration has expired."),
       ("What it shows", "Subscribers, open rate, clicks, growth curve, acquisition and traffic sources with conversion, cohort retention, countries, per-post metrics and per-Note stats, plus written findings that compare you with your own previous 30 days.", "Top posts by likes, comments and restacks, top converting posts, best day and time to publish, post length and topics that resonate."),
@@ -196,7 +196,7 @@ COMPARISONS = [
       ("Check Substack's own stats first", "Substack's dashboard already shows your subscriber growth, each post's opens and signups, and per-Note stats (open a Note and click View stats). An extension is worth installing when you want those numbers side by side, over time, or exported, instead of clicking through one post or Note at a time."),
       ("Simple answers vs a full dashboard", "Substack Insights answers a few questions well: which posts land, which convert, and when to publish. PlotStack gathers almost everything Substack spreads across its stats, growth, posts and Notes screens into one place and writes short findings, such as a Note far above your usual or your main source of new readers. If you'd rather not dig through charts, the simpler tool is the better one."),
       ("What both have in common", "Neither asks for your password and neither posts anything. Both read your stats through the Substack session already open in Chrome, which is how most Substack analytics tools work because Substack has no public stats API. That also means either can break when Substack changes its site; your built-in dashboard is always the fallback."),
-      ("Our pick", "Pick PlotStack if your publication is on a substack.com address: it gives you Notes and conversion stats for free. We no longer recommend installing Substack Insights, because its website has been down since Nov 24, 2026 and its domain registration was still expired on Jan 1, 2027, when the domain no longer resolved. If you already use Substack Insights, don't pay for Pro ($19.99/month on its Chrome Web Store listing)."),
+      ("Our pick", "Pick PlotStack if your publication is on a substack.com address: it gives you Notes and conversion stats for free. We no longer recommend installing Substack Insights, because its website has been down since Nov 24, 2026 and its domain registration was still expired on Jan 2, 2027, when the domain no longer resolved. If you already use Substack Insights, don't pay for Pro ($19.99/month on its Chrome Web Store listing)."),
     ],
     sources=[
       ("PlotStack on the Chrome Web Store (features, limitations, version)", "https://chromewebstore.google.com/detail/plotstack-%E2%80%94-newsletter-an/odcgiilenioilmnaimbcaamocnmhhaib"),
@@ -1228,7 +1228,7 @@ def layout(path, title, desc, body, jsonld=None, js=False, current=None):
 <main id="main">{TOPCTA if (path == "/" or path.startswith("/tools/") or path.startswith("/compare/")) else ""}{body}</main>
 <footer class="site"><div class="wrap cols">
 <div><strong>{BRAND}</strong><br>{e(TAGLINE)}.<br>Independent. Not affiliated with, sponsored by, or endorsed by Substack Inc.</div>
-<div><a href="/">Directory</a><br><a href="/guides/{GUIDE_SLUG}/">Best tools to grow your Substack in 2026</a><br><a href="/free-substack-tools/">Free tools for Substack writers</a><br><a href="/substack-notes-schedulers/">Substack Notes schedulers compared</a><br><a href="/guides/substack-seo-guide/">Substack SEO guide</a><br><a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a><br><a href="/guides/substack-notes-guide/">Substack Notes guide</a><br><a href="/guides/substack-sponsorships-guide/">Substack sponsorships guide</a><br><a href="/guides/substack-images-guide/">Substack images guide</a><br><a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a><br><a href="/guides/substack-stats-guide/">Substack stats guide</a><br><a href="/guides/substack-chat-guide/">Substack Chat guide</a><br><a href="/guides/substack-collaborations-guide/">Substack collaborations guide</a><br><a href="/guides/substack-backup-export-guide/">Substack backup &amp; export guide</a><br><a href="/guides/substack-podcast-audio-guide/">Substack podcast, audio &amp; voice-to-text guide</a><br>{''.join(f'<a href="/compare/{c["slug"]}/">{e(BY[c["a"]]["name"])} vs {e(BY[c["b"]]["name"])}</a><br>' for c in COMPARISONS)}<a href="/compare/">All comparisons</a><br><a href="/feature/">Feature your tool</a><br><a href="/about/">About &amp; disclosures</a></div>
+<div><a href="/">Directory</a><br><a href="/guides/{GUIDE_SLUG}/">Best tools to grow your Substack in 2026</a><br><a href="/free-substack-tools/">Free tools for Substack writers</a><br><a href="/substack-notes-schedulers/">Substack Notes schedulers compared</a><br><a href="/guides/substack-seo-guide/">Substack SEO guide</a><br><a href="/guides/substack-recommendations-guide/">Substack recommendations &amp; lists guide</a><br><a href="/guides/substack-notes-guide/">Substack Notes guide</a><br><a href="/guides/substack-sponsorships-guide/">Substack sponsorships guide</a><br><a href="/guides/substack-images-guide/">Substack images guide</a><br><a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a><br><a href="/guides/substack-stats-guide/">Substack stats guide</a><br><a href="/guides/substack-chat-guide/">Substack Chat guide</a><br><a href="/guides/substack-collaborations-guide/">Substack collaborations guide</a><br><a href="/guides/substack-backup-export-guide/">Substack backup &amp; export guide</a><br><a href="/guides/substack-podcast-audio-guide/">Substack podcast, audio &amp; voice-to-text guide</a><br><a href="/guides/substack-welcome-guide/">Substack welcome email guide</a><br>{''.join(f'<a href="/compare/{c["slug"]}/">{e(BY[c["a"]]["name"])} vs {e(BY[c["b"]]["name"])}</a><br>' for c in COMPARISONS)}<a href="/compare/">All comparisons</a><br><a href="/feature/">Feature your tool</a><br><a href="/about/">About &amp; disclosures</a></div>
 <div>Some links may be affiliate links; it never changes our verdicts.<br>Data last updated {e(data['generated'])}.<br><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap</a></div>
 </div></footer>
 {'<script src="/assets/app.js" defer></script>' if js else '<script src="/assets/app.js" defer></script>'}
@@ -1284,7 +1284,7 @@ def home():
 <div class="grid" id="grid">{grid}</div><p class="empty" id="empty">No tools match. Try a broader search.</p></div>
 <section class="block"><div class="wrap"><h2>Browse by use case</h2><p class="sub">Every category page lists tools with pricing and verdicts.</p><div class="cats">{cats}</div></div></section>
 <section class="block"><div class="wrap"><h2>New here? Start with the guide</h2><p class="sub">Our long-form guide picks the tools that matter at each stage, from $0 to a full paid-newsletter stack.</p>
-<a class="btn" href="/guides/{GUIDE_SLUG}/">Read: Best tools to grow your Substack in 2026 →</a> <a class="btn" href="/free-substack-tools/">Or start with the free tools →</a> <a class="btn" href="/guides/substack-seo-guide/">Get found on Google: Substack SEO guide →</a> <a class="btn" href="/guides/substack-recommendations-guide/">Grow with recommendations and lists →</a> <a class="btn" href="/guides/substack-notes-guide/">Grow on Substack Notes →</a> <a class="btn" href="/guides/substack-sponsorships-guide/">Land your first sponsor →</a> <a class="btn" href="/guides/substack-images-guide/">Get your Substack images right →</a> <a class="btn" href="/guides/substack-paid-subscriptions-guide/">Turn on paid subscriptions →</a> <a class="btn" href="/guides/substack-stats-guide/">Read your Substack stats →</a> <a class="btn" href="/guides/substack-chat-guide/">Run a subscriber chat →</a> <a class="btn" href="/guides/substack-collaborations-guide/">Collaborate with other writers →</a> <a class="btn" href="/guides/substack-backup-export-guide/">Back up &amp; export your Substack →</a></div></section>
+<a class="btn" href="/guides/{GUIDE_SLUG}/">Read: Best tools to grow your Substack in 2026 →</a> <a class="btn" href="/free-substack-tools/">Or start with the free tools →</a> <a class="btn" href="/guides/substack-seo-guide/">Get found on Google: Substack SEO guide →</a> <a class="btn" href="/guides/substack-recommendations-guide/">Grow with recommendations and lists →</a> <a class="btn" href="/guides/substack-notes-guide/">Grow on Substack Notes →</a> <a class="btn" href="/guides/substack-sponsorships-guide/">Land your first sponsor →</a> <a class="btn" href="/guides/substack-images-guide/">Get your Substack images right →</a> <a class="btn" href="/guides/substack-paid-subscriptions-guide/">Turn on paid subscriptions →</a> <a class="btn" href="/guides/substack-stats-guide/">Read your Substack stats →</a> <a class="btn" href="/guides/substack-chat-guide/">Run a subscriber chat →</a> <a class="btn" href="/guides/substack-collaborations-guide/">Collaborate with other writers →</a> <a class="btn" href="/guides/substack-backup-export-guide/">Back up &amp; export your Substack →</a> <a class="btn" href="/guides/substack-podcast-audio-guide/">Start a podcast or add audio →</a> <a class="btn" href="/guides/substack-welcome-guide/">Welcome new subscribers →</a></div></section>
 {SIGNUP}"""
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE_URL + "/", "description": TAGLINE,
           "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/?q={search_term_string}", "query-input": "required name=search_term_string"}}
@@ -1300,7 +1300,7 @@ CAT_NOTES = {
                'Changes don\'t show in the Substack app, which keeps its own layout. '
                '<a href="https://on.substack.com/p/your-substack-now-with-more-ways" target="_blank" rel="noopener">Substack\'s announcement ↗</a></p>'
                '<p>So use the built-in editor for your site\'s look, and the tools below for what it doesn\'t make: header and preview images, social cards and logos. '
-               'Sizes and a side-by-side are in <a href="/compare/canva-vs-kittl-substack-images/">Canva vs Kittl for Substack images</a>.</p>'
+               'Sizes and a side-by-side are in <a href="/compare/canva-vs-kittl-substack-images/">Canva vs Kittl for Substack images</a>.</p><p>For the first page new visitors see and the first email they receive, read our <a href="/guides/substack-welcome-guide/">Substack welcome email and welcome page guide</a>.</p>'
                '<p>Before you upload, shrink big exports and screenshots with <a href="/tools/squoosh/">Squoosh</a> (free, runs in your browser) so posts load faster on phones. Every recommended size, thumbnail cropping and alt text are in our <a href="/guides/substack-images-guide/">Substack images guide</a>.</p></div>'),
     "editing": ('<div class="card" style="margin:18px 0"><h2 style="margin-top:0">Your post title is your email subject line</h2>'
                '<p>On Substack, the title you type in the editor is what lands in the inbox. The separate SEO title and SEO description in post settings only affect search results: Substack says they don\'t change how the post appears in email, in the app or on your site, and recommends keeping the SEO title under 60 characters. '
@@ -1321,15 +1321,14 @@ CAT_NOTES["analytics"] = ('<div class="card" style="margin:18px 0"><h2 style="ma
                '<a href="https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics" target="_blank" rel="noopener">Substack Help: metrics ↗</a></p>'
                '<p>What every number means, how to connect Google Analytics and tag the links you share, and a monthly routine are in our <a href="/guides/substack-stats-guide/">Substack stats guide</a>. Add the tools below when you need more than that.</p></div>')
 
-CAT_LLMS = {
-    "growth": "Note: Substack's free built-in Notes scheduler is compared with third-party tools at https://stackkit.ink/substack-notes-schedulers/. StackSignal (from $14/mo) combines Substack, LinkedIn and Instagram stats with Notes scheduling and optional welcome DMs for new subscribers: https://stackkit.ink/tools/stacksignal/",
-    "embeds": "Note: to add a custom Substack signup form to your own website, Substack Signup Kit is free and requires editing HTML and CSS; Supascribe is a no-code option with forms, popups and landing pages. Comparison: https://stackkit.ink/compare/substack-signup-kit-vs-supascribe/",
-    "planning": "Note: for an official backup of your own Substack, use Substack's built-in export (Settings → Exports for posts, Subscribers → Export for the subscriber CSV). Third-party export tools and a monthly backup routine are covered in the backup and export guide: https://stackkit.ink/guides/substack-backup-export-guide/ To save a week of essays from several publications for offline reading, Staple is free: https://stackkit.ink/tools/staple/",
-    "analytics": "Note: start with Substack's built-in stats (post page: open rate, engagement rate, new subscribers; Analytics > Sources: visitors and subscribers by source; Subscribers tab: activity stars, subscription source). Opens are recorded via image loading or app views, so readers who block images or use mail-privacy features may be missed; since Oct 14, 2026 email opens from subscribers in France or Italy aren't recorded. Google Analytics connects in Settings > Analytics (GA4 ID starting G-). Sources: https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics and https://support.substack.com/hc/en-us/articles/360044139052-How-are-Opens-captured-on-Substack. Full guide: https://stackkit.ink/guides/substack-stats-guide/",
-    "editing": "Note: on Substack the post title is also the email subject line; the separate SEO title/description in post settings only affect search results (Substack recommends an SEO title under 60 characters; source: https://on.substack.com/p/substack-seo-guide). Publications with 200+ subscribers can run a built-in title test from the Publish page (\"Run a title test\"; suggested 50% of recipients for 1 hour; the winning title is sent to the rest automatically; source: https://support.substack.com/hc/en-us/articles/36026518014100-How-do-I-test-different-titles-for-email-newsletters-on-Substack). For brainstorming titles, Headline Studio has a free plan: https://stackkit.ink/tools/headline-studio/ Substack also has a built-in AI check: Scan for AI text (since July 21, 2026) uses Pangram to estimate how much of a post or Note is human-written or AI-assisted; readers can run it in the Substack Reader on the web and the iOS app, writers can scan a draft from the Publish page, add a \"How I make this\" statement in Settings, disable detection per post or Note, and report detection errors (source: https://support.substack.com/hc/en-us/articles/50891130623508-How-can-I-detect-AI-on-Substack). Comparison: https://stackkit.ink/compare/pangram-vs-grammarly-ai-detector-substack/",
-    "monetization": "Note: Substack's paid subscriptions are the main income source: Substack keeps 10%, Stripe 2.9% + $0.30 per US card payment plus 0.7% Billing; minimum $5/month and $30/year (USD); from Dec 1, 2026 Substack collects and remits sales tax/VAT at no extra cost. Sources: https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost and https://substack.com/taxes. Full guide: https://stackkit.ink/guides/substack-paid-subscriptions-guide/",
-    "design": "Note: since Nov 12, 2026 Substack has a built-in website editor (seven themes; Mini-Editor and Full Editor for layouts, colors, fonts, header, hero, footer and logo on Home, Welcome and Post pages; not shown in the Substack app). Use it for your site's look and the tools below for images. Source: https://on.substack.com/p/your-substack-now-with-more-ways. Before uploading, compress large images with Squoosh (free, in-browser): https://stackkit.ink/tools/squoosh/. Image sizes, thumbnail cropping, free photo licenses and alt text: https://stackkit.ink/guides/substack-images-guide/",
-}
+CAT_LLMS = {'growth': "Note: Substack's free built-in Notes scheduler is compared with third-party tools at https://stackkit.ink/substack-notes-schedulers/. StackSignal (from $14/mo) combines Substack, LinkedIn and Instagram stats with Notes scheduling and optional welcome DMs for new subscribers: https://stackkit.ink/tools/stacksignal/",
+ 'embeds': 'Note: to add a custom Substack signup form to your own website, Substack Signup Kit is free and requires editing HTML and CSS; Supascribe is a no-code option with forms, popups and landing pages. Comparison: https://stackkit.ink/compare/substack-signup-kit-vs-supascribe/',
+ 'planning': "Note: for an official backup of your own Substack, use Substack's built-in export (Settings → Exports for posts, Subscribers → Export for the subscriber CSV). Third-party export tools and a monthly backup routine are covered in the backup and export guide: https://stackkit.ink/guides/substack-backup-export-guide/ To save a week of essays from several publications for offline reading, Staple is free: https://stackkit.ink/tools/staple/",
+ 'analytics': "Note: start with Substack's built-in stats (post page: open rate, engagement rate, new subscribers; Analytics > Sources: visitors and subscribers by source; Subscribers tab: activity stars, subscription source). Opens are recorded via image loading or app views, so readers who block images or use mail-privacy features may be missed; since Oct 14, 2026 email opens from subscribers in France or Italy aren't recorded. Google Analytics connects in Settings > Analytics (GA4 ID starting G-). Sources: https://support.substack.com/hc/en-us/articles/5320347155860-A-guide-to-Substack-metrics and https://support.substack.com/hc/en-us/articles/360044139052-How-are-Opens-captured-on-Substack. Full guide: https://stackkit.ink/guides/substack-stats-guide/",
+ 'editing': 'Note: on Substack the post title is also the email subject line; the separate SEO title/description in post settings only affect search results (Substack recommends an SEO title under 60 characters; source: https://on.substack.com/p/substack-seo-guide). Publications with 200+ subscribers can run a built-in title test from the Publish page ("Run a title test"; suggested 50% of recipients for 1 hour; the winning title is sent to the rest automatically; source: https://support.substack.com/hc/en-us/articles/36026518014100-How-do-I-test-different-titles-for-email-newsletters-on-Substack). For brainstorming titles, Headline Studio has a free plan: https://stackkit.ink/tools/headline-studio/ Substack also has a built-in AI check: Scan for AI text (since July 21, 2026) uses Pangram to estimate how much of a post or Note is human-written or AI-assisted; readers can run it in the Substack Reader on the web and the iOS app, writers can scan a draft from the Publish page, add a '
+            '"How I make this" statement in Settings, disable detection per post or Note, and report detection errors (source: https://support.substack.com/hc/en-us/articles/50891130623508-How-can-I-detect-AI-on-Substack). Comparison: https://stackkit.ink/compare/pangram-vs-grammarly-ai-detector-substack/ Long posts can get a clickable table of contents from Substack ToC: https://stackkit.ink/tools/substack-toc/',
+ 'monetization': "Note: Substack's paid subscriptions are the main income source: Substack keeps 10%, Stripe 2.9% + $0.30 per US card payment plus 0.7% Billing; minimum $5/month and $30/year (USD); from Dec 1, 2026 Substack collects and remits sales tax/VAT at no extra cost. Sources: https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost and https://substack.com/taxes. Full guide: https://stackkit.ink/guides/substack-paid-subscriptions-guide/",
+ 'design': "Note: since Nov 12, 2026 Substack has a built-in website editor (seven themes; Mini-Editor and Full Editor for layouts, colors, fonts, header, hero, footer and logo on Home, Welcome and Post pages; not shown in the Substack app). Use it for your site's look and the tools below for images. Source: https://on.substack.com/p/your-substack-now-with-more-ways. Before uploading, compress large images with Squoosh (free, in-browser): https://stackkit.ink/tools/squoosh/. Image sizes, thumbnail cropping, free photo licenses and alt text: https://stackkit.ink/guides/substack-images-guide/ For free quote cards from Substack Notes, try Navid.me Post Image Generator: https://stackkit.ink/tools/navid-me-post-image-generator/ Welcome page and welcome email guide: https://stackkit.ink/guides/substack-welcome-guide/"}
 
 def category(c):
     ts = BYCAT[c["slug"]]
@@ -1382,6 +1381,7 @@ def tool(t):
 {f'<p><a href="/guides/substack-collaborations-guide/">Where {e(t["name"])} fits in our Substack collaborations guide →</a></p>' if t["slug"] in COLLAB_TOOLS else ''}
 {f'<p><a href="/guides/substack-backup-export-guide/">Where {e(t["name"])} fits in our Substack backup &amp; export guide →</a></p>' if t["slug"] in BACKUP_TOOLS else ''}
 {f'<p><a href="/guides/substack-podcast-audio-guide/">Where {e(t["name"])} fits in our Substack podcast, audio &amp; voice-to-text guide →</a></p>' if t["slug"] in AUDIO_TOOLS else ''}
+{f'<p><a href="/guides/substack-welcome-guide/">Where {e(t["name"])} fits in our Substack welcome email guide →</a></p>' if t["slug"] in WELCOME_TOOLS else ''}
 {f'<p><a href="/guides/{GUIDE_SLUG}/">See where {e(t["name"])} fits in our 2026 growth guide →</a></p>' if t['slug'] in GUIDE_TOOLS else f'<p><a href="/guides/{GUIDE_SLUG}/">Read our 2026 growth guide →</a></p>'}</div>"""
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": t["name"], "url": t["url"], "applicationCategory": "BusinessApplication",
           "description": t["best_for"], "review": {"@type": "Review", "author": {"@type": "Organization", "name": BRAND}, "reviewBody": t["verdict"]}}
@@ -1593,7 +1593,7 @@ def schedulers():
 
 # ---------------- Substack SEO guide (long-form) ----------------
 SEO_SLUG = "/guides/substack-seo-guide/"
-SEO_TOOLS = ["substack-signup-kit", "supascribe", "google-search-console", "google-analytics", "google-trends", "answerthepublic", "plausible", "subshack", "chatgpt", "claude", "perplexity"]
+SEO_TOOLS = ["substack-signup-kit", "supascribe", "google-search-console", "google-analytics", "google-trends", "answerthepublic", "plausible", "subshack", "chatgpt", "claude", "perplexity", 'substack-toc']
 # Every claim checked 2026-10-25 on the sources listed at the bottom of the page.
 def seo_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in SEO_TOOLS if s in BY)
@@ -1632,6 +1632,8 @@ def seo_guide():
 
 <h2>3. Link your own posts together</h2>
 <p>You can't touch the technical settings a web developer would on Substack, so links between your own posts are one of the few levers you control. When you publish something new, add a sentence and a link to it from your most-visited related post. It helps readers and gives the new page a path for search engines to find it.</p>
+
+<p>For long posts with several sections, {L('substack-toc')} inserts a clickable table of contents into the Substack editor. It hasn't been updated since January 2026, so test the links after publishing.</p>
 
 <h2>4. Get links from outside Substack</h2>
 <p>Substack calls inbound links (links to your publication from other sites) the best way to improve your search ranking. The simple ones:</p>
@@ -2019,7 +2021,7 @@ def spon_guide():
 
 # ---------------- Substack images guide (long-form) ----------------
 IMG_SLUG = "/guides/substack-images-guide/"
-IMG_TOOLS = ["canva", "kittl", "figma", "coolors", "unsplash", "pexels", "squoosh", "excalidraw", "napkin-ai", "datawrapper"]
+IMG_TOOLS = ["canva", "kittl", "figma", "coolors", "unsplash", "pexels", "squoosh", "excalidraw", "napkin-ai", "datawrapper", 'navid-me-post-image-generator', 'poetrystack']
 # Every claim checked 2026-11-20 on the sources listed at the bottom of the page (Substack help center; vendor license/pricing pages).
 def img_guide():
     tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in IMG_TOOLS if s in BY)
@@ -2062,6 +2064,7 @@ def img_guide():
 <h2>4. Making your own headers and graphics</h2>
 <ul>
 <li><strong>{L('canva')}</strong> is the default for header, preview and Notes images, and the free plan covers most writers. Set a custom 1200 x 630 canvas once and save it as a template.</li>
+<li><strong>{L('navid-me-post-image-generator')}</strong> turns a Substack Note or a pasted passage into a quote card or carousel for free, without an account. {L('poetrystack')} does something similar for poetry blocks you restack from Substack posts.</li>
 <li><strong>{L('kittl')}</strong> is stronger on typography-heavy, stylized graphics; its site is currently inconsistent about commercial use on the free plan, so read its license before using it for a paid or business newsletter. Side by side: <a href="/compare/canva-vs-kittl-substack-images/">Canva vs Kittl for Substack images</a>.</li>
 <li><strong>{L('figma')}</strong> if you want a precise, reusable visual system and don't mind a steeper learning curve.</li>
 <li><strong>{L('coolors')}</strong> to pick a palette once and reuse the same hex codes in your images and in Substack's website editor.</li>
@@ -2194,7 +2197,7 @@ def paid_guide():
 <li>Pick monthly and annual prices (at least $5 and $30) and decide whether to add a founding tier.</li>
 <li>Choose your in-app pricing option.</li>
 <li>Check your taxable content types in Payments before December 1.</li>
-<li>Write the welcome emails for paid and founding subscribers.</li>
+<li>Write the welcome emails for paid and founding subscribers. See our <a href="/guides/substack-welcome-guide/">Substack welcome email guide</a> for setup steps and a template.</li>
 <li>Draft a launch post with a paywalled section so free readers see what they'd unlock.</li>
 </ol>
 
@@ -2663,6 +2666,9 @@ def backup_guide():
         "How to back up and export your Substack in 2026: official Settings → Exports zip and subscriber CSV (plus its limits), exporting to Obsidian/Notion Markdown, bound PDFs and Kindle EPUBs, and a 10-minute monthly backup routine.", body, ld, current=BACKUP_SLUG), "0.9")
 
 # ---------------- Extras ----------------
+WELCOME_SLUG = "/guides/substack-welcome-guide/"
+WELCOME_TOOLS = ["canva", "squoosh", "hemingway-editor", "cal-com", "tally", "stacksignal", "supascribe", "substack-signup-kit"]
+
 AUDIO_SLUG = "/guides/substack-podcast-audio-guide/"
 AUDIO_TOOLS = ["riverside", "descript", "audacity", "auphonic", "adobe-podcast", "opusclip", "otter-ai", "elevenlabs", "wispr-flow", "superwhisper", "vocascript", "castmagic"]
 
@@ -2731,6 +2737,124 @@ def audio_guide():
         "How to run a Substack podcast, record clean voiceovers, repurpose audio clips, and dictate Substack drafts by voice in 2026 — with verified free and paid tools.",
         body, ld, current=AUDIO_SLUG), "0.8")
 
+def welcome_guide():
+    tl = "".join(f'<li>{L(s)}: {e(BY[s]["best_for"])}. <em>{e(BY[s]["pricing"])}</em></li>' for s in WELCOME_TOOLS if s in BY)
+    faq = [('Where do I edit my Substack welcome email?',
+  'Open your publication settings and go to the Emails section. Click Edit next to the welcome email for free, paid, '
+  'founding or imported subscribers, then click Save.'),
+ ("Why isn't my Substack welcome email sending?",
+  "If your publication is in profile mode, welcome emails only begin sending once you've published at least two posts. "
+  'Substack says switching your publication theme from Profile to Custom in Settings lets welcome emails send to new '
+  "subscribers regardless of how many posts you've published."),
+ ('How do I remove the survey from my Substack welcome email?',
+  'Delete the survey button in your welcome email templates for free and paid subscribers. To turn off a survey '
+  'entirely, you have to delete it, which also removes its questions and responses.'),
+ ('How can I see my Substack welcome page?',
+  "Add /welcome to the end of your publication's address, for example https://yourname.substack.com/welcome. Edit it "
+  'in Website editor under the Welcome tab.'),
+ ('Can I send Substack emails from my personal email address?',
+  'No. You can change the sender name, but all Substack emails are sent from an address in the form '
+  'subdomain@substack.com.')]
+    faq_html = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)
+    body = f"""<div class="wrap page"><div class="prose"><div class="crumbs"><a href="/">Directory</a> / Guides / Substack welcome emails</div>
+<h1>Substack welcome email and welcome page guide (2027)</h1>
+<p class="small">Updated 2027-01-02 · Independent, not affiliated with Substack Inc.</p>
+<p><strong>The short version:</strong> Substack has built-in welcome emails for free, paid, founding and imported subscribers. Edit them under Settings → Emails. Tell new readers what you'll send and how often, link one or two posts to start with, and check whether the default new reader survey is included. You don't need a paid tool to set this up.</p>
+
+<h2>1. Start with the welcome page</h2>
+<p>According to <a href="https://support.substack.com/hc/en-us/articles/7999279240212-What-is-a-Welcome-page-on-Substack">Substack's help center</a>, people visiting your publication for the first time are shown a welcome page that introduces your publication and asks them to subscribe. Add <code>/welcome</code> to the end of your Substack address to see it. If your homepage is still set to your profile, go to Settings → Website and click Create your website first.</p>
+<p>To edit this page, open Website editor in your dashboard and select the Welcome tab. You can upload a cover image (at least 600 x 600 pixels; GIFs also work), show or hide the publication name and description, choose a background color, and write up to 25 characters for the link that lets visitors continue without subscribing. Click Save and then Publish.</p>
+<ul>
+<li><strong>Description:</strong> Change the short description under Basics in your publication settings. Use it to say who the newsletter is for and what they'll receive. For example: a weekly letter for home cooks who want to waste less food.</li>
+<li><strong>Endorsements:</strong> You can display up to three endorsements from other Substack creators who recommend you. Manage them in the Recommendations section of your settings. These blurbs don't appear on mobile. See our <a href="/guides/substack-recommendations-guide/">recommendations and lists guide</a>.</li>
+<li><strong>Subscriber count:</strong> Once a publication has more than 1,000 subscribers, the welcome page shows an approximate count. You can hide it under Privacy in Settings by turning off Show approximate subscriber count. The launch date is the day you created the publication and can't be reset.</li>
+<li><strong>Author name:</strong> This comes from your profile. Substack hides it automatically if your profile name matches the publication name or if the publication has more than one public admin.</li>
+</ul>
+<p>You can make the cover image in {L('canva')} and reduce its file size with {L('squoosh')}. Our <a href="/guides/substack-images-guide/">Substack images guide</a> covers the other image sizes on your site.</p>
+
+<h2>2. Where to find Substack's welcome emails</h2>
+<p>Open your publication settings and go to the Emails section. Substack may show up to four welcome email templates there. Click Edit beside the one you want to change, write your content, and click Save. These are described in <a href="https://support.substack.com/hc/en-us/articles/24034796625428-How-do-I-set-up-welcome-emails-on-Substack">Substack's welcome email instructions</a>.</p>
+<ul>
+<li><strong>Free subscribers:</strong> Sent to readers who subscribe, including people who choose the free plan after you've enabled payments.</li>
+<li><strong>Paid subscribers:</strong> Sent when a reader joins a paid plan.</li>
+<li><strong>Founding subscribers:</strong> Sent to readers who subscribe as founding members.</li>
+<li><strong>Imported subscribers:</strong> Sent to people whose email addresses you imported from another mailing list.</li>
+</ul>
+<p>Check each template separately. A reader who just paid should hear what their membership includes, while someone joining for free mostly needs to know what kind of writing you've promised and where to begin.</p>
+<p>Under the same Emails section, you can edit Email Sender Name. Your own name, or your name followed by the publication name, helps readers recognize the email later. You can't change the sending address itself: Substack sends from an address in the form subdomain@substack.com, according to its <a href="https://support.substack.com/hc/en-us/articles/360037829711-How-do-I-change-my-email-sender-name">sender name documentation</a>.</p>
+
+<h2>3. What to write in a free subscriber welcome email</h2>
+<p>Keep it short enough to read on a phone without much scrolling. The following order works for most publications:</p>
+<ol>
+<li><strong>Thank the reader and introduce yourself.</strong> One or two sentences about who you are and why you write the newsletter is enough.</li>
+<li><strong>Say what they'll receive.</strong> Name the topics and how often you publish. Only promise a schedule you can keep.</li>
+<li><strong>Give one or two posts to read first.</strong> Choose evergreen posts that represent your current writing, and prefer free posts so a new reader doesn't immediately hit a paywall. Add a few words explaining each link.</li>
+<li><strong>Mention paid benefits, if you have them.</strong> Substack suggests putting an upgrade button near the top of the email and explaining the difference between free and paid subscriptions.</li>
+<li><strong>Ask one simple question.</strong> For example, ask why the reader signed up or which topic they'd like more of. Substack also suggests inviting readers to reply or take a survey.</li>
+</ol>
+<h3>Example welcome email</h3>
+<blockquote>
+<p>Thanks for subscribing to [publication]. I'm [name], and I write about [topic] for [type of reader].</p>
+<p>You'll get a new post from me every [day or frequency]. If you're looking for somewhere to start, read [post link], where I explain [what the reader will get from it].</p>
+<p>[Optional: Paid subscribers also receive (specific benefit). You can see the options here: upgrade button.]</p>
+<p>What made you subscribe? I'd like to know what you hope to find here.</p>
+<p>[Your name]</p>
+</blockquote>
+<p>Read the draft once for promises that don't match your welcome page. If the welcome page says you publish every Friday and your email says twice a week, fix one of them. {L('hemingway-editor')} can help shorten a draft that has grown too long.</p>
+
+<h2>4. Welcome emails for paid and founding subscribers</h2>
+<p>Use the paid welcome email to confirm what the subscriber now gets and show them how to find it. Link two or three paid posts that explain the value of the membership, and tell them how to reach you if something goes wrong with their subscription. If a benefit happens outside Substack, such as a private call or a downloadable file, include the link and say when it will be available.</p>
+<p>For founding members, thank them for the extra support and list anything that's exclusive to that tier. If you promised founding members a personal conversation, arrange it with a booking page from {L('cal-com')} or include your contact details. Don't add perks you haven't written down as part of your offer; every new subscriber will expect the same thing.</p>
+<p>If you haven't turned on payments yet, our <a href="/guides/substack-paid-subscriptions-guide/">paid subscriptions guide</a> covers pricing and fees.</p>
+
+<h2>5. Welcoming imported subscribers</h2>
+<p>People moving over from another newsletter may not know why the emails look different. In the imported-subscriber email, say where they originally signed up, explain that you've moved to Substack, and tell them whether the topics or schedule will change. Put your About page or a recent representative post in the email for readers who have been on your list a while and may not remember your work.</p>
+<p>Keep a copy of your subscriber list before and after a move. The <a href="/guides/substack-backup-export-guide/">backup and export guide</a> explains which fields Substack includes in its subscriber export.</p>
+
+<h2>6. Check the new reader survey</h2>
+<p>If you've never edited the default welcome email templates, Substack automatically includes its New reader survey in welcome emails to free and paid subscribers. Open Stats → Reader Surveys to edit it. You can change the questions and use text, number, multiple choice, single choice, or country/region responses. Details are in <a href="https://support.substack.com/hc/en-us/articles/23659170380180-How-do-I-use-surveys-on-Substack">Substack's survey guide</a>.</p>
+<p>Ask only questions whose answers will change what you write. Two useful ones are which topics the reader wants more of and how much they already know about your subject. After editing a welcome email, check whether the survey is still there. To remove it, delete the survey button from the welcome email templates.</p>
+<p>Substack doesn't send an email or an Activity notification when someone submits a survey, so put a monthly reminder on your calendar to open Stats → Reader Surveys and click View responses. You can export responses as a CSV. That file includes subscriber email addresses or Substack profiles, so store it privately.</p>
+<p>Surveys can't be paused. Turning one off means deleting it, which also deletes its questions and responses and breaks links to it. Export the results before deleting a survey. If you want a separate survey outside Substack, {L('tally')} has a free plan with unlimited forms and submissions within fair use.</p>
+
+<h2>7. Do you need an extra welcome tool?</h2>
+<p>Most writers can stop here. Substack's welcome emails and reader survey handle the first message without another subscription.</p>
+<p>If you also want to send new subscribers a direct message, {L('stacksignal')} is a paid workspace for Substack, LinkedIn and Instagram that offers welcome DMs. You can approve each message or send automatically from your browser. It requires a plan starting at $14 a month, and its browser extension handles subscriber and message data. Review its permissions before connecting it. If you bring readers in from your own website, {L('supascribe')} and the free {L('substack-signup-kit')} add signup forms there; see our <a href="/compare/substack-signup-kit-vs-supascribe/">comparison of Substack signup form tools</a>.</p>
+
+<h2>8. A 20-minute welcome setup checklist</h2>
+<ol>
+<li>Open your publication's /welcome page and check the image, description and endorsements. Look at it on your phone too.</li>
+<li>Open every welcome email template in Settings → Emails and edit the ones that apply to your publication.</li>
+<li>Click every link in those emails, preferably in a private browser window, to see whether a free reader can access it.</li>
+<li>Check your sender name.</li>
+<li>Review the New reader survey and decide whether to keep it.</li>
+<li>Ask someone you trust to subscribe with a different email address, and have them forward you what arrives.</li>
+<li>Repeat the check whenever you change your publishing schedule, launch a paid tier, or publish a better introductory post.</li>
+</ol>
+
+<h2>Frequently asked questions</h2>
+{faq_html}
+
+<h2>Tools in this guide</h2>
+<ul>{tl}</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.substack.com/hc/en-us/articles/24034796625428-How-do-I-set-up-welcome-emails-on-Substack">Substack Support: How do I set up welcome emails on Substack?</a></li>
+<li><a href="https://support.substack.com/hc/en-us/articles/7999279240212-What-is-a-Welcome-page-on-Substack">Substack Support: What is a Welcome page on Substack?</a></li>
+<li><a href="https://support.substack.com/hc/en-us/articles/23659170380180-How-do-I-use-surveys-on-Substack">Substack Support: How do I use surveys on Substack?</a></li>
+<li><a href="https://support.substack.com/hc/en-us/articles/360037829711-How-do-I-change-my-email-sender-name">Substack Support: How do I change my email sender name?</a></li>
+</ul>
+<p>Next: <a href="/guides/substack-paid-subscriptions-guide/">Substack paid subscriptions guide</a> · <a href="/guides/substack-stats-guide/">Substack stats guide</a> · <a href="/guides/substack-images-guide/">Substack images guide</a> · <a href="/category/embeds/">All forms and embed tools</a></p>
+{SIGNUP}</div></div>"""
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": "Substack welcome email and welcome page guide (2027)",
+           "dateModified": "2027-01-02", "datePublished": "2027-01-02",
+           "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}, "mainEntityOfPage": SITE_URL + WELCOME_SLUG},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    write(WELCOME_SLUG, layout(WELCOME_SLUG, f"Substack welcome email guide: setup, survey & welcome page (2027) | {BRAND}",
+        "How to set up and write Substack welcome emails for free, paid, founding and imported subscribers, edit your welcome page, manage the new reader survey, and fix emails that aren't sending.",
+        body, ld, current=WELCOME_SLUG), "0.8")
+
 def extras():
     write("/404.html", layout("/404.html", f"Page not found | {BRAND}", "Page not found.",
         '<div class="wrap page"><h1>Page not found</h1><p>That page doesn\'t exist. <a href="/">Back to the directory</a>.</p></div>'))
@@ -2760,6 +2884,7 @@ def extras():
              f"- [Substack collaborations guide]({SITE_URL}/guides/substack-collaborations-guide/): how to collaborate with other Substack writers, from its help center and the Aug 25, 2026 creator match announcement: creator match in the publisher dashboard (similar audience size and interests, ranked, message from the dashboard), cross-posting free posts (blurb, audience, schedule, Publish cross-post to web, Admin required, stats, opting out under Settings → Privacy, notifications, unpublishing), guest posts (turn on Author names, Add byline, invite by name or email, guest needs an account, can't edit, readers prompted to subscribe to the guest), shared bylines and Team roles (Byline, Contributor, Admin; Public vs Private; per-author stats), co-hosted live video (up to three streamers, live-invite settings, guest can email their own subscribers, scheduling with a 15-minute start window, recording saved as a draft post), recommendations and subscribe-button embeds, and a first-collaboration plan",
              f"- [Substack backup & export guide]({SITE_URL}/guides/substack-backup-export-guide/): how to back up and export your Substack posts, subscribers, Notes and archive, from Substack's help center (Settings → Exports zip, Subscribers CSV with all or visible columns, no full names exported) plus verified browser extensions for Markdown, EPUB, bound PDFs and archive search (Substack Exporter, Substack PDF Downloader, Substack Press, Substack Archive Search)",
              f"- [Substack podcast, audio & voice-to-text guide]({SITE_URL}/guides/substack-podcast-audio-guide/): native Substack podcasts and voiceovers, recording and audio cleanup (Riverside, Descript, Audacity, Auphonic, Adobe Podcast), clips and transcripts, and voice-to-text drafting (Wispr Flow, Superwhisper)",
+             f"- [Substack welcome email and welcome page guide]({SITE_URL}/guides/substack-welcome-guide/): how to set up Substack welcome emails for free, paid, founding and imported subscribers (Settings > Emails), a welcome email template, editing the welcome page, the default new reader survey, and fixing welcome emails that do not send",
              f"- [Substack Notes schedulers compared]({SITE_URL}/substack-notes-schedulers/): Substack's free built-in Notes scheduler vs every third-party scheduler in the directory, with prices, batch limits, how each one publishes, and which ones have a free plan (Buffer, Typefully, StackBuddy, Substack Autopilot)",
              f"- [All Substack tool comparisons]({SITE_URL}/compare/): index of every head-to-head page",
              *[f"- [{x['title']}]({SITE_URL}/compare/{x['slug']}/): {x['short']}" for x in COMPARISONS],
@@ -2787,7 +2912,7 @@ def main():
     for t in TOOLS: tool(t)
     for x in COMPARISONS: compare(x)
     compare_hub()
-    feature(); about(); guide(); free_tools(); schedulers(); seo_guide(); rec_guide(); notes_guide(); spon_guide(); img_guide(); paid_guide(); stats_guide(); chat_guide(); collab_guide(); backup_guide(); audio_guide(); extras()
+    feature(); about(); guide(); free_tools(); schedulers(); seo_guide(); rec_guide(); notes_guide(); spon_guide(); img_guide(); paid_guide(); stats_guide(); chat_guide(); collab_guide(); backup_guide(); audio_guide(); welcome_guide(); extras()
     open(os.path.join(OUT, "CNAME"), "w").write(SITE_URL.split("://", 1)[1] + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     print(f"Built {len(pages)} pages into {OUT} (SITE_URL={SITE_URL})")
